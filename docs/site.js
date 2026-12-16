@@ -78,6 +78,7 @@
     const q = $('#q');
     const cards = all('article');
     const buttons = all('[data-filter]');
+    const headlines = all('.robot-story');
     let filter = '';
     const render = (sync = true) => {
       const words = q.value.toLowerCase().trim().split(/\s+/);
@@ -91,6 +92,7 @@
       buttons.forEach(b => b.setAttribute('aria-pressed', String(filter === b.dataset.filter)));
       $('#total').textContent = count;
       $('#empty').hidden = !!count;
+      headlines.forEach(h => { h.hidden = Boolean(filter || q.value.trim()); });
       const p = new URLSearchParams();
       if (filter) p.set('filter',filter);
       if (q.value.trim()) p.set('q',q.value.trim());

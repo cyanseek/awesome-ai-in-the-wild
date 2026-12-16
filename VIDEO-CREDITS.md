@@ -29,3 +29,11 @@ Selecting a Bilibili test opens the platform's [embedded player](https://player.
 Robocurve hosts the recordings, human teleoperation demonstration and trial logs. This project distributes links, derived figures and summaries. Its software license does not apply to the original videos. Choosing a recording or opening a playback link with `?watch=` sends media requests to Robocurve. The three-view player starts at 315, 280 and 333 seconds in Bottle trials 10, 17 and 1. The 15-second view manually lines up the last movement in three separate recordings. It leaves each score unchanged. The operator demonstration is a 10-second time-compressed excerpt provided by Robocurve.
 
 真机录像、人工遥操作示范和逐次日志均来自 Robocurve。选择录像或打开带 `?watch=` 的播放链接会直接请求原站。三条上盖录像按放瓶动作选择起点，分别从第 10、17、1 次的 315、280、333 秒开始，同看 15 秒。人工遥操作片段由原作者加速至 10 秒。仓库只附链接和分析，软件许可不涵盖原片。
+
+## Agent as Policy
+
+[Authors’ table](https://agent-as-policy-2026.github.io/results.html#models-table2) · [Videos and trial metadata](https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/tree/bc7cd0c957528eae309e724970c758906ba54d5e) · [Attribution and method](benchmarks/agent-as-policy/)
+
+The authors host two chapter recordings, four edits and 37 pairs of original camera files. Selecting playback or following a `?watch=` link requests the files from the project site or Hugging Face. We link the videos and publish a derived index under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The code license covers none of the recordings.
+
+作者网站提供两段带章节的录像和四段剪辑，Hugging Face 提供 37 次双机位原片。点击播放或打开带 `?watch=` 的链接时，浏览器直接连接对应来源。仓库收录链接及按 CC BY 4.0 共享的整理数据，录像权利归原作者。

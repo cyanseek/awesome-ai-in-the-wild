@@ -84,6 +84,11 @@
     "sha256": "84116cf92747c49af93727372168ed535d08a279a25ad1a338b2c250ea843a3e",
     "source": "42b14dfdc7fcb5deb6064bfe7048855bb72db97a3565f87429eb01ea49c76c5e"
   },
+  "en/agent-as-policy": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/agent-as-policy/",
+    "sha256": "d2943a8d68bd62b425ad1579a3551007969d72efa7d4ca2c86d88f2cf9f58db6",
+    "source": "029902ab83e3d858c0a7d4f7e68cee91dfa592c8293a3538ead8df900f31ca07"
+  },
   "en/stationerybench-marker": {
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/stationerybench-marker/",
     "sha256": "e57dce19efd68720ed0631e3c647ee1a78677be0b85ea6f7726b0082a11c271f",
@@ -313,6 +318,11 @@
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/robot-tools/",
     "sha256": "ebc62860f81ee55b936682eb7812d8287ea7fc4695279d39e1115ff14db2a051",
     "source": "c0bd0cc202fd03acba8ca07de8f71f37087d2482aa34ff053400b80d9efd3261"
+  },
+  "zh/agent-as-policy": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/agent-as-policy/",
+    "sha256": "acb8a86e3407637de4c1fa723554b80f5d879cf83facf41f80e8b657c334d8a2",
+    "source": "352ddecda655c61710ca478d7b8049f72090f00e8f3c0438da540afce7d4f437"
   },
   "zh/stationerybench-marker": {
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/stationerybench-marker/",

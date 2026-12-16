@@ -18,5 +18,6 @@ jobs:
       - run: node --check docs/site.js
       - run: node --check docs/robots/pairs/pairs.js
       - run: node --check docs/robocurve.js
+      - run: node --check docs/assembly.js
       - run: python -B benchmarks/robocurve/recount.py
       - run: python -B -m unittest discover -s benchmarks/robocurve

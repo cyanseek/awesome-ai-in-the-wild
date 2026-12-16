@@ -70,6 +70,7 @@ def collection(zh, root_url, git):
 <tbody>{''.join(rows)}</tbody></table></div>
 <p class="source">{tr("Source labels are preserved. Some mobile goals combine attempts. Each group has five or ten records. Scores from different task sets aren’t pooled. Each available outcome links to one recording selected by documented rules.",
 "沿用原始成败标记，未重判录像。移动任务的一个目标可包含多次尝试。每组 5 或 10 条，各模型的任务覆盖不同，因此不做综合排名。每种已出现的结果各链接一条录像。")}</p>
+<p class="boardlinks">{tr("Separate experiment", "另一个实验")} · <a href="../case/agent-as-policy/?watch=grip">{tr("Astra vs Opus on a YAM arm. Compare their fastest assembly runs.", "Astra 和 Opus 用 YAM 机械臂装配。同看各自最快的一次。")} →</a></p>
 <p class="boardlinks"><a href="{src["manifest_page"]}">{tr("Source manifest","原始清单")} ↗</a> · <a href="{src["leaderboard"]}">{tr("Official leaderboard","官方榜单")} ↗</a> · {method} · {data}</p></section>'''
     obj = {"@context":"https://schema.org", "@type":"Dataset","url":url,"name":"CurrentDojo · "+title,
         "description":desc,"isBasedOn":src["manifest_page"],"citation":src["report"],

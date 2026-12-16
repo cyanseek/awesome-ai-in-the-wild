@@ -11,6 +11,7 @@ import watch
 import compare
 import rc
 import stationery
+import assembly
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
@@ -26,7 +27,8 @@ KINDS = {"report": ("Self-report","用户自述"), "demo": ("Demo", "作者演�
          "study": ("Study", "研究记录"), "benchmark": ("Benchmark", "多题评测")}
 CATEGORIES = {"image": ("Image", "图像"), "video": ("Video", "视频"),
               "audio": ("Audio", "声音"), "robot": ("Robots", "机器人")}
-ZH_LABELS = {"Video 6":"第 6 次录像","Video 8":"第 8 次录像","Log 6":"第 6 次记录",
+ZH_LABELS = {"Opus trial 3":"Opus 第 3 次","Terra miss":"Terra 失手片段","Fable miss":"Fable 失手原片","Paper":"论文","Astra trial 2":"Astra 第 2 次","Astra grip":"Astra 第 5 次抓环","Opus grip":"Opus 第 3 次抓环",
+    "Video 6":"第 6 次录像","Video 8":"第 8 次录像","Log 6":"第 6 次记录",
     "Log 8":"第 8 次记录","Log 10":"第 10 次记录","Log 1":"第 1 次记录",
     "Poem report":"猜中古诗的回答","Different recording":"另一段录音","Zhihu thread":"知乎讨论",
     "Author’s recording":"作者公开录音","Everyday text":"日常文字","Answer excerpt":"回答摘录","Zhihu comment":"知乎评论中的失误",
@@ -84,7 +86,8 @@ def origin(x):
 
 def tag(x):
     return " ".join([x["id"], x["category"], *x["models"],x["creator"],x["input"],
-                     x["result"],x["zh"]["input"],x["zh"]["result"],watch.TERMS.get(x["id"],"")]).lower()
+                     x["result"],x["zh"]["input"],x["zh"]["result"],watch.TERMS.get(x["id"],""),
+                     "robot assembly benchmark 机械臂 机器人 装配 抓环 试次" if x["id"]==assembly.ID else ""]).lower()
 
 
 def data_html(obj):
@@ -134,6 +137,9 @@ def generate(zh):
         src = tr("Original","原文") if not site else site
         action = tr("See the test","看实测")
         target = x["source"]
+        if x["id"] == assembly.ID:
+            action = tr("Watch both grips", "同看两边抓环")
+            target = link + "?watch=grip"
         if x["id"] in rc.TITLES:
             action = tr("Watch all three" if x["id"]==rc.BOTTLE else "Compare setups", "三组同看" if x["id"]==rc.BOTTLE else "对照两组")
             target = link + ("?watch=trio" if x["id"] == rc.BOTTLE else "")
@@ -151,6 +157,8 @@ def generate(zh):
         head = "h1" if single else "h2"
         code = x["id"]
         picture = preview(zh,code) if single else None
+        if single and code == assembly.ID:
+            return assembly.render(zh, "../../../" if zh else "../../", URL+loc+case_path(x), picture, GIT)
         if single and code in stationery.VIDEOS:
             return stationery.render(x, zh, s["input"], rich(s["result"]), URL+loc+case_path(x),
                                      "../../../" if zh else "../../", picture)
@@ -181,6 +189,9 @@ def generate(zh):
         if path.strip("/").split("/")[-1] in rc.TITLES.keys() | stationery.VIDEOS.keys():
             study = (f'<meta name="referrer" content="no-referrer"><link rel="stylesheet" href="{base}robocurve.css?v={version("robocurve.css")}">'
                      f'<script defer src="{base}robocurve.js?v={version("robocurve.js")}"></script>')
+        if path == f"case/{assembly.ID}/":
+            study = (f'<meta name="referrer" content="no-referrer"><link rel="stylesheet" href="{base}assembly.css?v={version("assembly.css")}">'
+                     f'<script defer src="{base}assembly.js?v={version("assembly.js")}"></script>')
         return f'''<!doctype html>
 <html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">
@@ -219,6 +230,9 @@ def generate(zh):
 <section aria-label="{tr('Filter results','筛选结果')}" id="tools" hidden><div class="pills">{filters}</div>
 <label class="search"><svg aria-hidden="true"><use href="#i-search"/></svg><input type="search" id="q" aria-label="{label}" placeholder="{label}"></label></section>
 {watch.feature(DATA,zh)}
+<a class="robot-story" href="case/agent-as-policy/?watch=grip"><strong>{tr("Astra and Opus both went 5/5 on robot assembly.", "真机装配，Astra 和 Opus 都是 5 次全成。")}</strong>
+<span>{tr("Slowest Astra run, 10.6 minutes. Fastest Opus run, 14.4.", "Astra 最慢 10.6 分钟，Opus 最快 14.4 分钟。")}</span>
+<b>{tr("Watch their best runs", "同看各自最快的一次")} <span aria-hidden="true">→</span></b></a>
 <a class="robot-story" href="case/stationerybench-marker/?watch=8"><strong>{tr("The run tagged give_up got 100/100.", "拔笔帽，标着 give_up 的那次拿了满分。")}</strong>
 <span>{tr("Astra got 50/100 on a run tagged done.", "同一题，另一次标为 done，只得 50 分。")}</span>
 <b>{tr("Watch trial 8","看第 8 次原片")} <span aria-hidden="true">→</span></b></a>
@@ -255,6 +269,11 @@ def generate(zh):
             page_title = rc.TITLES[x["id"]][zh]
             structured["isBasedOn"] = rc.DB["source"]
             structured["subjectOf"] = {"@type":"Dataset", "name":"Robocurve scores by task and setup", "url":URL+"robocurve.json"}
+        if x["id"] == assembly.ID:
+            page_title = tr("GPT-6 Astra vs Claude Opus 5 in robot assembly", "GPT-6 Astra 和 Claude Opus 5 真机装配实测") + " · Agent as Policy"
+            structured["isBasedOn"] = x["source"]
+            structured["subjectOf"] = {"@type":"Dataset", "name":"Agent as Policy · Table 2",
+                                       "url":URL+"agent-policy.json", "isBasedOn":assembly.DB["dataset"]}
         if x["id"] in stationery.VIDEOS:
             page_title = "StationeryBench · GPT-6 Astra · " + s["input"]
             structured["isBasedOn"] = x["source"]
@@ -319,6 +338,12 @@ def readme(zh,loc,tr,selector,summary,md):
            "Claude Fable 5.2 平均进度 70%，成功 2/5。Gemini 4 Neon 平均进度 60%，成功 3/5。344 组对比中，有 13 组按两种指标选出了不同的赢家。"),""]
     insert = after_intro + 1
     lines[insert:insert] = [
+        tr("**[GPT-6 Astra and Claude Opus 5 both went 5/5 on robot assembly.]",
+           "**[真机装配，GPT-6 Astra 和 Claude Opus 5 都是 5 次全成。]")+"("+base+"case/agent-as-policy/?watch=grip)** "+
+        tr("The slowest Astra run took 10.6 minutes. The fastest Opus run took 14.4. High effort, different tools.",
+           "Astra 最慢 10.6 分钟，Opus 最快 14.4 分钟。两组都开高推理强度，用的工具不同。")+" "+
+        tr("[Watch a miss]","[看六角环滑落]")+"("+base+"case/agent-as-policy/?watch=miss) · "+
+        tr("[All 40 trials]","[看完整 40 次]")+"("+base+"case/agent-as-policy/#trials)","",
         tr("**[A marker run tagged give_up scored 100/100.]","**[拔笔帽，标为 give_up 的一次拿了满分。]")+"("+base+"case/stationerybench-marker/?watch=8)** "+
         tr("Astra scored 50 on [a run tagged done]","标为 done 的[第 6 次却只得 50 分]")+"("+base+"case/stationerybench-marker/?watch=6)"+
         tr(". [Pouring paper clips]","。[倒回形针，满分有多难？]")+"("+base+"case/stationerybench-paperclips/?watch=1) · "+
@@ -372,6 +397,7 @@ def build():
 ## Sources
 
 - [Bilingual JSON]({URL}cases.json): models, input, outcome, creator, original source, follow-up sources and Chinese summaries.
+- [Agent as Policy · GPT-6 Astra vs Claude Opus 5 on robot assembly]({URL}case/agent-as-policy/) · [中文双视角]({URL}zh/case/agent-as-policy/). Both high-effort configurations passed 5/5. Mean successful run times were 9.2 and 22.2 minutes with different tools. [40 trial records and recording links]({URL}agent-policy.json) · [Original table]({assembly.DB["results"]}). The two chapter recordings are the fastest runs. Keep the three failures without recordings in the denominator.
 - [GPT-6 Astra on StationeryBench]({URL}case/stationerybench-marker/) · [中文真机原片]({URL}zh/case/stationerybench-marker/). A marker trial tagged give_up earned full credit. All five [paper clip trials marked done]({URL}case/stationerybench-paperclips/) earned 75 points. [Stop labels and scores]({URL}stationerybench.csv) cover 200 trials including MolmoAct2. The action and stopping rules differ. [Verify all 200 counts]({GIT}/blob/main/benchmarks/robocurve/stationery.md).
 - [GPT-6.3 Astra on Six Easy Tasks]({URL}case/bottle-cap/) · [中文上盖视频]({URL}zh/case/bottle-cap/). Both passes in 120 trials were on Bottle. The grader checks placement. Tightness remains unverified.
 - [Codex vs Inspect Robots and other software]({URL}case/robot-tools/) · [中文真机对比]({URL}zh/case/robot-tools/). [Robocurve task scores]({URL}robocurve.json) and [recount instructions]({GIT}/tree/main/benchmarks/robocurve). Two suites, 792 records, 86 linked trials. Three ranking reversals in 24 within-track comparisons on RoboDojo-RC. Do not pool with CurrentDojo.

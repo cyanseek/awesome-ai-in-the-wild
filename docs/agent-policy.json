@@ -1,0 +1,1352 @@
+{
+  "title": "Agent as Policy for Robotic Manipulation",
+  "table": 2,
+  "results": "https://agent-as-policy-2026.github.io/results.html#models-table2",
+  "trials": "https://agent-as-policy-2026.github.io/trials.html",
+  "paper": "https://arxiv.org/abs/2609.12541v4",
+  "dataset": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/tree/bc7cd0c957528eae309e724970c758906ba54d5e",
+  "metadata": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/raw/bc7cd0c957528eae309e724970c758906ba54d5e/videos/metadata.csv",
+  "manifest": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/raw/bc7cd0c957528eae309e724970c758906ba54d5e/docs/paper_trials.json",
+  "dataset_license": "https://creativecommons.org/licenses/by/4.0/",
+  "groups": [
+    {
+      "key": "astra_low",
+      "model": "GPT-6 Astra",
+      "harness": "Codex CLI",
+      "effort": "low",
+      "rows": [
+        {
+          "trial": 1,
+          "success": true,
+          "minutes": 7.4,
+          "stamp": "20260910_162434",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-astra_low-t01",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_162434_paper_twopairs_full_low_6astra_01/top.mp4",
+              "bytes": 24897534,
+              "codec": "avc1",
+              "width": 1024,
+              "height": 1072,
+              "duration_s": 483.4
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_162434_paper_twopairs_full_low_6astra_01/wrist.mp4",
+              "bytes": 6374272,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 483.134
+            }
+          },
+          "session": "20260910_162434_paper_twopairs_full_low_6astra_01",
+          "arm": "left",
+          "report": "explicit success"
+        },
+        {
+          "trial": 2,
+          "success": true,
+          "minutes": 19.0,
+          "stamp": "20260910_162606",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-astra_low-t02",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_162606_paper_twopairs_full_low_6astra_right_02/top.mp4",
+              "bytes": 44802120,
+              "codec": "avc1",
+              "width": 880,
+              "height": 808,
+              "duration_s": 1188.467
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_162606_paper_twopairs_full_low_6astra_right_02/wrist.mp4",
+              "bytes": 16009860,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 1188.1
+            }
+          },
+          "session": "20260910_162606_paper_twopairs_full_low_6astra_right_02",
+          "arm": "right",
+          "report": "explicit success"
+        },
+        {
+          "trial": 3,
+          "success": true,
+          "minutes": 6.0,
+          "stamp": "20260910_163300",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-astra_low-t03",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_163300_paper_twopairs_full_low_6astra_03/top.mp4",
+              "bytes": 20645671,
+              "codec": "avc1",
+              "width": 1024,
+              "height": 1072,
+              "duration_s": 393.334
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_163300_paper_twopairs_full_low_6astra_03/wrist.mp4",
+              "bytes": 5784202,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 393.234
+            }
+          },
+          "session": "20260910_163300_paper_twopairs_full_low_6astra_03",
+          "arm": "left",
+          "report": "explicit success"
+        },
+        {
+          "trial": 4,
+          "success": true,
+          "minutes": 6.3,
+          "stamp": "20260910_164107",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-astra_low-t04",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_164107_paper_twopairs_full_low_6astra_04/top.mp4",
+              "bytes": 22168111,
+              "codec": "avc1",
+              "width": 1024,
+              "height": 1072,
+              "duration_s": 408.067
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_164107_paper_twopairs_full_low_6astra_04/wrist.mp4",
+              "bytes": 6297372,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 407.934
+            }
+          },
+          "session": "20260910_164107_paper_twopairs_full_low_6astra_04",
+          "arm": "left",
+          "report": "explicit success"
+        },
+        {
+          "trial": 5,
+          "success": true,
+          "minutes": 10.9,
+          "stamp": "20260910_164636",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-astra_low-t05",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_164636_paper_twopairs_full_low_6astra_right_05/top.mp4",
+              "bytes": 26935264,
+              "codec": "avc1",
+              "width": 880,
+              "height": 808,
+              "duration_s": 693.4
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_164636_paper_twopairs_full_low_6astra_right_05/wrist.mp4",
+              "bytes": 9005385,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 693.1
+            }
+          },
+          "session": "20260910_164636_paper_twopairs_full_low_6astra_right_05",
+          "arm": "right",
+          "report": "explicit success"
+        }
+      ],
+      "n": 5,
+      "wins": 5,
+      "with_video": 5,
+      "mean_success_minutes": 9.9
+    },
+    {
+      "key": "astra_medium",
+      "model": "GPT-6 Astra",
+      "harness": "Codex CLI",
+      "effort": "medium",
+      "rows": [
+        {
+          "trial": 1,
+          "success": true,
+          "minutes": 6.3,
+          "stamp": "20260910_165416",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-astra_medium-t01",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_165416_paper_twopairs_full_medium_6astra_01/top.mp4",
+              "bytes": 21872895,
+              "codec": "avc1",
+              "width": 1024,
+              "height": 1072,
+              "duration_s": 423.334
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_165416_paper_twopairs_full_medium_6astra_01/wrist.mp4",
+              "bytes": 5878392,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 423.167
+            }
+          },
+          "session": "20260910_165416_paper_twopairs_full_medium_6astra_01",
+          "arm": "left",
+          "report": "explicit success"
+        },
+        {
+          "trial": 2,
+          "success": true,
+          "minutes": 15.4,
+          "stamp": "20260910_165855",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-astra_medium-t02",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_165855_paper_twopairs_full_medium_6astra_right_02/top.mp4",
+              "bytes": 39512998,
+              "codec": "avc1",
+              "width": 880,
+              "height": 808,
+              "duration_s": 978.4
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_165855_paper_twopairs_full_medium_6astra_right_02/wrist.mp4",
+              "bytes": 13524086,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 978.034
+            }
+          },
+          "session": "20260910_165855_paper_twopairs_full_medium_6astra_right_02",
+          "arm": "right",
+          "report": "explicit success"
+        },
+        {
+          "trial": 3,
+          "success": true,
+          "minutes": 8.8,
+          "stamp": "20260910_170151",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-astra_medium-t03",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_170151_paper_twopairs_full_medium_6astra_03/top.mp4",
+              "bytes": 30274040,
+              "codec": "avc1",
+              "width": 1024,
+              "height": 1072,
+              "duration_s": 573.334
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_170151_paper_twopairs_full_medium_6astra_03/wrist.mp4",
+              "bytes": 7543086,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 573.2
+            }
+          },
+          "session": "20260910_170151_paper_twopairs_full_medium_6astra_03",
+          "arm": "left",
+          "report": "explicit success"
+        },
+        {
+          "trial": 4,
+          "success": true,
+          "minutes": 7.6,
+          "stamp": "20260910_171245",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-astra_medium-t04",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_171245_paper_twopairs_full_medium_6astra_04/top.mp4",
+              "bytes": 26730885,
+              "codec": "avc1",
+              "width": 1024,
+              "height": 1072,
+              "duration_s": 498.334
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_171245_paper_twopairs_full_medium_6astra_04/wrist.mp4",
+              "bytes": 6781935,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 498.067
+            }
+          },
+          "session": "20260910_171245_paper_twopairs_full_medium_6astra_04",
+          "arm": "left",
+          "report": "explicit success"
+        },
+        {
+          "trial": 5,
+          "success": true,
+          "minutes": 7.6,
+          "stamp": "20260910_172427",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-astra_medium-t05",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_172427_paper_twopairs_full_medium_6astra_05/top.mp4",
+              "bytes": 28534221,
+              "codec": "avc1",
+              "width": 1024,
+              "height": 1072,
+              "duration_s": 498.334
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_172427_paper_twopairs_full_medium_6astra_05/wrist.mp4",
+              "bytes": 6862051,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 498.234
+            }
+          },
+          "session": "20260910_172427_paper_twopairs_full_medium_6astra_05",
+          "arm": "left",
+          "report": "explicit success"
+        }
+      ],
+      "n": 5,
+      "wins": 5,
+      "with_video": 5,
+      "mean_success_minutes": 9.2
+    },
+    {
+      "key": "astra_high",
+      "model": "GPT-6 Astra",
+      "harness": "Codex CLI",
+      "effort": "high",
+      "rows": [
+        {
+          "trial": 1,
+          "success": true,
+          "minutes": 8.9,
+          "stamp": "20260910_171617",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-astra_high-t01",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_171617_paper_twopairs_full_high_6astra_right_01/top.mp4",
+              "bytes": 21267613,
+              "codec": "avc1",
+              "width": 880,
+              "height": 808,
+              "duration_s": 573.334
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_171617_paper_twopairs_full_high_6astra_right_01/wrist.mp4",
+              "bytes": 6343688,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 573.2
+            }
+          },
+          "session": "20260910_171617_paper_twopairs_full_high_6astra_right_01",
+          "arm": "right",
+          "report": "explicit success"
+        },
+        {
+          "trial": 2,
+          "success": true,
+          "minutes": 10.6,
+          "stamp": "20260910_172626",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-astra_high-t02",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_172626_paper_twopairs_full_high_6astra_right_02/top.mp4",
+              "bytes": 27394430,
+              "codec": "avc1",
+              "width": 880,
+              "height": 808,
+              "duration_s": 663.334
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_172626_paper_twopairs_full_high_6astra_right_02/wrist.mp4",
+              "bytes": 7893428,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 663.167
+            }
+          },
+          "session": "20260910_172626_paper_twopairs_full_high_6astra_right_02",
+          "arm": "right",
+          "report": "explicit success"
+        },
+        {
+          "trial": 3,
+          "success": true,
+          "minutes": 9.0,
+          "stamp": "20260910_173323",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-astra_high-t03",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_173323_paper_twopairs_full_high_6astra_03/top.mp4",
+              "bytes": 37492280,
+              "codec": "avc1",
+              "width": 1024,
+              "height": 1072,
+              "duration_s": 588.334
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_173323_paper_twopairs_full_high_6astra_03/wrist.mp4",
+              "bytes": 7630743,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 588.1
+            }
+          },
+          "session": "20260910_173323_paper_twopairs_full_high_6astra_03",
+          "arm": "left",
+          "report": "explicit success"
+        },
+        {
+          "trial": 4,
+          "success": true,
+          "minutes": 9.7,
+          "stamp": "20260910_173900",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-astra_high-t04",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_173900_paper_twopairs_full_high_6astra_right_04/top.mp4",
+              "bytes": 26529788,
+              "codec": "avc1",
+              "width": 880,
+              "height": 808,
+              "duration_s": 618.4
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_173900_paper_twopairs_full_high_6astra_right_04/wrist.mp4",
+              "bytes": 7819969,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 618.134
+            }
+          },
+          "session": "20260910_173900_paper_twopairs_full_high_6astra_right_04",
+          "arm": "right",
+          "report": "explicit success"
+        },
+        {
+          "trial": 5,
+          "success": true,
+          "minutes": 7.9,
+          "stamp": "20260910_174339",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-astra_high-t05",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_174339_paper_twopairs_full_high_6astra_05/top.mp4",
+              "bytes": 32188272,
+              "codec": "avc1",
+              "width": 1024,
+              "height": 1072,
+              "duration_s": 513.334
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_174339_paper_twopairs_full_high_6astra_05/wrist.mp4",
+              "bytes": 7001861,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 513.167
+            }
+          },
+          "session": "20260910_174339_paper_twopairs_full_high_6astra_05",
+          "arm": "left",
+          "report": "explicit success"
+        }
+      ],
+      "n": 5,
+      "wins": 5,
+      "with_video": 5,
+      "mean_success_minutes": 9.2
+    },
+    {
+      "key": "sol_high",
+      "model": "GPT-5.6 Sol",
+      "harness": "Codex CLI",
+      "effort": "high",
+      "rows": [
+        {
+          "trial": 1,
+          "success": true,
+          "minutes": 15.2,
+          "stamp": "20260910_121811",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-sol_high-t01",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_121811_paper_twopairs_full_high_56sol_01/top.mp4",
+              "bytes": 41355913,
+              "codec": "avc1",
+              "width": 1024,
+              "height": 1072,
+              "duration_s": 948.4
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_121811_paper_twopairs_full_high_56sol_01/wrist.mp4",
+              "bytes": 9044902,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 948.1
+            }
+          },
+          "session": "20260910_121811_paper_twopairs_full_high_56sol_01",
+          "arm": "left",
+          "report": "explicit success"
+        },
+        {
+          "trial": 2,
+          "success": true,
+          "minutes": 15.5,
+          "stamp": "20260910_124138",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-sol_high-t02",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_124138_paper_twopairs_full_high_56sol_02/top.mp4",
+              "bytes": 43657457,
+              "codec": "avc1",
+              "width": 1024,
+              "height": 1072,
+              "duration_s": 1008.4
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_124138_paper_twopairs_full_high_56sol_02/wrist.mp4",
+              "bytes": 8872098,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 1008.134
+            }
+          },
+          "session": "20260910_124138_paper_twopairs_full_high_56sol_02",
+          "arm": "left",
+          "report": "explicit success"
+        },
+        {
+          "trial": 3,
+          "success": true,
+          "minutes": 19.3,
+          "stamp": "20260910_130635",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-sol_high-t03",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_130635_paper_twopairs_full_high_56sol_03/top.mp4",
+              "bytes": 48851397,
+              "codec": "avc1",
+              "width": 1024,
+              "height": 1072,
+              "duration_s": 1188.467
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_130635_paper_twopairs_full_high_56sol_03/wrist.mp4",
+              "bytes": 10223933,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 1188.034
+            }
+          },
+          "session": "20260910_130635_paper_twopairs_full_high_56sol_03",
+          "arm": "left",
+          "report": "explicit success"
+        },
+        {
+          "trial": 4,
+          "success": true,
+          "minutes": 12.3,
+          "stamp": "20260910_134009",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-sol_high-t04",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_134009_paper_twopairs_full_high_56sol_04/top.mp4",
+              "bytes": 34780035,
+              "codec": "avc1",
+              "width": 1024,
+              "height": 1072,
+              "duration_s": 768.4
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_134009_paper_twopairs_full_high_56sol_04/wrist.mp4",
+              "bytes": 8204302,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 768.167
+            }
+          },
+          "session": "20260910_134009_paper_twopairs_full_high_56sol_04",
+          "arm": "left",
+          "report": "explicit success"
+        },
+        {
+          "trial": 5,
+          "success": true,
+          "minutes": 9.1,
+          "stamp": "20260910_135325",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-sol_high-t05",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_135325_paper_twopairs_full_high_56sol_05/top.mp4",
+              "bytes": 25637476,
+              "codec": "avc1",
+              "width": 1024,
+              "height": 1072,
+              "duration_s": 573.4
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_135325_paper_twopairs_full_high_56sol_05/wrist.mp4",
+              "bytes": 6764704,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 573.2
+            }
+          },
+          "session": "20260910_135325_paper_twopairs_full_high_56sol_05",
+          "arm": "left",
+          "report": "explicit success"
+        }
+      ],
+      "n": 5,
+      "wins": 5,
+      "with_video": 5,
+      "mean_success_minutes": 14.2
+    },
+    {
+      "key": "terra_high",
+      "model": "GPT-5.6 Terra",
+      "harness": "Codex CLI",
+      "effort": "high",
+      "rows": [
+        {
+          "trial": 1,
+          "success": false,
+          "minutes": 30.4,
+          "stamp": "20260910_140416",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-terra_high-t01",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_140416_paper_twopairs_full_high_56terra_01/top.mp4",
+              "bytes": 87877180,
+              "codec": "avc1",
+              "width": 1024,
+              "height": 1072,
+              "duration_s": 1878.534
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_140416_paper_twopairs_full_high_56terra_01/wrist.mp4",
+              "bytes": 20365026,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 1877.867
+            }
+          },
+          "session": "20260910_140416_paper_twopairs_full_high_56terra_01",
+          "arm": "left",
+          "report": "explicit failure"
+        },
+        {
+          "trial": 2,
+          "success": false,
+          "minutes": 22.1,
+          "stamp": "20260910_143952",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-terra_high-t02",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_143952_paper_twopairs_full_high_56terra_02/top.mp4",
+              "bytes": 67961450,
+              "codec": "avc1",
+              "width": 1024,
+              "height": 1072,
+              "duration_s": 1353.467
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_143952_paper_twopairs_full_high_56terra_02/wrist.mp4",
+              "bytes": 21548568,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 1353.034
+            }
+          },
+          "session": "20260910_143952_paper_twopairs_full_high_56terra_02",
+          "arm": "left",
+          "report": "explicit failure"
+        },
+        {
+          "trial": 3,
+          "success": false,
+          "minutes": 21.4,
+          "stamp": "20260910_150447",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-terra_high-t03",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_150447_paper_twopairs_full_high_56terra_03/top.mp4",
+              "bytes": 60505973,
+              "codec": "avc1",
+              "width": 1024,
+              "height": 1072,
+              "duration_s": 1323.467
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_150447_paper_twopairs_full_high_56terra_03/wrist.mp4",
+              "bytes": 15223380,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 1323.034
+            }
+          },
+          "session": "20260910_150447_paper_twopairs_full_high_56terra_03",
+          "arm": "left",
+          "report": "unclear"
+        },
+        {
+          "trial": 4,
+          "success": true,
+          "minutes": 19.0,
+          "stamp": "20260910_153132",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-terra_high-t04",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_153132_paper_twopairs_full_high_56terra_04/top.mp4",
+              "bytes": 63042689,
+              "codec": "avc1",
+              "width": 1024,
+              "height": 1072,
+              "duration_s": 1158.467
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_153132_paper_twopairs_full_high_56terra_04/wrist.mp4",
+              "bytes": 13915933,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 1158.034
+            }
+          },
+          "session": "20260910_153132_paper_twopairs_full_high_56terra_04",
+          "arm": "left",
+          "report": "explicit success"
+        },
+        {
+          "trial": 5,
+          "success": false,
+          "minutes": 14.4,
+          "stamp": "20260910_160051",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-terra_high-t05",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_160051_paper_twopairs_full_high_56terra_05/top.mp4",
+              "bytes": 45939165,
+              "codec": "avc1",
+              "width": 1024,
+              "height": 1072,
+              "duration_s": 903.4
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_160051_paper_twopairs_full_high_56terra_05/wrist.mp4",
+              "bytes": 13874631,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 903.134
+            }
+          },
+          "session": "20260910_160051_paper_twopairs_full_high_56terra_05",
+          "arm": "left",
+          "report": "explicit failure"
+        }
+      ],
+      "n": 5,
+      "wins": 1,
+      "with_video": 5,
+      "mean_success_minutes": 19.0
+    },
+    {
+      "key": "luna_high",
+      "model": "GPT-5.6 Luna",
+      "harness": "Codex CLI",
+      "effort": "high",
+      "rows": [
+        {
+          "trial": 1,
+          "success": false,
+          "minutes": null,
+          "stamp": "20260910_140859",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-luna_high-t01",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_140859_paper_twopairs_full_high_56luna_right_01/top.mp4",
+              "bytes": 93242453,
+              "codec": "avc1",
+              "width": 880,
+              "height": 808,
+              "duration_s": 2583.6
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_140859_paper_twopairs_full_high_56luna_right_01/wrist.mp4",
+              "bytes": 32056502,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 2582.767
+            }
+          },
+          "session": "20260910_140859_paper_twopairs_full_high_56luna_right_01",
+          "arm": "right",
+          "report": "explicit failure"
+        },
+        {
+          "trial": 2,
+          "success": false,
+          "minutes": null,
+          "stamp": "20260910_145339",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-luna_high-t02",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_145339_paper_twopairs_full_high_56luna_right_02/top.mp4",
+              "bytes": 180295132,
+              "codec": "avc1",
+              "width": 880,
+              "height": 808,
+              "duration_s": 5413.734
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_145339_paper_twopairs_full_high_56luna_right_02/wrist.mp4",
+              "bytes": 50987469,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 5412.1
+            }
+          },
+          "session": "20260910_145339_paper_twopairs_full_high_56luna_right_02",
+          "arm": "right",
+          "report": "no report"
+        },
+        {
+          "trial": 3,
+          "success": false,
+          "minutes": null,
+          "stamp": "20260910_175025",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-luna_high-t03",
+          "media": {},
+          "report": "no report"
+        },
+        {
+          "trial": 4,
+          "success": false,
+          "minutes": null,
+          "stamp": "20260910_175314",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-luna_high-t04",
+          "media": {},
+          "report": "no report"
+        },
+        {
+          "trial": 5,
+          "success": false,
+          "minutes": null,
+          "stamp": "20260911_152948",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-luna_high-t05",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260911_152948_paper_twopairs_full_high_56luna_05/top.mp4",
+              "bytes": 42346006,
+              "codec": "avc1",
+              "width": 1024,
+              "height": 1072,
+              "duration_s": 963.4
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260911_152948_paper_twopairs_full_high_56luna_05/wrist.mp4",
+              "bytes": 10004816,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 963.067
+            }
+          },
+          "session": "20260911_152948_paper_twopairs_full_high_56luna_05",
+          "arm": "left",
+          "report": "explicit failure"
+        }
+      ],
+      "n": 5,
+      "wins": 0,
+      "with_video": 3,
+      "mean_success_minutes": null
+    },
+    {
+      "key": "opus5_high",
+      "model": "Claude Opus 5",
+      "harness": "Claude Code",
+      "effort": "high",
+      "rows": [
+        {
+          "trial": 1,
+          "success": true,
+          "minutes": 19.2,
+          "stamp": "20260910_181307",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-opus5_high-t01",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_181307_paper_twopairs_full_high_copus5_01/top.mp4",
+              "bytes": 67805224,
+              "codec": "avc1",
+              "width": 1024,
+              "height": 1072,
+              "duration_s": 1203.467
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_181307_paper_twopairs_full_high_copus5_01/wrist.mp4",
+              "bytes": 10914333,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 1202.667
+            }
+          },
+          "session": "20260910_181307_paper_twopairs_full_high_copus5_01",
+          "arm": "left",
+          "report": "explicit success"
+        },
+        {
+          "trial": 2,
+          "success": true,
+          "minutes": 31.9,
+          "stamp": "20260910_181323",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-opus5_high-t02",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_181323_paper_twopairs_full_high_copus5_right_02/top.mp4",
+              "bytes": 87067755,
+              "codec": "avc1",
+              "width": 880,
+              "height": 808,
+              "duration_s": 1998.6
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_181323_paper_twopairs_full_high_copus5_right_02/wrist.mp4",
+              "bytes": 23017906,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 1997.5
+            }
+          },
+          "session": "20260910_181323_paper_twopairs_full_high_copus5_right_02",
+          "arm": "right",
+          "report": "explicit success"
+        },
+        {
+          "trial": 3,
+          "success": true,
+          "minutes": 14.4,
+          "stamp": "20260910_183357",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-opus5_high-t03",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_183357_paper_twopairs_full_high_copus5_03/top.mp4",
+              "bytes": 55448632,
+              "codec": "avc1",
+              "width": 1024,
+              "height": 1072,
+              "duration_s": 918.467
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_183357_paper_twopairs_full_high_copus5_03/wrist.mp4",
+              "bytes": 9404179,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 917.7
+            }
+          },
+          "session": "20260910_183357_paper_twopairs_full_high_copus5_03",
+          "arm": "left",
+          "report": "explicit success"
+        },
+        {
+          "trial": 4,
+          "success": true,
+          "minutes": 25.5,
+          "stamp": "20260910_190043",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-opus5_high-t04",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_190043_paper_twopairs_full_high_copus5_right_04/top.mp4",
+              "bytes": 68069172,
+              "codec": "avc1",
+              "width": 880,
+              "height": 808,
+              "duration_s": 1578.534
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_190043_paper_twopairs_full_high_copus5_right_04/wrist.mp4",
+              "bytes": 15004449,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 1577.667
+            }
+          },
+          "session": "20260910_190043_paper_twopairs_full_high_copus5_right_04",
+          "arm": "right",
+          "report": "explicit success"
+        },
+        {
+          "trial": 5,
+          "success": true,
+          "minutes": 20.0,
+          "stamp": "20260910_185014",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-opus5_high-t05",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_185014_paper_twopairs_full_high_copus5_05/top.mp4",
+              "bytes": 77789481,
+              "codec": "avc1",
+              "width": 1024,
+              "height": 1072,
+              "duration_s": 1278.467
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_185014_paper_twopairs_full_high_copus5_05/wrist.mp4",
+              "bytes": 12971823,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 1277.834
+            }
+          },
+          "session": "20260910_185014_paper_twopairs_full_high_copus5_05",
+          "arm": "left",
+          "report": "explicit success"
+        }
+      ],
+      "n": 5,
+      "wins": 5,
+      "with_video": 5,
+      "mean_success_minutes": 22.2
+    },
+    {
+      "key": "fable_high",
+      "model": "Claude Fable 5.1",
+      "harness": "Claude Code",
+      "effort": "high",
+      "rows": [
+        {
+          "trial": 1,
+          "success": true,
+          "minutes": 25.2,
+          "stamp": "20260910_192826",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-fable_high-t01",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_192826_paper_twopairs_full_high_cfable51_right_01/top.mp4",
+              "bytes": 74233143,
+              "codec": "avc1",
+              "width": 880,
+              "height": 808,
+              "duration_s": 1638.534
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_192826_paper_twopairs_full_high_cfable51_right_01/wrist.mp4",
+              "bytes": 17220662,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 1637.8
+            }
+          },
+          "session": "20260910_192826_paper_twopairs_full_high_cfable51_right_01",
+          "arm": "right",
+          "report": "explicit success"
+        },
+        {
+          "trial": 2,
+          "success": true,
+          "minutes": 39.8,
+          "stamp": "20260910_195913",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-fable_high-t02",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_195913_paper_twopairs_full_high_cfable51_right_02/top.mp4",
+              "bytes": 115723079,
+              "codec": "avc1",
+              "width": 880,
+              "height": 808,
+              "duration_s": 2448.667
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_195913_paper_twopairs_full_high_cfable51_right_02/wrist.mp4",
+              "bytes": 29499577,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 2447.534
+            }
+          },
+          "session": "20260910_195913_paper_twopairs_full_high_cfable51_right_02",
+          "arm": "right",
+          "report": "explicit success"
+        },
+        {
+          "trial": 3,
+          "success": true,
+          "minutes": 18.3,
+          "stamp": "20260910_204037",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-fable_high-t03",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_204037_paper_twopairs_full_high_cfable51_right_03/top.mp4",
+              "bytes": 51997868,
+              "codec": "avc1",
+              "width": 880,
+              "height": 808,
+              "duration_s": 1203.467
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_204037_paper_twopairs_full_high_cfable51_right_03/wrist.mp4",
+              "bytes": 11052656,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 1202.9
+            }
+          },
+          "session": "20260910_204037_paper_twopairs_full_high_cfable51_right_03",
+          "arm": "right",
+          "report": "explicit success"
+        },
+        {
+          "trial": 4,
+          "success": false,
+          "minutes": null,
+          "stamp": "20260910_212726",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-fable_high-t04",
+          "media": {
+            "top": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_212726_paper_twopairs_full_high_cfable51_right_04/top.mp4",
+              "bytes": 110355409,
+              "codec": "avc1",
+              "width": 880,
+              "height": 808,
+              "duration_s": 2403.6
+            },
+            "wrist": {
+              "src": "https://huggingface.co/datasets/Agent-as-Policy/agent-as-policy/resolve/bc7cd0c957528eae309e724970c758906ba54d5e/videos/20260910_212726_paper_twopairs_full_high_cfable51_right_04/wrist.mp4",
+              "bytes": 28008992,
+              "codec": "avc1",
+              "width": 640,
+              "height": 360,
+              "duration_s": 2402.7
+            }
+          },
+          "session": "20260910_212726_paper_twopairs_full_high_cfable51_right_04",
+          "arm": "right",
+          "report": "unclear"
+        },
+        {
+          "trial": 5,
+          "success": false,
+          "minutes": null,
+          "stamp": "20260910_210323",
+          "source": "https://agent-as-policy-2026.github.io/trials.html#t-t2-fable_high-t05",
+          "media": {},
+          "report": "no report"
+        }
+      ],
+      "n": 5,
+      "wins": 3,
+      "with_video": 4,
+      "mean_success_minutes": 27.7
+    }
+  ],
+  "highlights": [
+    {
+      "key": "astra_high",
+      "trial": 5,
+      "src": "https://agent-as-policy-2026.github.io/media/twopair-astra-high-8x.mp4",
+      "speed": 8,
+      "match": "model and unique rounded time",
+      "bytes": 2163733,
+      "codec": "avc1",
+      "width": 1000,
+      "height": 562,
+      "duration_s": 57.52
+    },
+    {
+      "key": "opus5_high",
+      "trial": 3,
+      "src": "https://agent-as-policy-2026.github.io/media/twopair-opus5-8x.mp4",
+      "speed": 8,
+      "match": "model and unique rounded time",
+      "bytes": 2942131,
+      "codec": "avc1",
+      "width": 1000,
+      "height": 562,
+      "duration_s": 95.64
+    },
+    {
+      "key": "terra_high",
+      "trial": 2,
+      "src": "https://agent-as-policy-2026.github.io/media/twopair-terra-failure-8x.mp4",
+      "speed": 8,
+      "match": "model and unique rounded time",
+      "bytes": 1415381,
+      "codec": "avc1",
+      "width": 1000,
+      "height": 562,
+      "duration_s": 45.56
+    },
+    {
+      "key": "sol_high",
+      "trial": 5,
+      "src": "https://agent-as-policy-2026.github.io/media/twopair-sol-8x.mp4",
+      "speed": 8,
+      "match": "model and unique rounded time",
+      "bytes": 1973741,
+      "codec": "avc1",
+      "width": 1000,
+      "height": 562,
+      "duration_s": 64.36
+    }
+  ],
+  "episodes": [
+    {
+      "key": "astra_high",
+      "trial": 5,
+      "source": "https://agent-as-policy-2026.github.io/data/viewer/e1.json",
+      "src": "https://agent-as-policy-2026.github.io/media/uncut-astra-twopair.mp4",
+      "speed": 1,
+      "bytes": 13485791,
+      "codec": "avc1",
+      "width": 720,
+      "height": 540,
+      "duration_s": 513.0,
+      "chapters": [
+        {
+          "run_s": 0.0,
+          "video_s": 0.0
+        },
+        {
+          "run_s": 22.74,
+          "video_s": 22.74
+        },
+        {
+          "run_s": 97.79,
+          "video_s": 97.79
+        },
+        {
+          "run_s": 202.52,
+          "video_s": 202.52
+        },
+        {
+          "run_s": 294.8,
+          "video_s": 294.8
+        },
+        {
+          "run_s": 431.37,
+          "video_s": 431.37
+        }
+      ],
+      "gripper": [
+        {
+          "action": "close",
+          "run_s": 97.79,
+          "video_s": 97.79
+        },
+        {
+          "action": "open",
+          "run_s": 200.37,
+          "video_s": 200.37
+        },
+        {
+          "action": "close",
+          "run_s": 294.8,
+          "video_s": 294.8
+        },
+        {
+          "action": "open",
+          "run_s": 429.45,
+          "video_s": 429.45
+        }
+      ],
+      "errors": [
+        {
+          "code": "SETTLE_MISS",
+          "run_s": 324.4,
+          "video_s": 324.4
+        }
+      ]
+    },
+    {
+      "key": "opus5_high",
+      "trial": 3,
+      "source": "https://agent-as-policy-2026.github.io/data/viewer/e2.json",
+      "src": "https://agent-as-policy-2026.github.io/media/uncut-opus5-twopair.mp4",
+      "speed": 2,
+      "bytes": 10180714,
+      "codec": "avc1",
+      "width": 720,
+      "height": 540,
+      "duration_s": 459.0,
+      "chapters": [
+        {
+          "run_s": 0.0,
+          "video_s": 0.0
+        },
+        {
+          "run_s": 32.22,
+          "video_s": 16.11
+        },
+        {
+          "run_s": 356.27,
+          "video_s": 178.135
+        },
+        {
+          "run_s": 553.33,
+          "video_s": 276.665
+        },
+        {
+          "run_s": 703.08,
+          "video_s": 351.54
+        },
+        {
+          "run_s": 796.43,
+          "video_s": 398.215
+        }
+      ],
+      "gripper": [
+        {
+          "action": "close",
+          "run_s": 356.27,
+          "video_s": 178.135
+        },
+        {
+          "action": "open",
+          "run_s": 551.13,
+          "video_s": 275.565
+        },
+        {
+          "action": "close",
+          "run_s": 703.08,
+          "video_s": 351.54
+        },
+        {
+          "action": "open",
+          "run_s": 794.48,
+          "video_s": 397.24
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
