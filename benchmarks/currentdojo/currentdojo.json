@@ -1,0 +1,3179 @@
+{
+  "schema_version": 1,
+  "source": {
+    "name": "CurrentDojo",
+    "publisher": "Current Robotics",
+    "dataset": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings",
+    "revision": "1e334f65838229c17a60f77f70b83b1a4345b259",
+    "snapshot_utc": "2026-12-13T04:56:30Z",
+    "manifest_url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/resolve/1e334f65838229c17a60f77f70b83b1a4345b259/manifest.csv",
+    "manifest_page": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/manifest.csv",
+    "manifest_sha256": "e9652ddc8b71b47d9f754f76c4dfa32b3d0753d5838110f9f459729f284eaf18",
+    "manifest_bytes": 162611,
+    "dataset_card": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/README.md",
+    "license_tag": "other",
+    "report": "https://current-robotics.com/blog/currentdojo",
+    "leaderboard": "https://current-robotics.com/currentdojo/results/?lang=en"
+  },
+  "method": {
+    "scope": "Published manifest rows grouped by platform, task and model.",
+    "success_rate": "sum(full_success) / n, on a 0 to 1 scale.",
+    "progress": "Mean progress in percent. Partial progress does not count as full success.",
+    "denominator": "One row per scored trial or mobile goal. A goal may combine attempts.",
+    "coverage": "No row means unreported. Model coverage and denominators differ. No pooled ranking.",
+    "examples": "Prefer original, complete, unjoined, uncondensed recordings, then shortest clip and public ID. Null means no matching outcome.",
+    "duration": "seconds is the edited clip length. full_seconds is the reported duration, or null if absent."
+  },
+  "coverage": {
+    "records": 860,
+    "tasks": 18,
+    "models": 9,
+    "groups": 116,
+    "unreported_groups": 46,
+    "by_model": [
+      {
+        "model": "Claude Fable 5.2",
+        "tasks": 18,
+        "records": 130,
+        "groups_by_n": {
+          "10": 8,
+          "5": 10
+        }
+      },
+      {
+        "model": "Claude Opus 5.5",
+        "tasks": 12,
+        "records": 100,
+        "groups_by_n": {
+          "10": 8,
+          "5": 4
+        }
+      },
+      {
+        "model": "GPT-6.2 Astra",
+        "tasks": 18,
+        "records": 130,
+        "groups_by_n": {
+          "10": 8,
+          "5": 10
+        }
+      },
+      {
+        "model": "GPT-6.2 Sol",
+        "tasks": 12,
+        "records": 100,
+        "groups_by_n": {
+          "10": 8,
+          "5": 4
+        }
+      },
+      {
+        "model": "GPT-6.3 Astra",
+        "tasks": 18,
+        "records": 90,
+        "groups_by_n": {
+          "5": 18
+        }
+      },
+      {
+        "model": "Gemini 4 Argon",
+        "tasks": 4,
+        "records": 20,
+        "groups_by_n": {
+          "5": 4
+        }
+      },
+      {
+        "model": "Gemini 4 Carbon",
+        "tasks": 8,
+        "records": 80,
+        "groups_by_n": {
+          "10": 8
+        }
+      },
+      {
+        "model": "Gemini 4 Hydrogen",
+        "tasks": 8,
+        "records": 80,
+        "groups_by_n": {
+          "10": 8
+        }
+      },
+      {
+        "model": "Gemini 4 Neon",
+        "tasks": 18,
+        "records": 130,
+        "groups_by_n": {
+          "10": 8,
+          "5": 10
+        }
+      }
+    ]
+  },
+  "recording_flags": {
+    "20×": 858,
+    "partial": 31,
+    "condensed": 51,
+    "joined": 13,
+    "substitute": 2,
+    "missing_full_seconds": 44
+  },
+  "groups": [
+    {
+      "platform": "dexterous",
+      "task": "Pen insertion",
+      "task_id": "pen-insertion",
+      "model": "Claude Fable 5.2",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 1,
+      "success_rate": 0.2,
+      "mean_progress_pct": 40.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-ad88b4d45103",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/dexterous-hands/pen-insertion/CD-ad88b4d45103.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 221.32,
+          "full_seconds": 2637.2
+        },
+        "failure": {
+          "public_id": "CD-2374711ca2f0",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/dexterous-hands/pen-insertion/CD-2374711ca2f0.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 159.08,
+          "full_seconds": 1970.92
+        }
+      }
+    },
+    {
+      "platform": "dexterous",
+      "task": "Pen insertion",
+      "task_id": "pen-insertion",
+      "model": "GPT-6.2 Astra",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 4,
+      "success_rate": 0.8,
+      "mean_progress_pct": 80.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-5df88582a134",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/dexterous-hands/pen-insertion/CD-5df88582a134.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 94.12,
+          "full_seconds": 728.36
+        },
+        "failure": {
+          "public_id": "CD-52c31383c0e7",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/dexterous-hands/pen-insertion/CD-52c31383c0e7.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 130.08,
+          "full_seconds": 1090.13
+        }
+      }
+    },
+    {
+      "platform": "dexterous",
+      "task": "Pen insertion",
+      "task_id": "pen-insertion",
+      "model": "GPT-6.3 Astra",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 4,
+      "success_rate": 0.8,
+      "mean_progress_pct": 90.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-64231844dac2",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/dexterous-hands/pen-insertion/CD-64231844dac2.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 112.32,
+          "full_seconds": 338.44
+        },
+        "failure": {
+          "public_id": "CD-e96f74100676",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/dexterous-hands/pen-insertion/CD-e96f74100676.mp4",
+          "progress_pct": 50.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 107.96,
+          "full_seconds": 308.08
+        }
+      }
+    },
+    {
+      "platform": "dexterous",
+      "task": "Pen insertion",
+      "task_id": "pen-insertion",
+      "model": "Gemini 4 Neon",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 20.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-7b12f573d481",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/dexterous-hands/pen-insertion/CD-7b12f573d481.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 76.64,
+          "full_seconds": 947.92
+        }
+      }
+    },
+    {
+      "platform": "dexterous",
+      "task": "Screw in bulb",
+      "task_id": "screw-in-bulb",
+      "model": "Claude Fable 5.2",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 25.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-5ea673a23f06",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/dexterous-hands/screw-in-bulb/CD-5ea673a23f06.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 112.16,
+          "full_seconds": 1060.44
+        }
+      }
+    },
+    {
+      "platform": "dexterous",
+      "task": "Screw in bulb",
+      "task_id": "screw-in-bulb",
+      "model": "GPT-6.2 Astra",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 2,
+      "success_rate": 0.4,
+      "mean_progress_pct": 75.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-5dc80e47f3ba",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/dexterous-hands/screw-in-bulb/CD-5dc80e47f3ba.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 121.84,
+          "full_seconds": 662.68
+        },
+        "failure": {
+          "public_id": "CD-3061915e9403",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/dexterous-hands/screw-in-bulb/CD-3061915e9403.mp4",
+          "progress_pct": 75.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 139.84,
+          "full_seconds": 640.28
+        }
+      }
+    },
+    {
+      "platform": "dexterous",
+      "task": "Screw in bulb",
+      "task_id": "screw-in-bulb",
+      "model": "GPT-6.3 Astra",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 4,
+      "success_rate": 0.8,
+      "mean_progress_pct": 95.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-9eacb3306077",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/dexterous-hands/screw-in-bulb/CD-9eacb3306077.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 92.6,
+          "full_seconds": 281.56
+        },
+        "failure": {
+          "public_id": "CD-8ae5e4e0e7fe",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/dexterous-hands/screw-in-bulb/CD-8ae5e4e0e7fe.mp4",
+          "progress_pct": 75.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 257.36,
+          "full_seconds": 725.16
+        }
+      }
+    },
+    {
+      "platform": "dexterous",
+      "task": "Screw in bulb",
+      "task_id": "screw-in-bulb",
+      "model": "Gemini 4 Neon",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 2,
+      "success_rate": 0.4,
+      "mean_progress_pct": 55.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-4e4bfd87a3af",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/dexterous-hands/screw-in-bulb/CD-4e4bfd87a3af.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 129.64,
+          "full_seconds": 1388.24
+        },
+        "failure": {
+          "public_id": "CD-14ceb128b881",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/dexterous-hands/screw-in-bulb/CD-14ceb128b881.mp4",
+          "progress_pct": 25.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 38.04,
+          "full_seconds": 296.68
+        }
+      }
+    },
+    {
+      "platform": "dexterous",
+      "task": "Upright bottle",
+      "task_id": "upright-bottle",
+      "model": "Claude Fable 5.2",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 2,
+      "success_rate": 0.4,
+      "mean_progress_pct": 70.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-d9840f3196c9",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/dexterous-hands/upright-bottle/CD-d9840f3196c9.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 112.52,
+          "full_seconds": 879.48
+        },
+        "failure": {
+          "public_id": "CD-b05a30f5e1c2",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/dexterous-hands/upright-bottle/CD-b05a30f5e1c2.mp4",
+          "progress_pct": 50.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 78.52,
+          "full_seconds": 549.76
+        }
+      }
+    },
+    {
+      "platform": "dexterous",
+      "task": "Upright bottle",
+      "task_id": "upright-bottle",
+      "model": "GPT-6.2 Astra",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 4,
+      "success_rate": 0.8,
+      "mean_progress_pct": 80.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-25c8da761f81",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/dexterous-hands/upright-bottle/CD-25c8da761f81.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 72.04,
+          "full_seconds": 448.68
+        },
+        "failure": {
+          "public_id": "CD-2564097e2623",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/dexterous-hands/upright-bottle/CD-2564097e2623.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 64.16,
+          "full_seconds": 513.73
+        }
+      }
+    },
+    {
+      "platform": "dexterous",
+      "task": "Upright bottle",
+      "task_id": "upright-bottle",
+      "model": "GPT-6.3 Astra",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 5,
+      "success_rate": 1.0,
+      "mean_progress_pct": 100.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-63cbecc591b3",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/dexterous-hands/upright-bottle/CD-63cbecc591b3.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 85.52,
+          "full_seconds": 259.88
+        },
+        "failure": null
+      }
+    },
+    {
+      "platform": "dexterous",
+      "task": "Upright bottle",
+      "task_id": "upright-bottle",
+      "model": "Gemini 4 Neon",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 3,
+      "success_rate": 0.6,
+      "mean_progress_pct": 60.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-84245ec125d6",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/dexterous-hands/upright-bottle/CD-84245ec125d6.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 76.72,
+          "full_seconds": 506.24
+        },
+        "failure": {
+          "public_id": "CD-852a0f607f0b",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/dexterous-hands/upright-bottle/CD-852a0f607f0b.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 96.36,
+          "full_seconds": 869.92
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Bowl stacking",
+      "task_id": "bowl-stacking",
+      "model": "Claude Fable 5.2",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 8,
+      "success_rate": 0.8,
+      "mean_progress_pct": 90.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-9f9df936055a",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/bowl-stacking/CD-9f9df936055a.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 45.0,
+          "full_seconds": 245.25
+        },
+        "failure": {
+          "public_id": "CD-079326d58f57",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/bowl-stacking/CD-079326d58f57.mp4",
+          "progress_pct": 50.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 75.0,
+          "full_seconds": 676.12
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Bowl stacking",
+      "task_id": "bowl-stacking",
+      "model": "Claude Opus 5.5",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 1,
+      "success_rate": 0.1,
+      "mean_progress_pct": 35.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-8537fd3466bc",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/bowl-stacking/CD-8537fd3466bc.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 152.25,
+          "full_seconds": 1192.75
+        },
+        "failure": {
+          "public_id": "CD-cafdcab20e56",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/bowl-stacking/CD-cafdcab20e56.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 58.75,
+          "full_seconds": 438.0
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Bowl stacking",
+      "task_id": "bowl-stacking",
+      "model": "GPT-6.2 Astra",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 5,
+      "success_rate": 0.5,
+      "mean_progress_pct": 75.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-ddf04e786fc3",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/bowl-stacking/CD-ddf04e786fc3.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 34.75,
+          "full_seconds": 115.12
+        },
+        "failure": {
+          "public_id": "CD-be642d606190",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/bowl-stacking/CD-be642d606190.mp4",
+          "progress_pct": 75.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 40.88,
+          "full_seconds": 174.25
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Bowl stacking",
+      "task_id": "bowl-stacking",
+      "model": "GPT-6.2 Sol",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 4,
+      "success_rate": 0.4,
+      "mean_progress_pct": 50.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-42400ea784c0",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/bowl-stacking/CD-42400ea784c0.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 39.0,
+          "full_seconds": 187.5
+        },
+        "failure": {
+          "public_id": "CD-9218c988eb6d",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/bowl-stacking/CD-9218c988eb6d.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 51.88,
+          "full_seconds": 275.5
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Bowl stacking",
+      "task_id": "bowl-stacking",
+      "model": "GPT-6.3 Astra",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 4,
+      "success_rate": 0.8,
+      "mean_progress_pct": 95.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-755f8b3bc84f",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/fixed-base-bimanual/bowl-stacking/CD-755f8b3bc84f.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 49.5,
+          "full_seconds": 270.75
+        },
+        "failure": {
+          "public_id": "CD-b3d200b100d1",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/fixed-base-bimanual/bowl-stacking/CD-b3d200b100d1.mp4",
+          "progress_pct": 75.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 102.0,
+          "full_seconds": 694.0
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Bowl stacking",
+      "task_id": "bowl-stacking",
+      "model": "Gemini 4 Carbon",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 8,
+      "success_rate": 0.8,
+      "mean_progress_pct": 90.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-991150ce00fe",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/bowl-stacking/CD-991150ce00fe.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 59.38,
+          "full_seconds": 583.75
+        },
+        "failure": {
+          "public_id": "CD-07c78137cc27",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/bowl-stacking/CD-07c78137cc27.mp4",
+          "progress_pct": 50.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 53.75,
+          "full_seconds": 461.12
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Bowl stacking",
+      "task_id": "bowl-stacking",
+      "model": "Gemini 4 Hydrogen",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 3,
+      "success_rate": 0.3,
+      "mean_progress_pct": 55.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-3d32546bc982",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/bowl-stacking/CD-3d32546bc982.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 43.25,
+          "full_seconds": 302.38
+        },
+        "failure": {
+          "public_id": "CD-42dec8255f7f",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/bowl-stacking/CD-42dec8255f7f.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 22.88,
+          "full_seconds": 156.38
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Bowl stacking",
+      "task_id": "bowl-stacking",
+      "model": "Gemini 4 Neon",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 9,
+      "success_rate": 0.9,
+      "mean_progress_pct": 95.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-b10ef7be1e4a",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/bowl-stacking/CD-b10ef7be1e4a.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 48.25,
+          "full_seconds": 412.12
+        },
+        "failure": {
+          "public_id": "CD-940856993901",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/bowl-stacking/CD-940856993901.mp4",
+          "progress_pct": 50.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 89.25,
+          "full_seconds": 802.0
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Button pressing",
+      "task_id": "button-pressing",
+      "model": "Claude Fable 5.2",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 7,
+      "success_rate": 0.7,
+      "mean_progress_pct": 85.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-d5b4cb619b69",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/button-pressing/CD-d5b4cb619b69.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 25.0,
+          "full_seconds": 151.0
+        },
+        "failure": {
+          "public_id": "CD-bf78ac5899ec",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/button-pressing/CD-bf78ac5899ec.mp4",
+          "progress_pct": 50.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 25.62,
+          "full_seconds": 173.75
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Button pressing",
+      "task_id": "button-pressing",
+      "model": "Claude Opus 5.5",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 8,
+      "success_rate": 0.8,
+      "mean_progress_pct": 90.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-6fb2f76bacba",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/button-pressing/CD-6fb2f76bacba.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 28.75,
+          "full_seconds": 116.12
+        },
+        "failure": {
+          "public_id": "CD-9a848ec64f20",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/button-pressing/CD-9a848ec64f20.mp4",
+          "progress_pct": 50.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 38.38,
+          "full_seconds": 226.75
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Button pressing",
+      "task_id": "button-pressing",
+      "model": "GPT-6.2 Astra",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 5,
+      "success_rate": 0.5,
+      "mean_progress_pct": 75.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-420684ece1a3",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/button-pressing/CD-420684ece1a3.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 23.12,
+          "full_seconds": 100.62
+        },
+        "failure": {
+          "public_id": "CD-532a5e9c26a4",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/button-pressing/CD-532a5e9c26a4.mp4",
+          "progress_pct": 50.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 20.62,
+          "full_seconds": 75.12
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Button pressing",
+      "task_id": "button-pressing",
+      "model": "GPT-6.2 Sol",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 3,
+      "success_rate": 0.3,
+      "mean_progress_pct": 55.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-89f341dc8724",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/button-pressing/CD-89f341dc8724.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 43.38,
+          "full_seconds": 228.0
+        },
+        "failure": {
+          "public_id": "CD-95c300c18725",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/button-pressing/CD-95c300c18725.mp4",
+          "progress_pct": 50.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 26.38,
+          "full_seconds": 103.12
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Button pressing",
+      "task_id": "button-pressing",
+      "model": "GPT-6.3 Astra",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 2,
+      "success_rate": 0.4,
+      "mean_progress_pct": 60.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-8b23052b3eea",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/fixed-base-bimanual/button-pressing/CD-8b23052b3eea.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 34.38,
+          "full_seconds": 210.38
+        },
+        "failure": {
+          "public_id": "CD-9b4b5a15db06",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/fixed-base-bimanual/button-pressing/CD-9b4b5a15db06.mp4",
+          "progress_pct": 50.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 35.62,
+          "full_seconds": 221.5
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Button pressing",
+      "task_id": "button-pressing",
+      "model": "Gemini 4 Carbon",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 6,
+      "success_rate": 0.6,
+      "mean_progress_pct": 80.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-2c2f75dd7bbd",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/button-pressing/CD-2c2f75dd7bbd.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 39.25,
+          "full_seconds": 353.62
+        },
+        "failure": {
+          "public_id": "CD-ff01118ffb88",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/button-pressing/CD-ff01118ffb88.mp4",
+          "progress_pct": 50.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 48.0,
+          "full_seconds": 444.25
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Button pressing",
+      "task_id": "button-pressing",
+      "model": "Gemini 4 Hydrogen",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 3,
+      "success_rate": 0.3,
+      "mean_progress_pct": 60.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-49d9dcb36a44",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/button-pressing/CD-49d9dcb36a44.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 27.75,
+          "full_seconds": 182.38
+        },
+        "failure": {
+          "public_id": "CD-2df1a43b2ab9",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/button-pressing/CD-2df1a43b2ab9.mp4",
+          "progress_pct": 50.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 24.12,
+          "full_seconds": 129.88
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Button pressing",
+      "task_id": "button-pressing",
+      "model": "Gemini 4 Neon",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 6,
+      "success_rate": 0.6,
+      "mean_progress_pct": 80.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-1861988e21f3",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/button-pressing/CD-1861988e21f3.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 52.88,
+          "full_seconds": 561.0
+        },
+        "failure": {
+          "public_id": "CD-456bb9a2662d",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/button-pressing/CD-456bb9a2662d.mp4",
+          "progress_pct": 50.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 36.62,
+          "full_seconds": 371.88
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Color memory",
+      "task_id": "color-memory",
+      "model": "Claude Fable 5.2",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 2,
+      "success_rate": 0.2,
+      "mean_progress_pct": 20.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-42c32284aa82",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/color-memory/CD-42c32284aa82.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 126.0,
+          "full_seconds": 1079.75
+        },
+        "failure": {
+          "public_id": "CD-612ccdb9bc0b",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/color-memory/CD-612ccdb9bc0b.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 56.12,
+          "full_seconds": 708.25
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Color memory",
+      "task_id": "color-memory",
+      "model": "Claude Opus 5.5",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 0.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-060364868787",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/color-memory/CD-060364868787.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 35.88,
+          "full_seconds": 231.38
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Color memory",
+      "task_id": "color-memory",
+      "model": "GPT-6.2 Astra",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 2,
+      "success_rate": 0.2,
+      "mean_progress_pct": 62.5,
+      "examples": {
+        "success": {
+          "public_id": "CD-214607500074",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/color-memory/CD-214607500074.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 77.38,
+          "full_seconds": 266.75
+        },
+        "failure": {
+          "public_id": "CD-e25f2e9f465d",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/color-memory/CD-e25f2e9f465d.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 55.0,
+          "full_seconds": 278.5
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Color memory",
+      "task_id": "color-memory",
+      "model": "GPT-6.2 Sol",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 15.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-f6ab197d0e69",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/color-memory/CD-f6ab197d0e69.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 49.75,
+          "full_seconds": 224.38
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Color memory",
+      "task_id": "color-memory",
+      "model": "GPT-6.3 Astra",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 5,
+      "success_rate": 1.0,
+      "mean_progress_pct": 100.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-e458ee2db1df",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/fixed-base-bimanual/color-memory/CD-e458ee2db1df.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 93.88,
+          "full_seconds": 537.5
+        },
+        "failure": null
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Color memory",
+      "task_id": "color-memory",
+      "model": "Gemini 4 Carbon",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 3,
+      "success_rate": 0.3,
+      "mean_progress_pct": 52.5,
+      "examples": {
+        "success": {
+          "public_id": "CD-88404b84adbf",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/color-memory/CD-88404b84adbf.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 85.12,
+          "full_seconds": 714.25
+        },
+        "failure": {
+          "public_id": "CD-7907bf56d7b9",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/color-memory/CD-7907bf56d7b9.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 59.38,
+          "full_seconds": 745.62
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Color memory",
+      "task_id": "color-memory",
+      "model": "Gemini 4 Hydrogen",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 10.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-5809156159cf",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/color-memory/CD-5809156159cf.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 42.75,
+          "full_seconds": 342.12
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Color memory",
+      "task_id": "color-memory",
+      "model": "Gemini 4 Neon",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 4,
+      "success_rate": 0.4,
+      "mean_progress_pct": 62.5,
+      "examples": {
+        "success": {
+          "public_id": "CD-f4e20f3a4699",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/color-memory/CD-f4e20f3a4699.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 91.88,
+          "full_seconds": 708.62
+        },
+        "failure": {
+          "public_id": "CD-a0580ccd3be0",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/color-memory/CD-a0580ccd3be0.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 40.38,
+          "full_seconds": 320.12
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Draw a triangle",
+      "task_id": "draw-a-triangle",
+      "model": "Claude Fable 5.2",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 37.5,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-36eeba67d733",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/draw-a-triangle/CD-36eeba67d733.mp4",
+          "progress_pct": 50.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 73.75,
+          "full_seconds": 811.88
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Draw a triangle",
+      "task_id": "draw-a-triangle",
+      "model": "Claude Opus 5.5",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 25.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-4438b2acb81b",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/draw-a-triangle/CD-4438b2acb81b.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 18.12,
+          "full_seconds": 79.25
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Draw a triangle",
+      "task_id": "draw-a-triangle",
+      "model": "GPT-6.2 Astra",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 2,
+      "success_rate": 0.2,
+      "mean_progress_pct": 55.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-a10d9f9e0716",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/draw-a-triangle/CD-a10d9f9e0716.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 36.5,
+          "full_seconds": 213.12
+        },
+        "failure": {
+          "public_id": "CD-509e3108e1b3",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/draw-a-triangle/CD-509e3108e1b3.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 19.62,
+          "full_seconds": 106.12
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Draw a triangle",
+      "task_id": "draw-a-triangle",
+      "model": "GPT-6.2 Sol",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 2,
+      "success_rate": 0.2,
+      "mean_progress_pct": 55.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-1bcaae9d5e7a",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/draw-a-triangle/CD-1bcaae9d5e7a.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 55.12,
+          "full_seconds": 472.0
+        },
+        "failure": {
+          "public_id": "CD-d72591cecead",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/draw-a-triangle/CD-d72591cecead.mp4",
+          "progress_pct": 50.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 66.5,
+          "full_seconds": 550.0
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Draw a triangle",
+      "task_id": "draw-a-triangle",
+      "model": "GPT-6.3 Astra",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 2,
+      "success_rate": 0.4,
+      "mean_progress_pct": 70.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-2092dea51017",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/fixed-base-bimanual/draw-a-triangle/CD-2092dea51017.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 86.75,
+          "full_seconds": 582.12
+        },
+        "failure": {
+          "public_id": "CD-5d364ec8d7f1",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/fixed-base-bimanual/draw-a-triangle/CD-5d364ec8d7f1.mp4",
+          "progress_pct": 50.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 96.5,
+          "full_seconds": 649.38
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Draw a triangle",
+      "task_id": "draw-a-triangle",
+      "model": "Gemini 4 Carbon",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 4,
+      "success_rate": 0.4,
+      "mean_progress_pct": 65.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-3b47d0388311",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/draw-a-triangle/CD-3b47d0388311.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 70.75,
+          "full_seconds": 876.88
+        },
+        "failure": {
+          "public_id": "CD-a097ecb5649e",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/draw-a-triangle/CD-a097ecb5649e.mp4",
+          "progress_pct": 25.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 67.75,
+          "full_seconds": 940.62
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Draw a triangle",
+      "task_id": "draw-a-triangle",
+      "model": "Gemini 4 Hydrogen",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 40.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-40b3a9890ff7",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/draw-a-triangle/CD-40b3a9890ff7.mp4",
+          "progress_pct": 50.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 57.0,
+          "full_seconds": 576.38
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Draw a triangle",
+      "task_id": "draw-a-triangle",
+      "model": "Gemini 4 Neon",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 2,
+      "success_rate": 0.2,
+      "mean_progress_pct": 52.5,
+      "examples": {
+        "success": {
+          "public_id": "CD-709c124736df",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/draw-a-triangle/CD-709c124736df.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 88.12,
+          "full_seconds": 1062.38
+        },
+        "failure": {
+          "public_id": "CD-6f98ccf3fecd",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/draw-a-triangle/CD-6f98ccf3fecd.mp4",
+          "progress_pct": 25.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 51.38,
+          "full_seconds": 592.0
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Pack and pour",
+      "task_id": "pack-and-pour",
+      "model": "Claude Fable 5.2",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 1,
+      "success_rate": 0.1,
+      "mean_progress_pct": 51.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-b92229883d24",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/pack-and-pour/CD-b92229883d24.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 96.5,
+          "full_seconds": 939.25
+        },
+        "failure": {
+          "public_id": "CD-c65a318bf016",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/pack-and-pour/CD-c65a318bf016.mp4",
+          "progress_pct": 60.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 83.12,
+          "full_seconds": 926.5
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Pack and pour",
+      "task_id": "pack-and-pour",
+      "model": "Claude Opus 5.5",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 44.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-287b33504d23",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/pack-and-pour/CD-287b33504d23.mp4",
+          "progress_pct": 30.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 69.0,
+          "full_seconds": 552.25
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Pack and pour",
+      "task_id": "pack-and-pour",
+      "model": "GPT-6.2 Astra",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 52.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-5a31fa3dea2b",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/pack-and-pour/CD-5a31fa3dea2b.mp4",
+          "progress_pct": 30.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 51.38,
+          "full_seconds": 240.38
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Pack and pour",
+      "task_id": "pack-and-pour",
+      "model": "GPT-6.2 Sol",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 50.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-df47b7594eb3",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/pack-and-pour/CD-df47b7594eb3.mp4",
+          "progress_pct": 30.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 35.62,
+          "full_seconds": 161.5
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Pack and pour",
+      "task_id": "pack-and-pour",
+      "model": "GPT-6.3 Astra",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 34.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-cba0dde4a9ea",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/fixed-base-bimanual/pack-and-pour/CD-cba0dde4a9ea.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 27.38,
+          "full_seconds": 166.25
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Pack and pour",
+      "task_id": "pack-and-pour",
+      "model": "Gemini 4 Carbon",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 27.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-f01b8c5bdffa",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/pack-and-pour/CD-f01b8c5bdffa.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 49.0,
+          "full_seconds": 546.75
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Pack and pour",
+      "task_id": "pack-and-pour",
+      "model": "Gemini 4 Hydrogen",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 42.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-1e154fb151fb",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/pack-and-pour/CD-1e154fb151fb.mp4",
+          "progress_pct": 30.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 59.38,
+          "full_seconds": 356.5
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Pack and pour",
+      "task_id": "pack-and-pour",
+      "model": "Gemini 4 Neon",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 68.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-26f4485215db",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/pack-and-pour/CD-26f4485215db.mp4",
+          "progress_pct": 60.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 94.38,
+          "full_seconds": 920.5
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Play xylophone",
+      "task_id": "play-xylophone",
+      "model": "Claude Fable 5.2",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 1,
+      "success_rate": 0.1,
+      "mean_progress_pct": 50.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-0d5c5503d0ec",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/play-xylophone/CD-0d5c5503d0ec.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 226.38,
+          "full_seconds": 865.62
+        },
+        "failure": {
+          "public_id": "CD-c25c78ebc909",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/play-xylophone/CD-c25c78ebc909.mp4",
+          "progress_pct": 50.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 52.25,
+          "full_seconds": 517.88
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Play xylophone",
+      "task_id": "play-xylophone",
+      "model": "Claude Opus 5.5",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 25.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-3f65ed14bb6c",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/play-xylophone/CD-3f65ed14bb6c.mp4",
+          "progress_pct": 25.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 51.38,
+          "full_seconds": 379.25
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Play xylophone",
+      "task_id": "play-xylophone",
+      "model": "GPT-6.2 Astra",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 3,
+      "success_rate": 0.3,
+      "mean_progress_pct": 52.5,
+      "examples": {
+        "success": {
+          "public_id": "CD-0100d5d8fe59",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/play-xylophone/CD-0100d5d8fe59.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 40.0,
+          "full_seconds": 207.0
+        },
+        "failure": {
+          "public_id": "CD-1c3e40e7cb44",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/play-xylophone/CD-1c3e40e7cb44.mp4",
+          "progress_pct": 25.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 43.38,
+          "full_seconds": 219.12
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Play xylophone",
+      "task_id": "play-xylophone",
+      "model": "GPT-6.2 Sol",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 30.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-136a6c2fea33",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/play-xylophone/CD-136a6c2fea33.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 32.12,
+          "full_seconds": 138.88
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Play xylophone",
+      "task_id": "play-xylophone",
+      "model": "GPT-6.3 Astra",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 1,
+      "success_rate": 0.2,
+      "mean_progress_pct": 60.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-0a5063bd7f33",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/fixed-base-bimanual/play-xylophone/CD-0a5063bd7f33.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 114.62,
+          "full_seconds": 927.38
+        },
+        "failure": {
+          "public_id": "CD-99ffe3bd0fbd",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/fixed-base-bimanual/play-xylophone/CD-99ffe3bd0fbd.mp4",
+          "progress_pct": 50.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 50.25,
+          "full_seconds": 274.5
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Play xylophone",
+      "task_id": "play-xylophone",
+      "model": "Gemini 4 Carbon",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 7.5,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-2a95aa6797f8",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/play-xylophone/CD-2a95aa6797f8.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 27.38,
+          "full_seconds": 228.12
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Play xylophone",
+      "task_id": "play-xylophone",
+      "model": "Gemini 4 Hydrogen",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 22.5,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-dffb49619f0a",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/play-xylophone/CD-dffb49619f0a.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 33.75,
+          "full_seconds": 302.12
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Play xylophone",
+      "task_id": "play-xylophone",
+      "model": "Gemini 4 Neon",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 2,
+      "success_rate": 0.2,
+      "mean_progress_pct": 45.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-7d13d76c6d05",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/play-xylophone/CD-7d13d76c6d05.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 69.62,
+          "full_seconds": 627.62
+        },
+        "failure": {
+          "public_id": "CD-70135b180e1e",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/play-xylophone/CD-70135b180e1e.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 59.38,
+          "full_seconds": 712.38
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Toaster loading",
+      "task_id": "toaster-loading",
+      "model": "Claude Fable 5.2",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 30.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-78d88deb1895",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/toaster-loading/CD-78d88deb1895.mp4",
+          "progress_pct": 25.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 118.5,
+          "full_seconds": 1607.88
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Toaster loading",
+      "task_id": "toaster-loading",
+      "model": "Claude Opus 5.5",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 27.5,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-7488d786c89e",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/toaster-loading/CD-7488d786c89e.mp4",
+          "progress_pct": 25.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 52.12,
+          "full_seconds": 226.25
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Toaster loading",
+      "task_id": "toaster-loading",
+      "model": "GPT-6.2 Astra",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 30.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-7f115f6dff64",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/toaster-loading/CD-7f115f6dff64.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 22.62,
+          "full_seconds": 106.25
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Toaster loading",
+      "task_id": "toaster-loading",
+      "model": "GPT-6.2 Sol",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 1,
+      "success_rate": 0.1,
+      "mean_progress_pct": 22.5,
+      "examples": {
+        "success": {
+          "public_id": "CD-98c122fc9028",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/toaster-loading/CD-98c122fc9028.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 56.62,
+          "full_seconds": 375.38
+        },
+        "failure": {
+          "public_id": "CD-b883eb0b729a",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/toaster-loading/CD-b883eb0b729a.mp4",
+          "progress_pct": 25.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 42.5,
+          "full_seconds": 243.25
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Toaster loading",
+      "task_id": "toaster-loading",
+      "model": "GPT-6.3 Astra",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 4,
+      "success_rate": 0.8,
+      "mean_progress_pct": 90.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-b76e82510bc1",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/fixed-base-bimanual/toaster-loading/CD-b76e82510bc1.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 112.88,
+          "full_seconds": 663.25
+        },
+        "failure": {
+          "public_id": "CD-e0992bb1e7b7",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/fixed-base-bimanual/toaster-loading/CD-e0992bb1e7b7.mp4",
+          "progress_pct": 50.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 160.88,
+          "full_seconds": 1842.25
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Toaster loading",
+      "task_id": "toaster-loading",
+      "model": "Gemini 4 Carbon",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 1,
+      "success_rate": 0.1,
+      "mean_progress_pct": 42.5,
+      "examples": {
+        "success": {
+          "public_id": "CD-feaaee5bc43d",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/toaster-loading/CD-feaaee5bc43d.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 154.75,
+          "full_seconds": 2002.25
+        },
+        "failure": {
+          "public_id": "CD-f336be902db5",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/toaster-loading/CD-f336be902db5.mp4",
+          "progress_pct": 50.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 73.5,
+          "full_seconds": 921.0
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Toaster loading",
+      "task_id": "toaster-loading",
+      "model": "Gemini 4 Hydrogen",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 25.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-b212a3063db8",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/toaster-loading/CD-b212a3063db8.mp4",
+          "progress_pct": 25.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 63.88,
+          "full_seconds": 647.75
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Toaster loading",
+      "task_id": "toaster-loading",
+      "model": "Gemini 4 Neon",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 2,
+      "success_rate": 0.2,
+      "mean_progress_pct": 55.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-54716ca0f61d",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/toaster-loading/CD-54716ca0f61d.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 93.62,
+          "full_seconds": 865.88
+        },
+        "failure": {
+          "public_id": "CD-a7dbd5b66d3e",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/toaster-loading/CD-a7dbd5b66d3e.mp4",
+          "progress_pct": 25.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 47.25,
+          "full_seconds": 499.62
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Towel folding",
+      "task_id": "towel-folding",
+      "model": "Claude Fable 5.2",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 2,
+      "success_rate": 0.2,
+      "mean_progress_pct": 37.5,
+      "examples": {
+        "success": {
+          "public_id": "CD-458f126862da",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/towel-folding/CD-458f126862da.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 38.5,
+          "full_seconds": 249.0
+        },
+        "failure": {
+          "public_id": "CD-178d98bbfed3",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/towel-folding/CD-178d98bbfed3.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 28.0,
+          "full_seconds": 199.75
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Towel folding",
+      "task_id": "towel-folding",
+      "model": "Claude Opus 5.5",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 3,
+      "success_rate": 0.3,
+      "mean_progress_pct": 42.5,
+      "examples": {
+        "success": {
+          "public_id": "CD-c579a7ffd49a",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/towel-folding/CD-c579a7ffd49a.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 57.0,
+          "full_seconds": 410.12
+        },
+        "failure": {
+          "public_id": "CD-ef82d176c5df",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/towel-folding/CD-ef82d176c5df.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 46.62,
+          "full_seconds": 340.62
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Towel folding",
+      "task_id": "towel-folding",
+      "model": "GPT-6.2 Astra",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 3,
+      "success_rate": 0.3,
+      "mean_progress_pct": 50.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-6cec67cc3426",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/towel-folding/CD-6cec67cc3426.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 29.12,
+          "full_seconds": 101.0
+        },
+        "failure": {
+          "public_id": "CD-aabd961ed713",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/towel-folding/CD-aabd961ed713.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 26.5,
+          "full_seconds": 77.75
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Towel folding",
+      "task_id": "towel-folding",
+      "model": "GPT-6.2 Sol",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 1,
+      "success_rate": 0.1,
+      "mean_progress_pct": 20.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-57a46b7f3ea1",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/towel-folding/CD-57a46b7f3ea1.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 83.12,
+          "full_seconds": 544.75
+        },
+        "failure": {
+          "public_id": "CD-2949b5e7edbf",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/towel-folding/CD-2949b5e7edbf.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 21.75,
+          "full_seconds": 72.12
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Towel folding",
+      "task_id": "towel-folding",
+      "model": "GPT-6.3 Astra",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 5,
+      "success_rate": 1.0,
+      "mean_progress_pct": 100.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-457a425ceeb7",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/fixed-base-bimanual/towel-folding/CD-457a425ceeb7.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 38.5,
+          "full_seconds": 233.75
+        },
+        "failure": null
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Towel folding",
+      "task_id": "towel-folding",
+      "model": "Gemini 4 Carbon",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 1,
+      "success_rate": 0.1,
+      "mean_progress_pct": 17.5,
+      "examples": {
+        "success": {
+          "public_id": "CD-c5cfae0624c9",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/towel-folding/CD-c5cfae0624c9.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 73.62,
+          "full_seconds": 983.25
+        },
+        "failure": {
+          "public_id": "CD-0bed8cc867a7",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/towel-folding/CD-0bed8cc867a7.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 34.38,
+          "full_seconds": 359.62
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Towel folding",
+      "task_id": "towel-folding",
+      "model": "Gemini 4 Hydrogen",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 2,
+      "success_rate": 0.2,
+      "mean_progress_pct": 45.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-f72e1aa5083f",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/towel-folding/CD-f72e1aa5083f.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 66.38,
+          "full_seconds": 523.38
+        },
+        "failure": {
+          "public_id": "CD-70a3c4c7dd09",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/towel-folding/CD-70a3c4c7dd09.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 21.62,
+          "full_seconds": 156.75
+        }
+      }
+    },
+    {
+      "platform": "fixed",
+      "task": "Towel folding",
+      "task_id": "towel-folding",
+      "model": "Gemini 4 Neon",
+      "unit": "trial",
+      "n": 10,
+      "full_success": 5,
+      "success_rate": 0.5,
+      "mean_progress_pct": 57.5,
+      "examples": {
+        "success": {
+          "public_id": "CD-3cd52f224b1e",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/towel-folding/CD-3cd52f224b1e.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 52.5,
+          "full_seconds": 580.5
+        },
+        "failure": {
+          "public_id": "CD-54e26ccacc53",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/fixed-base-bimanual/towel-folding/CD-54e26ccacc53.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 43.88,
+          "full_seconds": 417.12
+        }
+      }
+    },
+    {
+      "platform": "humanoid",
+      "task": "Obstacle crossing",
+      "task_id": "obstacle-crossing",
+      "model": "Claude Fable 5.2",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 25.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-c335edcee8ee",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/humanoid/obstacle-crossing/CD-c335edcee8ee.mp4",
+          "progress_pct": 0.0,
+          "view": "Head camera · 20× during model calls",
+          "seconds": 216.2,
+          "full_seconds": 1284.5
+        }
+      }
+    },
+    {
+      "platform": "humanoid",
+      "task": "Obstacle crossing",
+      "task_id": "obstacle-crossing",
+      "model": "GPT-6.2 Astra",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 2,
+      "success_rate": 0.4,
+      "mean_progress_pct": 75.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-3370d3bb3941",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/humanoid/obstacle-crossing/CD-3370d3bb3941.mp4",
+          "progress_pct": 100.0,
+          "view": "Head camera · 20× while still",
+          "seconds": 416.7,
+          "full_seconds": 812.4
+        },
+        "failure": {
+          "public_id": "CD-67ef1bbff745",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/humanoid/obstacle-crossing/CD-67ef1bbff745.mp4",
+          "progress_pct": 50.0,
+          "view": "Head camera · 20× while still",
+          "seconds": 492.8,
+          "full_seconds": 912.5
+        }
+      }
+    },
+    {
+      "platform": "humanoid",
+      "task": "Obstacle crossing",
+      "task_id": "obstacle-crossing",
+      "model": "GPT-6.3 Astra",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 2,
+      "success_rate": 0.4,
+      "mean_progress_pct": 75.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-f90b830e37de",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/humanoid/obstacle-crossing/CD-f90b830e37de.mp4",
+          "progress_pct": 100.0,
+          "view": "Head camera · 20× during model calls",
+          "seconds": 320.3,
+          "full_seconds": 1014.4
+        },
+        "failure": {
+          "public_id": "CD-913feba3fee2",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/humanoid/obstacle-crossing/CD-913feba3fee2.mp4",
+          "progress_pct": 25.0,
+          "view": "Head camera · 20× during model calls",
+          "seconds": 247.6,
+          "full_seconds": 427.6
+        }
+      }
+    },
+    {
+      "platform": "humanoid",
+      "task": "Obstacle crossing",
+      "task_id": "obstacle-crossing",
+      "model": "Gemini 4 Neon",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 35.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-1bbc1dcd6d8d",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/humanoid/obstacle-crossing/CD-1bbc1dcd6d8d.mp4",
+          "progress_pct": 25.0,
+          "view": "Head camera · 20× during model calls",
+          "seconds": 99.5,
+          "full_seconds": 227.6
+        }
+      }
+    },
+    {
+      "platform": "humanoid",
+      "task": "Paper to bin",
+      "task_id": "paper-to-bin",
+      "model": "Claude Fable 5.2",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 5.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-d3e92deed185",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/humanoid/paper-to-bin/CD-d3e92deed185.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× while still",
+          "seconds": 45.3,
+          "full_seconds": 149.7
+        }
+      }
+    },
+    {
+      "platform": "humanoid",
+      "task": "Paper to bin",
+      "task_id": "paper-to-bin",
+      "model": "GPT-6.2 Astra",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 4,
+      "success_rate": 0.8,
+      "mean_progress_pct": 95.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-faac157a2d18",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/humanoid/paper-to-bin/CD-faac157a2d18.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× while still",
+          "seconds": 145.1,
+          "full_seconds": 257.1
+        },
+        "failure": {
+          "public_id": "CD-dd904ee179d1",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/humanoid/paper-to-bin/CD-dd904ee179d1.mp4",
+          "progress_pct": 75.0,
+          "view": "Three-camera recording · 20× while still",
+          "seconds": 121.5,
+          "full_seconds": 307.1
+        }
+      }
+    },
+    {
+      "platform": "humanoid",
+      "task": "Paper to bin",
+      "task_id": "paper-to-bin",
+      "model": "GPT-6.3 Astra",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 5,
+      "success_rate": 1.0,
+      "mean_progress_pct": 100.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-d3d25943a056",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/humanoid/paper-to-bin/CD-d3d25943a056.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model calls",
+          "seconds": 90.7,
+          "full_seconds": 403.3
+        },
+        "failure": null
+      }
+    },
+    {
+      "platform": "humanoid",
+      "task": "Paper to bin",
+      "task_id": "paper-to-bin",
+      "model": "Gemini 4 Neon",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 10.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-2eb95a0988ca",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/humanoid/paper-to-bin/CD-2eb95a0988ca.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× while still",
+          "seconds": 49.4,
+          "full_seconds": 417.4
+        }
+      }
+    },
+    {
+      "platform": "humanoid",
+      "task": "Towel to washer",
+      "task_id": "towel-to-washer",
+      "model": "Claude Fable 5.2",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 1,
+      "success_rate": 0.2,
+      "mean_progress_pct": 56.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-617a083c7b3a",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/humanoid/towel-to-washer/CD-617a083c7b3a.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× while still",
+          "seconds": 928.5,
+          "full_seconds": 3267.7
+        },
+        "failure": {
+          "public_id": "CD-2a2620ff687e",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/humanoid/towel-to-washer/CD-2a2620ff687e.mp4",
+          "progress_pct": 20.0,
+          "view": "Three-camera recording · 20× while still",
+          "seconds": 315.5,
+          "full_seconds": 1866.4
+        }
+      }
+    },
+    {
+      "platform": "humanoid",
+      "task": "Towel to washer",
+      "task_id": "towel-to-washer",
+      "model": "GPT-6.2 Astra",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 3,
+      "success_rate": 0.6,
+      "mean_progress_pct": 92.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-3a4a5ab8c0ec",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/humanoid/towel-to-washer/CD-3a4a5ab8c0ec.mp4",
+          "progress_pct": 100.0,
+          "view": "Four-camera recording incl. third-person view · 20× while thinking",
+          "seconds": 433.76,
+          "full_seconds": 433.76
+        },
+        "failure": {
+          "public_id": "CD-4eaa04cd5259",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/humanoid/towel-to-washer/CD-4eaa04cd5259.mp4",
+          "progress_pct": 80.0,
+          "view": "Four-camera recording incl. third-person view · 20× while thinking",
+          "seconds": 451.2,
+          "full_seconds": 451.2
+        }
+      }
+    },
+    {
+      "platform": "humanoid",
+      "task": "Towel to washer",
+      "task_id": "towel-to-washer",
+      "model": "GPT-6.3 Astra",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 3,
+      "success_rate": 0.6,
+      "mean_progress_pct": 92.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-db8d58e4a8f3",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/humanoid/towel-to-washer/CD-db8d58e4a8f3.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× while still",
+          "seconds": 564.7,
+          "full_seconds": 1733.6
+        },
+        "failure": {
+          "public_id": "CD-929d7a27fc21",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/humanoid/towel-to-washer/CD-929d7a27fc21.mp4",
+          "progress_pct": 80.0,
+          "view": "Three-camera recording · 20× while still",
+          "seconds": 409.0,
+          "full_seconds": 1019.5
+        }
+      }
+    },
+    {
+      "platform": "humanoid",
+      "task": "Towel to washer",
+      "task_id": "towel-to-washer",
+      "model": "Gemini 4 Neon",
+      "unit": "trial",
+      "n": 5,
+      "full_success": 2,
+      "success_rate": 0.4,
+      "mean_progress_pct": 64.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-6ee147b9950e",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/humanoid/towel-to-washer/CD-6ee147b9950e.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× while still",
+          "seconds": 729.4,
+          "full_seconds": 2700.2
+        },
+        "failure": {
+          "public_id": "CD-94b13d851a7b",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/humanoid/towel-to-washer/CD-94b13d851a7b.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× while still",
+          "seconds": 285.2,
+          "full_seconds": 1013.4
+        }
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Apple transfer",
+      "task_id": "apple-transfer",
+      "model": "Claude Fable 5.2",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 2,
+      "success_rate": 0.4,
+      "mean_progress_pct": 45.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-558c5b531468",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/apple-transfer/CD-558c5b531468.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · condensed · partial archive · 20× while still",
+          "seconds": 215.03,
+          "full_seconds": null
+        },
+        "failure": {
+          "public_id": "CD-5577a11a40ed",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/apple-transfer/CD-5577a11a40ed.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · condensed · partial archive · 20× while still",
+          "seconds": 87.43,
+          "full_seconds": null
+        }
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Apple transfer",
+      "task_id": "apple-transfer",
+      "model": "Claude Opus 5.5",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 5,
+      "success_rate": 1.0,
+      "mean_progress_pct": 100.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-4240725bf780",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/apple-transfer/CD-4240725bf780.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model waits",
+          "seconds": 499.33,
+          "full_seconds": 887.22
+        },
+        "failure": null
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Apple transfer",
+      "task_id": "apple-transfer",
+      "model": "GPT-6.2 Astra",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 4,
+      "success_rate": 0.8,
+      "mean_progress_pct": 95.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-d5fe67823762",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/apple-transfer/CD-d5fe67823762.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · condensed · partial archive · 20× while still",
+          "seconds": 189.93,
+          "full_seconds": null
+        },
+        "failure": {
+          "public_id": "CD-ec28e9ea1877",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/apple-transfer/CD-ec28e9ea1877.mp4",
+          "progress_pct": 75.0,
+          "view": "Three-camera recording · partial archive · 20× while still",
+          "seconds": 197.43,
+          "full_seconds": 493.85
+        }
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Apple transfer",
+      "task_id": "apple-transfer",
+      "model": "GPT-6.2 Sol",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 1,
+      "success_rate": 0.2,
+      "mean_progress_pct": 70.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-694a45b6bd01",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/apple-transfer/CD-694a45b6bd01.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model waits",
+          "seconds": 1164.23,
+          "full_seconds": 1885.75
+        },
+        "failure": {
+          "public_id": "CD-6eed35c6b8ef",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/apple-transfer/CD-6eed35c6b8ef.mp4",
+          "progress_pct": 25.0,
+          "view": "Three-camera recording · 20× during model waits",
+          "seconds": 55.03,
+          "full_seconds": 70.03
+        }
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Apple transfer",
+      "task_id": "apple-transfer",
+      "model": "GPT-6.3 Astra",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 2,
+      "success_rate": 0.4,
+      "mean_progress_pct": 85.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-df3c7d7bb65a",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/mobile-bimanual/apple-transfer/CD-df3c7d7bb65a.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model waits",
+          "seconds": 334.33,
+          "full_seconds": 461.51
+        },
+        "failure": {
+          "public_id": "CD-da3c5dda0c1d",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/mobile-bimanual/apple-transfer/CD-da3c5dda0c1d.mp4",
+          "progress_pct": 75.0,
+          "view": "Three-camera recording · 20× during model waits",
+          "seconds": 282.9,
+          "full_seconds": 355.05
+        }
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Apple transfer",
+      "task_id": "apple-transfer",
+      "model": "Gemini 4 Argon",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 30.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-671e4ae76291",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/apple-transfer/CD-671e4ae76291.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording · 20× during model waits",
+          "seconds": 7.27,
+          "full_seconds": 19.62
+        }
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Apple transfer",
+      "task_id": "apple-transfer",
+      "model": "Gemini 4 Neon",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 2,
+      "success_rate": 0.4,
+      "mean_progress_pct": 70.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-205b9511acb9",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/apple-transfer/CD-205b9511acb9.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · partial archive · 20× while still",
+          "seconds": 189.77,
+          "full_seconds": 1652.78
+        },
+        "failure": {
+          "public_id": "CD-61c29fd097a7",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/apple-transfer/CD-61c29fd097a7.mp4",
+          "progress_pct": 25.0,
+          "view": "Three-camera recording · partial archive · 20× while still",
+          "seconds": 308.5,
+          "full_seconds": 1339.23
+        }
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Cabinet wiping",
+      "task_id": "cabinet-wiping",
+      "model": "Claude Fable 5.2",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 2,
+      "success_rate": 0.4,
+      "mean_progress_pct": 80.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-f8a38e48cc80",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/cabinet-wiping/CD-f8a38e48cc80.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · condensed · 20× while still",
+          "seconds": 59.97,
+          "full_seconds": null
+        },
+        "failure": {
+          "public_id": "CD-dcbde018cfbd",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/cabinet-wiping/CD-dcbde018cfbd.mp4",
+          "progress_pct": 50.0,
+          "view": "Three-camera recording · condensed · 20× while still",
+          "seconds": 341.03,
+          "full_seconds": null
+        }
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Cabinet wiping",
+      "task_id": "cabinet-wiping",
+      "model": "Claude Opus 5.5",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 40.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-f83579811509",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/cabinet-wiping/CD-f83579811509.mp4",
+          "progress_pct": 25.0,
+          "view": "Three-camera recording · 20× during model waits",
+          "seconds": 448.23,
+          "full_seconds": 918.25
+        }
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Cabinet wiping",
+      "task_id": "cabinet-wiping",
+      "model": "GPT-6.2 Astra",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 2,
+      "success_rate": 0.4,
+      "mean_progress_pct": 80.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-3609c5f73e44",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/cabinet-wiping/CD-3609c5f73e44.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× while still",
+          "seconds": 306.8,
+          "full_seconds": 692.45
+        },
+        "failure": {
+          "public_id": "CD-0037c92bb273",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/cabinet-wiping/CD-0037c92bb273.mp4",
+          "progress_pct": 75.0,
+          "view": "Three-camera recording · condensed · 20× while still",
+          "seconds": 411.23,
+          "full_seconds": null
+        }
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Cabinet wiping",
+      "task_id": "cabinet-wiping",
+      "model": "GPT-6.2 Sol",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 20.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-f8e2bdc3861a",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/cabinet-wiping/CD-f8e2bdc3861a.mp4",
+          "progress_pct": 25.0,
+          "view": "Three-camera recording · 20× during model waits",
+          "seconds": 398.3,
+          "full_seconds": 721.26
+        }
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Cabinet wiping",
+      "task_id": "cabinet-wiping",
+      "model": "GPT-6.3 Astra",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 4,
+      "success_rate": 0.8,
+      "mean_progress_pct": 95.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-12320438cc82",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/mobile-bimanual/cabinet-wiping/CD-12320438cc82.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model waits",
+          "seconds": 1609.63,
+          "full_seconds": 1726.13
+        },
+        "failure": {
+          "public_id": "CD-44a9eda5d897",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/mobile-bimanual/cabinet-wiping/CD-44a9eda5d897.mp4",
+          "progress_pct": 75.0,
+          "view": "Three-camera recording · 20× during model waits",
+          "seconds": 1372.73,
+          "full_seconds": 1720.69
+        }
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Cabinet wiping",
+      "task_id": "cabinet-wiping",
+      "model": "Gemini 4 Argon",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 5,
+      "success_rate": 1.0,
+      "mean_progress_pct": 100.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-beda78585982",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/cabinet-wiping/CD-beda78585982.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model waits",
+          "seconds": 266.67,
+          "full_seconds": 388.14
+        },
+        "failure": null
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Cabinet wiping",
+      "task_id": "cabinet-wiping",
+      "model": "Gemini 4 Neon",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 2,
+      "success_rate": 0.4,
+      "mean_progress_pct": 75.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-51d1b54254c6",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/cabinet-wiping/CD-51d1b54254c6.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · condensed · 20× while still",
+          "seconds": 315.37,
+          "full_seconds": null
+        },
+        "failure": {
+          "public_id": "CD-074bb298c1c0",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/cabinet-wiping/CD-074bb298c1c0.mp4",
+          "progress_pct": 50.0,
+          "view": "Three-camera recording · condensed · 20× while still",
+          "seconds": 108.93,
+          "full_seconds": 229.73
+        }
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Panda search",
+      "task_id": "panda-search",
+      "model": "Claude Fable 5.2",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 5,
+      "success_rate": 1.0,
+      "mean_progress_pct": 100.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-df1e1a482a5c",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/panda-search/CD-df1e1a482a5c.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · condensed · 20× while still",
+          "seconds": 299.9,
+          "full_seconds": null
+        },
+        "failure": null
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Panda search",
+      "task_id": "panda-search",
+      "model": "Claude Opus 5.5",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 40.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-c9b5264e7b16",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/panda-search/CD-c9b5264e7b16.mp4",
+          "progress_pct": 50.0,
+          "view": "Three-camera recording · 20× during model waits",
+          "seconds": 555.07,
+          "full_seconds": 848.74
+        }
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Panda search",
+      "task_id": "panda-search",
+      "model": "GPT-6.2 Astra",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 5,
+      "success_rate": 1.0,
+      "mean_progress_pct": 100.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-b7c9f6b5fa16",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/panda-search/CD-b7c9f6b5fa16.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · condensed · 20× while still",
+          "seconds": 306.03,
+          "full_seconds": 706.7
+        },
+        "failure": null
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Panda search",
+      "task_id": "panda-search",
+      "model": "GPT-6.2 Sol",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 1,
+      "success_rate": 0.2,
+      "mean_progress_pct": 60.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-f33aa8714f23",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/panda-search/CD-f33aa8714f23.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model waits",
+          "seconds": 1441.93,
+          "full_seconds": 1555.2
+        },
+        "failure": {
+          "public_id": "CD-ead0938ae530",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/panda-search/CD-ead0938ae530.mp4",
+          "progress_pct": 50.0,
+          "view": "Three-camera recording · 20× during model waits",
+          "seconds": 817.37,
+          "full_seconds": 1470.57
+        }
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Panda search",
+      "task_id": "panda-search",
+      "model": "GPT-6.3 Astra",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 5,
+      "success_rate": 1.0,
+      "mean_progress_pct": 100.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-90525a7d1b2a",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/mobile-bimanual/panda-search/CD-90525a7d1b2a.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model waits",
+          "seconds": 787.07,
+          "full_seconds": 872.14
+        },
+        "failure": null
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Panda search",
+      "task_id": "panda-search",
+      "model": "Gemini 4 Argon",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 4,
+      "success_rate": 0.8,
+      "mean_progress_pct": 90.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-208d43dd3ff6",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/panda-search/CD-208d43dd3ff6.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model waits",
+          "seconds": 376.03,
+          "full_seconds": 557.04
+        },
+        "failure": {
+          "public_id": "CD-2a7665a8a4ac",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/panda-search/CD-2a7665a8a4ac.mp4",
+          "progress_pct": 50.0,
+          "view": "Three-camera recording · 20× during model waits",
+          "seconds": 251.5,
+          "full_seconds": 285.02
+        }
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Panda search",
+      "task_id": "panda-search",
+      "model": "Gemini 4 Neon",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 5,
+      "success_rate": 1.0,
+      "mean_progress_pct": 100.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-cb77cc96c6c4",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/panda-search/CD-cb77cc96c6c4.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · condensed · 20× while still",
+          "seconds": 270.4,
+          "full_seconds": null
+        },
+        "failure": null
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Shark delivery",
+      "task_id": "shark-delivery",
+      "model": "Claude Fable 5.2",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 1,
+      "success_rate": 0.2,
+      "mean_progress_pct": 70.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-69894febc164",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/shark-delivery/CD-69894febc164.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · condensed · partial archive · 20× while still",
+          "seconds": 413.17,
+          "full_seconds": null
+        },
+        "failure": {
+          "public_id": "CD-852c0040e4b9",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/shark-delivery/CD-852c0040e4b9.mp4",
+          "progress_pct": 75.0,
+          "view": "Three-camera recording · condensed · 20× while still",
+          "seconds": 389.53,
+          "full_seconds": null
+        }
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Shark delivery",
+      "task_id": "shark-delivery",
+      "model": "Claude Opus 5.5",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 25.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-8922fe92ddb4",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/shark-delivery/CD-8922fe92ddb4.mp4",
+          "progress_pct": 25.0,
+          "view": "Three-camera recording · 20× during model waits",
+          "seconds": 861.23,
+          "full_seconds": 1428.95
+        }
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Shark delivery",
+      "task_id": "shark-delivery",
+      "model": "GPT-6.2 Astra",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 1,
+      "success_rate": 0.2,
+      "mean_progress_pct": 45.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-d47afcada1ce",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/shark-delivery/CD-d47afcada1ce.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · condensed · 20× while still",
+          "seconds": 284.1,
+          "full_seconds": null
+        },
+        "failure": {
+          "public_id": "CD-d3f2a5804a17",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/shark-delivery/CD-d3f2a5804a17.mp4",
+          "progress_pct": 25.0,
+          "view": "Three-camera recording · 20× while still",
+          "seconds": 99.97,
+          "full_seconds": 268.37
+        }
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Shark delivery",
+      "task_id": "shark-delivery",
+      "model": "GPT-6.2 Sol",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 30.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-df69cbcb9d0d",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/shark-delivery/CD-df69cbcb9d0d.mp4",
+          "progress_pct": 25.0,
+          "view": "Three-camera recording · 20× during model waits",
+          "seconds": 12.5,
+          "full_seconds": 13.74
+        }
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Shark delivery",
+      "task_id": "shark-delivery",
+      "model": "GPT-6.3 Astra",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 4,
+      "success_rate": 0.8,
+      "mean_progress_pct": 95.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-2498f4ad6789",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/mobile-bimanual/shark-delivery/CD-2498f4ad6789.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model waits",
+          "seconds": 373.5,
+          "full_seconds": 394.63
+        },
+        "failure": {
+          "public_id": "CD-997b4072d0c0",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/mobile-bimanual/shark-delivery/CD-997b4072d0c0.mp4",
+          "progress_pct": 75.0,
+          "view": "Three-camera recording · 20× during model waits",
+          "seconds": 1249.47,
+          "full_seconds": 1379.52
+        }
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Shark delivery",
+      "task_id": "shark-delivery",
+      "model": "Gemini 4 Argon",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 1,
+      "success_rate": 0.2,
+      "mean_progress_pct": 45.0,
+      "examples": {
+        "success": {
+          "public_id": "CD-0962d63afcb1",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/shark-delivery/CD-0962d63afcb1.mp4",
+          "progress_pct": 100.0,
+          "view": "Three-camera recording · 20× during model waits",
+          "seconds": 383.2,
+          "full_seconds": 565.08
+        },
+        "failure": {
+          "public_id": "CD-48f61e8c2f76",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/shark-delivery/CD-48f61e8c2f76.mp4",
+          "progress_pct": 25.0,
+          "view": "Three-camera recording · 20× during model waits",
+          "seconds": 41.83,
+          "full_seconds": 56.35
+        }
+      }
+    },
+    {
+      "platform": "mobile",
+      "task": "Shark delivery",
+      "task_id": "shark-delivery",
+      "model": "Gemini 4 Neon",
+      "unit": "goal",
+      "n": 5,
+      "full_success": 0,
+      "success_rate": 0.0,
+      "mean_progress_pct": 35.0,
+      "examples": {
+        "success": null,
+        "failure": {
+          "public_id": "CD-baaeab7c3936",
+          "url": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/shark-delivery/CD-baaeab7c3936.mp4",
+          "progress_pct": 0.0,
+          "view": "Three-camera recording",
+          "seconds": 4.0,
+          "full_seconds": 4.0
+        }
+      }
+    }
+  ]
+}

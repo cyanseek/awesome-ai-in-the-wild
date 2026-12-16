@@ -46,6 +46,49 @@
     read();
     tools.hidden = false;
   }
+  if ($('#picker')) {
+    const buttons = all('.toggle');
+    const langBase = langLink.href;
+    const columns = buttons.map(b => all('table [data-col="'+b.dataset.col+'"]'));
+    const initial = buttons.slice(0,4).map(b => b.dataset.col);
+    let selected = new Set();
+    function draw(update = true) {
+      if (!selected.size) selected = new Set(initial);
+      buttons.forEach((b,i) => {
+        const yes = selected.has(b.dataset.col);
+        b.setAttribute('aria-pressed',String(yes));
+        b.disabled = yes && selected.size === 1;
+        columns[i].forEach(c => { c.hidden = !yes; });
+      });
+      const cols = Array.from(selected).sort().join(',');
+      const q = cols === initial.join(',') ? '' : '?models=' + cols;
+      langLink.href = langBase + q + location.hash;
+      if (update && location.protocol !== 'file:') history.replaceState(null,'',location.pathname+q+location.hash);
+    }
+    function readBoard() {
+      const ids = (new URLSearchParams(location.search).get('models') || '').split(',');
+      selected = new Set(ids.filter(id => buttons.some(b => b.dataset.col===id)));
+      draw(false);
+    }
+    buttons.forEach(b=>b.addEventListener('click',()=>{
+      const id=b.dataset.col;
+      if (selected.has(id)) selected.delete(id); else selected.add(id);
+      draw();
+      if (selected.has(id)) {
+        const cell = columns[Number(id)][0];
+        const pane = $('.scroller');
+        const delta = cell.getBoundingClientRect().right - pane.getBoundingClientRect().right;
+        if (delta>0) pane.scrollLeft += delta+5;
+        else if (cell.offsetLeft < pane.scrollLeft + $('thead th').offsetWidth) pane.scrollLeft=0;
+      }
+    }));
+    $('#allmodels').addEventListener('click',()=>{selected=new Set(buttons.map(b=>b.dataset.col));draw();});
+    $('#resetmodels').addEventListener('click',()=>{selected.clear();draw();$('.scroller').scrollLeft=0;});
+    window.addEventListener('popstate',readBoard);
+    window.addEventListener('hashchange',()=>{langLink.href=langBase+location.search+location.hash;});
+    readBoard();
+    $('#picker').hidden = false;
+  }
   let timer;
   all('.perma').forEach(a => a.addEventListener('click', async ev => {
     if (!navigator.clipboard || ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey) return;

@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 import sys
 from urllib.parse import urlsplit
+import robots
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
@@ -20,7 +21,7 @@ KINDS = {"demo": ("Demo", "作者演示"), "mixed": ("Mixed results", "有反例
          "study": ("Study", "研究记录"), "benchmark": ("Benchmark", "多题评测")}
 CATEGORIES = {"image": ("Image", "图像"), "video": ("Video", "视频"),
               "audio": ("Audio", "声音"), "robot": ("Robots", "机器人")}
-ZH_LABELS = {"Setup":"拍摄条件","Reveal":"揭晓","Another miss":"再看一次失误","Another try":"读者反例",
+ZH_LABELS = {"Full video":"完整视频","Photo 4":"第 4 张","Opening":"开场","Setup":"拍摄条件","Reveal":"揭晓","Another miss":"再看一次失误","Another try":"读者反例",
     "More photos":"更多照片","Conditions":"作者置顶","Scores":"成绩","Method":"方法","Checks":"排查记录",
     "Product":"产品介绍","Correction":"作者更正","Follow-up":"后续","Context":"报道","Smaller text":"换小字",
     "Video":"视频","Code":"代码","中文":"中文报道"}
@@ -151,9 +152,9 @@ def generate(zh):
         return f'<button type="button" data-filter="{k}" aria-pressed="{"false" if k else "true"}">{label}</button>'
     filters = "".join(btn(k,v) for k,v in [("",tr("All","全部")),("gpt","GPT"),("claude","Claude"),
                ("gemini","Gemini"),("mixed",tr("Mixed results","有反例")),("robot",tr("Robots","机器人"))])
-    options = "".join(f'<option value="{k}">{v[zh]}</option>' for k,v in CATEGORIES.items())
     label = tr("Search by model, test or author","搜索模型、实测或作者")
     body = f'''<section class="intro"><h1>{tr("Real-world AI tests", "现实世界的 AI 实测")}</h1><p>{tr("Original sources, hits and misses.", "结果、原片和反例放在一起。")}</p>
+<a class="boardlink" href="robots/">{tr("Robot results · 9 models →","真机对照 · 9 款模型 →")}</a>
 <span class="stamp">{UPDATED} <b>·</b> <span id="total" aria-live="polite">{len(DATA)}</span> {tr("tests","条")}</span></section>
 <section aria-label="{tr('Filter results','筛选结果')}" id="tools" hidden><div class="pills">{filters}</div>
 <label class="search"><svg aria-hidden="true"><use href="#i-search"/></svg><input type="search" id="q" aria-label="{label}" placeholder="{label}"></label></section>
@@ -162,6 +163,8 @@ def generate(zh):
     title = tr("Awesome AI in the Wild · Real-world GPT-6.3 Astra, Claude and Gemini tests",
                "现实世界的 AI 实测 · GPT-6.3 Astra、Claude、Gemini | Awesome AI in the Wild")
     save("docs/"+loc+"index.html",layout("",body,title,summary,listing))
+    table, label, lead, meta = robots.collection(zh,URL,GIT)
+    save("docs/"+loc+"robots/index.html",layout("robots/",table,label+" · GPT-6.3 Astra, Claude, Gemini | AI in the Wild", lead,meta))
     for i,x in enumerate(DATA):
         s = selector(x)
         path=case_path(x)
@@ -193,6 +196,10 @@ def readme(zh,loc,tr,selector,summary):
         tr("Choose a view","按内容查看")+"  "+"  ·  ".join("["+v+"]("+URL+loc+"?filter="+k+")" for k,v in
          [("gpt","GPT"),("claude","Claude"),("gemini","Gemini"),("mixed",tr("Mixed results","有反例")),("robot",tr("Robots","机器人"))]),"",
         tr("| What did the model get? | What happened? | Sources |","| 给模型什么 | 结果 | 看现场 |"),"| --- | --- | --- |"]
+    lines[lines.index(summary)+1:lines.index(summary)+1] = ["",
+        tr("**[Compare 9 models on real robots]","**[对照 9 款模型的真机表现]")+"("+URL+loc+"robots/)** · "+
+        tr("18 tasks, 860 scored records and 188 linked clips. GPT-6.3 Astra put paper in the bin 5/5 times. It finished the obstacle course 2/5 times.",
+           "18 项任务、860 条计分记录、188 条录像链接。GPT-6.3 Astra 捡纸团 5 次全成，跨障碍只成功 2 次。")]
     for x in DATA:
         s=selector(x)
         refs=" · ".join("["+k+"]("+v+")" for k,v in [(x["creator"],x["source"]),*row_links(x,zh)])
@@ -211,9 +218,10 @@ def build():
     validate()
     save("docs/.nojekyll","")
     save("docs/cases.json",SOURCE)
+    save("docs/currentdojo.json",(robots.FOLDER/"currentdojo.json").read_text(encoding="utf8"))
     for zh in (False,True):
         generate(zh)
-    pages = [URL+lang+p for lang in ("","zh/") for p in [""]+[case_path(x) for x in DATA]]
+    pages = [URL+lang+p for lang in ("","zh/") for p in ["","robots/"]+[case_path(x) for x in DATA]]
     save("docs/sitemap.xml",'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+
          "".join(f"<url><loc>{u}</loc></url>\n" for u in pages)+"</urlset>")
     save("docs/llms.txt", f"""# {TITLE}
@@ -223,6 +231,7 @@ def build():
 ## Sources
 
 - [Bilingual JSON]({URL}cases.json): models, input, outcome, creator, original source, follow-up sources and Chinese summaries.
+- [Physical robot results]({URL}robots/) and [derived JSON]({URL}currentdojo.json). CurrentDojo, 860 records, 9 models, 18 tasks, 188 linked recordings. A mobile goal may combine attempts. Missing groups are unreported.
 - [Method]({GIT}/blob/main/CONTRIBUTING.md)
 - [中文]({URL}zh/)
 - [Feed]({URL}feed.xml)

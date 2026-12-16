@@ -83,6 +83,26 @@
     }
   },
   {
+    "id": "four-photos",
+    "category": "image",
+    "kind": "demo",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "creator": "matiksのあい",
+    "source": "https://www.bilibili.com/video/BV1GTUKzkE3R/?t=775",
+    "input": "Four photos the author had never posted",
+    "result": "The creator reports **4/4** across the UK, the Russia–Mongolia border, Sri Lanka and Guizhou. The clip does not establish whether Astra used other tools.",
+    "more": {
+      "Full video": "https://www.bilibili.com/video/BV1GTUKzkE3R/",
+      "Photo 4": "https://www.bilibili.com/video/BV1GTUKzkE3R/?t=763"
+    },
+    "zh": {
+      "input": "拿四张没发过的照片，能猜到哪儿？",
+      "result": "作者展示的结果是**四张全中**，分别在英国、俄蒙边境、斯里兰卡和贵州。照片是否曾公开、完整工具使用情况均未独立核实。"
+    }
+  },
+  {
     "id": "lecco",
     "category": "image",
     "kind": "study",
@@ -161,6 +181,26 @@
     "zh": {
       "input": "只拍半截笔杆，纸上写了什么？",
       "result": "一位作者连 Hello World 的大小写都猜对了。TVBS 写下 We are TVBS，模型答 I LOVE YOU。"
+    }
+  },
+  {
+    "id": "poetry-clip",
+    "category": "audio",
+    "kind": "demo",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "creator": "破壁人5th",
+    "source": "https://www.bilibili.com/video/BV1FnC2ztE2V/?t=185",
+    "input": "An audio clue and a Chinese poem",
+    "result": "The reveal names **Su Shi’s “To Liu Jingwen”**. Viewers know it’s a poem from the start. The edited video does not establish that the audio was the only input.",
+    "more": {
+      "Full video": "https://www.bilibili.com/video/BV1FnC2ztE2V/",
+      "Opening": "https://www.bilibili.com/video/BV1FnC2ztE2V/?t=2"
+    },
+    "zh": {
+      "input": "敲下的是苏轼的哪一首诗？",
+      "result": "答案是**《赠刘景文》**。观众一开始就知道题材是古诗。视频展示了键声分析和答案，未公开完整的原始交互。"
     }
   },
   {
