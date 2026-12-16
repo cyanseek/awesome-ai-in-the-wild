@@ -71,7 +71,7 @@ def rich(s):
 
 def origin(x):
     return {"x.com":"X", "www.bilibili.com":"Bilibili", "www.reddit.com":"Reddit",
-            "www.zhihu.com":"Zhihu","huggingface.co":"Hugging Face","www.youtube.com":"YouTube"}.get(urlsplit(x["source"]).hostname,"")
+            "zhuanlan.zhihu.com":"Zhihu","www.zhihu.com":"Zhihu","huggingface.co":"Hugging Face","www.youtube.com":"YouTube"}.get(urlsplit(x["source"]).hostname,"")
 
 
 def tag(x):

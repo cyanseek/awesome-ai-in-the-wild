@@ -11,8 +11,8 @@
   },
   "en/dice": {
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/dice/",
-    "sha256": "25ebb971bf22f1ccee0c2fc4082399fd28c6269a41af23b8ae194c5e0bc3931f",
-    "source": "fa6f5ccfa348858608d42c3c698ec97a156e87b577f7f3350f1a5532fb9a51ad"
+    "sha256": "2119f6be83f174b8522717539c53dc3b0e2b87a4f3bb24ed7d36caa613e28c99",
+    "source": "b017a8f3f937130a7395d1a0edc10320d5de8ea0f0e75919ba80607c6a5b9ca7"
   },
   "en/keyboard": {
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/keyboard/",
@@ -49,6 +49,16 @@
     "sha256": "86694604a52e88b0a256bb41a86066727ac0cf12b5568b81c8b55ea977ed03a1",
     "source": "6a8b98423b56e617070b2bf5dfd1332f4a3c88c2cf711635194cd90921a1f49f"
   },
+  "en/pen-four-choice": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/pen-four-choice/",
+    "sha256": "6291769efd7c0bee281700c42d225da7ca026ed7e5c0d12be82a5f34b6ae250b",
+    "source": "7d8b190f1b2281d9c6dc218ea7bd2f9c9a325c5e605e778e687cacaa59655272"
+  },
+  "en/nine-characters": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/nine-characters/",
+    "sha256": "87fe1541d02daeb50f0021e6645dfbf62df53941a7062181476ee5681a600ed4",
+    "source": "de0f5a49c4545acbb565d24b7365bb7216cc74eca8dda62d5207c98e0fbb40ae"
+  },
   "en/arm-race": {
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/arm-race/",
     "sha256": "2b1a4689ae5f628d09a74dcd566fce3fdfeaef62f10ca2dcad48b9c6a314e7f6",
@@ -71,8 +81,18 @@
   },
   "en/zhihu-pen": {
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/zhihu-pen/",
-    "sha256": "69209f11f3f17878ee073feba51d9d721ad73fefabe0c3a7c61171354548e12d",
-    "source": "0b8276d0f25c15d5e513dbdcd477dbe9cb2ce41a20384d37dfce26c41a1c6de4"
+    "sha256": "e0ca143682f11ce857434b463c8a7562b56f658830253a488818deea2261c589",
+    "source": "ffc324ca5201956b6624fbcf57b813103a712dac2a280d27f67c05aa3d124902"
+  },
+  "en/water-pours": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/water-pours/",
+    "sha256": "6cc467f4d6fc6c5d65675059a43b358da4ad3611f0424411f21b984550dc8c2b",
+    "source": "753b2ab8a682b4dc7b90df158e06b38a587f6ad50cea4201580b635a9eb1ec9b"
+  },
+  "en/cut-the-deck": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/cut-the-deck/",
+    "sha256": "279caa25add52b1e9ecf57da459b56051e01ae96e639f090144b5d21b1a29d4a",
+    "source": "43bcf2708a4a2048dc8dff1efbd90ec99078914792afb5e50e46d6375b39c173"
   },
   "en/torn-paper": {
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/torn-paper/",
@@ -186,8 +206,8 @@
   },
   "zh/dice": {
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/dice/",
-    "sha256": "3baadd669cd53fb7b2639aaea7d1c5c0d3a69fbf16ff95aea990e97e7ac78736",
-    "source": "5774aeb4ab91f675a139d0ab163cee34fb24cbbfa20d800628956a4fa725aec8"
+    "sha256": "14f6789743b585778ea5c53abb85590e19815c207bee1a3f719bc0ab15f1fdb7",
+    "source": "6878e1ceaeea0fce3ebacdf60e112261af790c754b6d557506cf610291f1745e"
   },
   "zh/keyboard": {
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/keyboard/",
@@ -224,6 +244,16 @@
     "sha256": "996eed3c83777c1a088b9dcb1cdaa5e78f1c763145e741f46c9fb43577f37f61",
     "source": "7a3c933405402d724a6291aa30bd82cfdbf0eb622bf3822a0a621d23bee13591"
   },
+  "zh/pen-four-choice": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/pen-four-choice/",
+    "sha256": "026b78c2da3f17500f3c5c143a6130f255b9502b18ab89cec0cb8633552065ac",
+    "source": "12a841e24e6506e00fabc9de075010be4da14ce1162b4d7b59e1b951e24b6942"
+  },
+  "zh/nine-characters": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/nine-characters/",
+    "sha256": "effabda9296120bf95572267b137e04cea26f1c22ef0a92328b7faf5c5730bc3",
+    "source": "1d975fae0777da92d504cafb9a72153a2d355baddc0300e16b72156bf2fe7613"
+  },
   "zh/arm-race": {
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/arm-race/",
     "sha256": "c4150ff88a8eaf8340843aeaa0c069ea0969c196699c88d2e997869d0abd3d6c",
@@ -246,8 +276,18 @@
   },
   "zh/zhihu-pen": {
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/zhihu-pen/",
-    "sha256": "1b67dc4c39abd3b8ae8120190ddec450d7d7d2c12ace1cb1925ecae0178a35c6",
-    "source": "42bf473eb8efa1a0fcdade9aa89f9284ae76977b6a42bbb3f8dd91f19c6fc7f9"
+    "sha256": "eee73715f34d9c082873b79df64d5342c23ad4d61f725da56d779f42ab506ffa",
+    "source": "3aa25dd64c1f98b8bcc98a85f6ab5caf09395b4479b2c48f68dfaf4e89601bb3"
+  },
+  "zh/water-pours": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/water-pours/",
+    "sha256": "68eb5396c6127643b94f4af3c6634424ed80db264768f24c16bff1e81619ba21",
+    "source": "f4bf06b285079b2978695a6dcdbaac0a83458c40bd8967d322683f9ce301f968"
+  },
+  "zh/cut-the-deck": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/cut-the-deck/",
+    "sha256": "fcc5f31b431828ed90227b281fc1a40a424dcc4bab652a3111308b608f1c479b",
+    "source": "13beea32ea25ba35ff9a7c57c209e77e66bd01bf224cf34a8f1fc7d89e68aa1b"
   },
   "zh/torn-paper": {
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/torn-paper/",
