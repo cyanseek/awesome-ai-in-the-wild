@@ -84,6 +84,16 @@
     "sha256": "84116cf92747c49af93727372168ed535d08a279a25ad1a338b2c250ea843a3e",
     "source": "42b14dfdc7fcb5deb6064bfe7048855bb72db97a3565f87429eb01ea49c76c5e"
   },
+  "en/stationerybench-marker": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/stationerybench-marker/",
+    "sha256": "e57dce19efd68720ed0631e3c647ee1a78677be0b85ea6f7726b0082a11c271f",
+    "source": "f63d54fabe8d071a93b9c516d2d1db10908f98e6ac2468f078a606d945237d74"
+  },
+  "en/stationerybench-paperclips": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/stationerybench-paperclips/",
+    "sha256": "3c02d439f5eb22a58ca1edd0e340ac8bafe1699d6ef66315f2a8ba2ceb62434f",
+    "source": "da6cecf75dd159aced9dcc1c2734876e959348fb48e587421345ee1b0351e550"
+  },
   "en/apple-transfer": {
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/apple-transfer/",
     "sha256": "87059664a1a211106d8b11ee331610e725979a500f8dbb6bc5fc8d0838821421",
@@ -303,6 +313,16 @@
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/robot-tools/",
     "sha256": "ebc62860f81ee55b936682eb7812d8287ea7fc4695279d39e1115ff14db2a051",
     "source": "c0bd0cc202fd03acba8ca07de8f71f37087d2482aa34ff053400b80d9efd3261"
+  },
+  "zh/stationerybench-marker": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/stationerybench-marker/",
+    "sha256": "3d2b2892ea39e114e16f5405de0f20aee532d14f0bb61ed10bebca18bde505c4",
+    "source": "0c60247e2fad27070cdb27c2e5fd6a6d33d1f3406b391a314c35225988b5addb"
+  },
+  "zh/stationerybench-paperclips": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/stationerybench-paperclips/",
+    "sha256": "38e3b08ba4602eef68fbb5ed83a3ad906e7a28cc31388bb1330d479b18606dca",
+    "source": "9e4cedef0d3d97e0df0f1a2548a106582c42f8d68f3a4784f2c5feb130876963"
   },
   "zh/apple-transfer": {
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/apple-transfer/",

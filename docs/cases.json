@@ -362,6 +362,52 @@
     }
   },
   {
+    "id": "stationerybench-marker",
+    "category": "robot",
+    "kind": "benchmark",
+    "models": [
+      "GPT-6 Astra"
+    ],
+    "creator": "Robocurve",
+    "source": "https://openai.robocurve.org/stationerybench/#pen",
+    "input": "The marker run tagged “give_up” earned 100/100.",
+    "result": "The robot had to leave the cap and pen apart on the table. Human graders gave **50/100** for a firm grip in trial 6 (done) and **100/100** in trial 8 (give_up). Astra earned full marks on **5 of 20** marker trials.",
+    "more": {
+      "Video 6": "https://openai.robocurve.org/stationerybench/runs/videos/rig-4_be6867a0.mp4",
+      "Video 8": "https://openai.robocurve.org/stationerybench/runs/videos/rig-4_51f90935.mp4",
+      "Log 6": "https://openai.robocurve.org/stationerybench/runs/transcripts/rig-4_be6867a0.html",
+      "Log 8": "https://openai.robocurve.org/stationerybench/runs/transcripts/rig-4_51f90935.html",
+      "Pass 10": "https://openai.robocurve.org/stationerybench/runs/videos/rig-4_ee404b15.mp4",
+      "Run table": "https://openai.robocurve.org/stationerybench/#all-runs",
+      "Log 10": "https://openai.robocurve.org/stationerybench/runs/transcripts/rig-4_ee404b15.html"
+    },
+    "zh": {
+      "input": "拔笔帽，标为 give_up 的一次拿了满分。",
+      "result": "双臂要拔下笔帽，把笔和帽分开放在桌上。第 6 次标着 done，裁判只认定握稳了笔，给了 **50 分**。第 8 次标着 give_up，人工打了 **100 分**。Astra 在 StationeryBench 这道题上 **20 次拿了 5 次满分**。"
+    }
+  },
+  {
+    "id": "stationerybench-paperclips",
+    "category": "robot",
+    "kind": "benchmark",
+    "models": [
+      "GPT-6 Astra"
+    ],
+    "creator": "Robocurve",
+    "source": "https://openai.robocurve.org/stationerybench/#paperclip",
+    "input": "The paper clips went in. Why only 75/100?",
+    "result": "The prompt asked Astra to pour some clips into a raised bowl. In trial 1 it reported a spill. Full credit required no spills and releasing both objects. All five runs tagged done scored **75/100**. **None of 20** got full marks.",
+    "more": {
+      "Video": "https://openai.robocurve.org/stationerybench/runs/videos/rig-6_61649666.mp4",
+      "Log 1": "https://openai.robocurve.org/stationerybench/runs/transcripts/rig-6_61649666.html",
+      "Run table": "https://openai.robocurve.org/stationerybench/#all-runs"
+    },
+    "zh": {
+      "input": "回形针倒进碗里了，为什么只得 75 分？",
+      "result": "题目要求把碗举起来，往里倒些回形针。第 1 次，Astra 提到有些洒到了桌上。满分还要求一枚不洒，放开碗和盒子。标着 done 的 5 次都得了 **75 分**，**20 次里没有一次满分**。"
+    }
+  },
+  {
     "id": "apple-transfer",
     "category": "robot",
     "kind": "benchmark",

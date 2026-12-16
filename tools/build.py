@@ -10,6 +10,7 @@ import robots
 import watch
 import compare
 import rc
+import stationery
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
@@ -17,7 +18,7 @@ PROJECT = "cyanseek/awesome-ai-in-the-wild"
 GIT = "https://github.com/" + PROJECT
 URL = "https://cyanseek.github.io/awesome-ai-in-the-wild/"
 TITLE = "Awesome AI in the Wild"
-UPDATED = "2026-12-16"
+UPDATED = "2026-12-17"
 SOURCE = (ROOT / "data/cases.json").read_text(encoding="utf8")
 DATA = json.loads(SOURCE)
 MANIFEST = json.loads((DOCS / "share/manifest.json").read_text(encoding="utf8"))
@@ -25,7 +26,9 @@ KINDS = {"report": ("Self-report","用户自述"), "demo": ("Demo", "作者演�
          "study": ("Study", "研究记录"), "benchmark": ("Benchmark", "多题评测")}
 CATEGORIES = {"image": ("Image", "图像"), "video": ("Video", "视频"),
               "audio": ("Audio", "声音"), "robot": ("Robots", "机器人")}
-ZH_LABELS = {"Poem report":"猜中古诗的回答","Different recording":"另一段录音","Zhihu thread":"知乎讨论",
+ZH_LABELS = {"Video 6":"第 6 次录像","Video 8":"第 8 次录像","Log 6":"第 6 次记录",
+    "Log 8":"第 8 次记录","Log 10":"第 10 次记录","Log 1":"第 1 次记录",
+    "Poem report":"猜中古诗的回答","Different recording":"另一段录音","Zhihu thread":"知乎讨论",
     "Author’s recording":"作者公开录音","Everyday text":"日常文字","Answer excerpt":"回答摘录","Zhihu comment":"知乎评论中的失误",
     "Question archive":"题目存档","Independent retest":"另一组尝试","Report":"结果报道","Results":"整套得分",
     "Separate test":"他人失误","Close-ups":"补近照","Dice clip":"骰子演示","Astra miss":"Astra 未完成","Compare":"逐项对照","Manifest":"计分清单",
@@ -134,6 +137,9 @@ def generate(zh):
         if x["id"] in rc.TITLES:
             action = tr("Watch all three" if x["id"]==rc.BOTTLE else "Compare setups", "三组同看" if x["id"]==rc.BOTTLE else "对照两组")
             target = link + ("?watch=trio" if x["id"] == rc.BOTTLE else "")
+        if x["id"] in stationery.VIDEOS:
+            action = tr("Watch trial ", "看第 ") + str(stationery.VIDEOS[x["id"]][0][0]) + tr("", " 次")
+            target = link + "?watch=" + str(stationery.VIDEOS[x["id"]][0][0])
         if site in ["X","Bilibili","Reddit"]:
             action = tr("Open on ","看原帖 · ") + tr(site,"B 站" if site=="Bilibili" else site)
         elif site=="Zhihu":
@@ -145,6 +151,9 @@ def generate(zh):
         head = "h1" if single else "h2"
         code = x["id"]
         picture = preview(zh,code) if single else None
+        if single and code in stationery.VIDEOS:
+            return stationery.render(x, zh, s["input"], rich(s["result"]), URL+loc+case_path(x),
+                                     "../../../" if zh else "../../", picture)
         if single and code in rc.TITLES:
             base = "../../../" if zh else "../../"
             return rc.render(x, zh, GIT, base+"robocurve.json", URL+loc+case_path(x), base+picture if picture else None)
@@ -169,7 +178,7 @@ def generate(zh):
         svg = (ROOT/"tools/icons.svg").read_text(encoding="utf8")
         version = lambda name: hashlib.sha256((DOCS/name).read_text(encoding="utf8").encode("utf8")).hexdigest()[:9]
         study = ""
-        if path.strip("/").split("/")[-1] in rc.TITLES:
+        if path.strip("/").split("/")[-1] in rc.TITLES.keys() | stationery.VIDEOS.keys():
             study = (f'<meta name="referrer" content="no-referrer"><link rel="stylesheet" href="{base}robocurve.css?v={version("robocurve.css")}">'
                      f'<script defer src="{base}robocurve.js?v={version("robocurve.js")}"></script>')
         return f'''<!doctype html>
@@ -210,6 +219,9 @@ def generate(zh):
 <section aria-label="{tr('Filter results','筛选结果')}" id="tools" hidden><div class="pills">{filters}</div>
 <label class="search"><svg aria-hidden="true"><use href="#i-search"/></svg><input type="search" id="q" aria-label="{label}" placeholder="{label}"></label></section>
 {watch.feature(DATA,zh)}
+<a class="robot-story" href="case/stationerybench-marker/?watch=8"><strong>{tr("The run tagged give_up got 100/100.", "拔笔帽，标着 give_up 的那次拿了满分。")}</strong>
+<span>{tr("Astra got 50/100 on a run tagged done.", "同一题，另一次标为 done，只得 50 分。")}</span>
+<b>{tr("Watch trial 8","看第 8 次原片")} <span aria-hidden="true">→</span></b></a>
 <a class="robot-story" href="case/bottle-cap/?watch=trio"><strong>{tr("Astra scored twice in 120 attempts.", "Astra 真机操作 120 次，得分 2 次。")}</strong>
 <span>{tr("Both scores came from the same bottle task.", "两次都在给瓶子上盖。")}</span>
 <b>{tr("Compare the three recordings","同看三段原片")} <span aria-hidden="true">→</span></b></a>
@@ -243,6 +255,11 @@ def generate(zh):
             page_title = rc.TITLES[x["id"]][zh]
             structured["isBasedOn"] = rc.DB["source"]
             structured["subjectOf"] = {"@type":"Dataset", "name":"Robocurve scores by task and setup", "url":URL+"robocurve.json"}
+        if x["id"] in stationery.VIDEOS:
+            page_title = "StationeryBench · GPT-6 Astra · " + s["input"]
+            structured["isBasedOn"] = x["source"]
+            structured["subjectOf"] = {"@type":"Dataset", "name":"StationeryBench termination and progress",
+                                       "url":URL+"stationerybench.csv"}
         if x["id"] == watch.CASE:
             structured["@type"]="WebPage"
             structured["mainEntity"]=watch.video_object(zh, URL, URL+loc+path)
@@ -301,7 +318,12 @@ def readme(zh,loc,tr,selector,summary,md):
         tr("Claude Fable 5.2 averaged 70% and finished 2/5. Gemini 4 Neon averaged 60% and finished 3/5. See all 13 reversals in 344 comparisons.",
            "Claude Fable 5.2 平均进度 70%，成功 2/5。Gemini 4 Neon 平均进度 60%，成功 3/5。344 组对比中，有 13 组按两种指标选出了不同的赢家。"),""]
     insert = after_intro + 1
-    lines[insert:insert] = [tr("**[Two passes in 120 real robot trials. Watch three recordings side by side.]","**[双臂真机操作 120 次，只在上盖题得分两次。三段录像同看。]")+"("+base+"case/bottle-cap/?watch=trio)** "+
+    lines[insert:insert] = [
+        tr("**[A marker run tagged give_up scored 100/100.]","**[拔笔帽，标为 give_up 的一次拿了满分。]")+"("+base+"case/stationerybench-marker/?watch=8)** "+
+        tr("Astra scored 50 on [a run tagged done]","标为 done 的[第 6 次却只得 50 分]")+"("+base+"case/stationerybench-marker/?watch=6)"+
+        tr(". [Pouring paper clips]","。[倒回形针，满分有多难？]")+"("+base+"case/stationerybench-paperclips/?watch=1) · "+
+        tr("[Recount 200 trials](benchmarks/robocurve/stationery.md)","[复核 200 条](benchmarks/robocurve/stationery.zh-CN.md)"),"",
+        tr("**[Two passes in 120 real robot trials. Watch three recordings side by side.]","**[双臂真机操作 120 次，只在上盖题得分两次。三段录像同看。]")+"("+base+"case/bottle-cap/?watch=trio)** "+
         tr("GPT-6.3 Astra in Codex. The judge checked cap placement. [GPT-6.2 Astra with different tools]","GPT-6.3 Astra 经 Codex 操作。判分只核对位置。[扶起三只瓶子，换个工具能差多少？]")+"("+base+"case/robot-tools/)",""] + md + [""]
     for x in DATA:
         s=selector(x)
@@ -350,6 +372,7 @@ def build():
 ## Sources
 
 - [Bilingual JSON]({URL}cases.json): models, input, outcome, creator, original source, follow-up sources and Chinese summaries.
+- [GPT-6 Astra on StationeryBench]({URL}case/stationerybench-marker/) · [中文真机原片]({URL}zh/case/stationerybench-marker/). A marker trial tagged give_up earned full credit. All five [paper clip trials marked done]({URL}case/stationerybench-paperclips/) earned 75 points. [Stop labels and scores]({URL}stationerybench.csv) cover 200 trials including MolmoAct2. The action and stopping rules differ. [Verify all 200 counts]({GIT}/blob/main/benchmarks/robocurve/stationery.md).
 - [GPT-6.3 Astra on Six Easy Tasks]({URL}case/bottle-cap/) · [中文上盖视频]({URL}zh/case/bottle-cap/). Both passes in 120 trials were on Bottle. The grader checks placement. Tightness remains unverified.
 - [Codex vs Inspect Robots and other software]({URL}case/robot-tools/) · [中文真机对比]({URL}zh/case/robot-tools/). [Robocurve task scores]({URL}robocurve.json) and [recount instructions]({GIT}/tree/main/benchmarks/robocurve). Two suites, 792 records, 86 linked trials. Three ranking reversals in 24 within-track comparisons on RoboDojo-RC. Do not pool with CurrentDojo.
 - [Physical robot results]({URL}robots/) and [derived JSON]({URL}currentdojo.json). CurrentDojo, 860 records, 9 models, 18 tasks, 188 linked recordings. A mobile goal may combine attempts. Missing groups are unreported.

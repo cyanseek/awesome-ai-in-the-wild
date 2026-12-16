@@ -40,7 +40,7 @@
     closeMovie();
     link = control;
     const url = new URL(link.href);
-    if (!['runs.robocurve.org', 'robocurve.org'].includes(url.hostname) || url.protocol !== 'https:') return;
+    if (!['runs.robocurve.org', 'robocurve.org', 'openai.robocurve.org'].includes(url.hostname) || url.protocol !== 'https:') return;
     link.setAttribute('aria-current','true');
     external.href = link.href;
     log.href = link.dataset.log;
