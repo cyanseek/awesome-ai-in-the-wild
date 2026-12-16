@@ -1,6 +1,12 @@
 # Awesome AI in the Wild
 
-> Real-world AI demos, external tests and counterexamples. Original media stays with creators. A single clip has no denominator.
+> Real-world GPT-6.3 Astra, Claude and Gemini multimodal tests. Original videos, external measurements and counterexamples. One clip cannot establish a success rate.
+
+## Start with the evidence
+
+- [Which glass is tallest?](https://cyanseek.github.io/awesome-ai-in-the-wild/case/cup-video/) Seven seconds of Perception Test video 5988. Compare Agnify's result for GPT-6.3 Astra and GPT-6 Astra. [Clip license](https://github.com/cyanseek/awesome-ai-in-the-wild/blob/main/VIDEO-CREDITS.md)
+- [Shredded documents](https://cyanseek.github.io/awesome-ai-in-the-wild/case/shredder/), [typing sounds](https://cyanseek.github.io/awesome-ai-in-the-wild/case/keyboard/), [movie from reflected light](https://cyanseek.github.io/awesome-ai-in-the-wild/case/movie/) and [a missed dice roll](https://cyanseek.github.io/awesome-ai-in-the-wild/case/dice/?clip=miss).
+- [中文实测与原视频](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/) · [知乎的键盘声实验](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/zhihu-poem/) · [另一份录音的反例](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/zhihu-miss/) · [真机榜](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/robots/).
 
 ## Sources
 

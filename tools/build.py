@@ -7,6 +7,7 @@ import re
 import sys
 from urllib.parse import urlsplit
 import robots
+import watch
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
@@ -76,7 +77,7 @@ def origin(x):
 
 def tag(x):
     return " ".join([x["id"], x["category"], *x["models"],x["creator"],x["input"],
-                     x["result"],x["zh"]["input"],x["zh"]["result"]]).lower()
+                     x["result"],x["zh"]["input"],x["zh"]["result"],watch.TERMS.get(x["id"],"")]).lower()
 
 
 def data_html(obj):
@@ -113,8 +114,8 @@ def generate(zh):
     loc = tr("","zh/")
     other = tr("zh/","")
     selector = lambda x: x["zh"] if zh else x
-    summary = tr("Real-world tests of GPT-6.3 Astra, Claude and Gemini. See the results, original videos and failed attempts.",
-                 "GPT-6.3 Astra、Claude 和 Gemini 在真实场景的表现。直接看结果、原片和失败样本。")
+    summary = tr("Real-world multimodal tests of GPT-6.3 Astra, Claude and Gemini. Compare shredded paper, typing sounds, reflections and robots with original videos and failed attempts.",
+                 "GPT-6.3 Astra、Claude 和 Gemini 的真实世界多模态测评。碎纸复原、听键盘声、白纸反光猜电影、照片定位与机器人，附原视频、输入条件和失败案例。")
     def card(x,lead=False,single=False):
         s = selector(x)
         link = ("../../" if single else "") + case_path(x)
@@ -171,8 +172,8 @@ def generate(zh):
 <body>{svg}<header><a class="brand" href="{prefix}"><img src="{base}mark.svg" width="37" height="37" alt="">AI in the Wild</a>
 <nav><a href="{base+other+path}" lang="{tr('zh-CN','en')}">{tr('中文','English')}</a><a href="{GIT}">GitHub ↗</a>
 <a class="contrib" href="{GIT}/issues/new/choose">{tr('+ Add a test','+ 补充实测')}</a></nav></header>
-<main>{body}</main><footer><p>{tr('Results belong to the cited tests. A single clip gives no success rate. All footage stays with its creators.','结果来自各条实测。单条视频无法给出成功率。原片均由原作者发布和保管。')}</p>
-<nav><a href="{GIT}">GitHub ↗</a><a href="{base}cases.json">JSON</a><a href="{base}llms.txt">llms.txt</a><a href="{prefix}feed.xml">Atom</a><a href="{GIT}/blob/main/CONTRIBUTING.md">{tr("Method","收录规则")}</a></nav></footer>
+<main>{body}</main><footer><p>{tr('Results belong to the cited tests. One clip gives no success rate. See video credits and sources.','结果来自各条实测。单条视频无法给出成功率。每段视频都注明来源。')}</p>
+<nav><a href="{GIT}/blob/main/VIDEO-CREDITS.md">{tr("Video credits","视频来源")}</a><a href="{GIT}">GitHub ↗</a><a href="{base}cases.json">JSON</a><a href="{base}llms.txt">llms.txt</a><a href="{prefix}feed.xml">Atom</a><a href="{GIT}/blob/main/CONTRIBUTING.md">{tr("Method","收录规则")}</a></nav></footer>
 <div role="status" id="notice" hidden></div></body></html>'''
     def list_item(x):
         s=selector(x)
@@ -192,10 +193,11 @@ def generate(zh):
 <span class="stamp">{UPDATED} <b>·</b> <span id="total" aria-live="polite">{len(DATA)}</span> {tr("tests","条")}</span></section>
 <section aria-label="{tr('Filter results','筛选结果')}" id="tools" hidden><div class="pills">{filters}</div>
 <label class="search"><svg aria-hidden="true"><use href="#i-search"/></svg><input type="search" id="q" aria-label="{label}" placeholder="{label}"></label></section>
+{watch.feature(DATA,zh)}
 <div class="grid">''' + "\n".join(card(x,i==0) for i,x in enumerate(DATA)) + '</div>'
     body+=f'<p id="empty" hidden>{tr("No results for this combination.","没有找到符合条件的实测。")} <a href="./">{tr("Show all","显示全部")}</a></p>'
-    title = tr("Awesome AI in the Wild · Real-world GPT-6.3 Astra, Claude and Gemini tests",
-               "现实世界的 AI 实测 · GPT-6.3 Astra、Claude、Gemini | Awesome AI in the Wild")
+    title = tr("GPT-6.3 Astra, Claude & Gemini real-world AI demos | Awesome AI in the Wild",
+               "GPT-6.3 Astra、Claude、Gemini 多模态实测合集与原视频 | AI in the Wild")
     save("docs/"+loc+"index.html",layout("",body,title,summary,listing))
     table, label, lead, meta = robots.collection(zh,URL,GIT)
     save("docs/"+loc+"robots/index.html",layout("robots/",table,label+" · GPT-6.3 Astra, Claude, Gemini | AI in the Wild", lead,meta))
@@ -204,10 +206,17 @@ def generate(zh):
         path=case_path(x)
         related = sorted([z for z in DATA if z!=x],key=lambda z:z["category"]!=x["category"])[:3]
         view = f'<a class="back" href="../../">← {tr("All tests","全部实测")}</a>'+card(x,x["id"]=="shredder",True)
+        clip = watch.feature(DATA,zh,x["id"])
+        if clip:
+            view = view.replace("</a>", "</a>"+clip, 1)
         view+=f'<h2 class="more">{tr("More tests","更多实测")}</h2><div class="grid">'
         view+="".join(card(y).replace('href="case/', 'href="../../case/') for y in related)+'</div>'
-        page=layout(path,view,s["input"]+" · "+x["models"][0]+" | AI in the Wild",plain(s["result"]),
-                    {"@context":"https://schema.org",**list_item(x)})
+        structured={"@context":"https://schema.org",**list_item(x)}
+        page_title=watch.TITLES[x["id"]][zh] if x["id"] in watch.TITLES else s["input"]+" · "+x["models"][0]
+        if x["id"] == watch.CASE:
+            structured["@type"]="WebPage"
+            structured["mainEntity"]=watch.video_object(zh, URL, URL+loc+path)
+        page=layout(path,view,page_title+" | AI in the Wild",plain(s["result"]),structured)
         save("docs/"+loc+path+"index.html",page)
     utc = UPDATED+"T00:00:00Z"
     feed=[f'<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{lang}">',
@@ -223,10 +232,26 @@ def generate(zh):
 
 def readme(zh,loc,tr,selector,summary):
     lead=DATA[0]
-    lines=["# "+TITLE,"",tr("**Nobody told GPT-6.3 Astra how many documents went into the shredder. [Thijs says it recovered all four in 20 minutes.](%s)**",
-        "**没人告诉 GPT-6.3 Astra 碎了几份文件。[作者说，20 分钟后，四份都拼了回来。](%s)**")%lead["source"],"",
-        tr("[**Browse the tests**]","[**打开实测站**]")+"("+URL+loc+") · "+tr("[中文](README.zh-CN.md)","[English](README.md)")+
-        " · [JSON](data/cases.json) · [Agent skill](skills/ai-in-the-wild/SKILL.md) · "+tr("[Add a test]","[补充实测]")+"("+GIT+"/issues/new/choose)","",summary,"",
+    base=URL+loc
+    cup=base+"case/cup-video/"
+    suffix=tr("en","zh")
+    title=tr("GPT-6.3 Astra picked all three glasses. GPT-6 Astra picked the tallest.",
+             "只问哪只杯子最高。GPT-6.3 Astra 选了三只，GPT-6 Astra 只选了高脚杯。")
+    clip=tr("Play 7 seconds","看 7 秒原片")
+    sub=tr("[中文实测 · 碎纸复原、键盘声与白纸反光](README.zh-CN.md)","[English](README.md)")
+    lines=["# "+TITLE,"",f"**{title}**","",
+        f"[**{clip}**]({cup}) · "+tr("[All tests]","[全部实测]")+"("+base+") · "+
+        tr("[Robot benchmark]","[真机榜]")+"("+base+"robots/) · "+sub,"",
+        f'<a href="{cup}"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/clips/glasses-{suffix}.jpg"><img src="docs/clips/glasses-{suffix}.webp" alt="{title}" width="850"></picture></a>',"",
+        tr("[Agnify’s result](https://blog.agnify.ai/gpt-6-3-astra-grounded-video-qa/#where-it-loses-a-choice-it-leaves-open) · [Perception Test #5988](VIDEO-CREDITS.md) · © 2022 DeepMind Technologies Limited · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Muted excerpt, added text.",
+           "[Agnify 实测](https://blog.agnify.ai/gpt-6-3-astra-grounded-video-qa/#where-it-loses-a-choice-it-leaves-open) · [Perception Test #5988](VIDEO-CREDITS.md) · © 2022 DeepMind Technologies Limited · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 静音节选，另加结果说明。"),"",
+        " · ".join("["+name+"]("+base+"?clip="+key+")" for key,name in [
+            ("dice",tr("The die landed on 3","猜中骰子")),("miss",tr("Another creator got a miss","换人再掷，猜错了")),
+            ("movie",tr("A movie from reflected light","白纸猜电影")),("typing",tr("A poem from typing sounds","听键盘声猜诗")),("letters",tr("Hearing a handwritten letter","听笔猜字"))]),"",
+        summary,"",
+        tr("Nobody told GPT-6.3 Astra how many documents went into the shredder. [Thijs says it recovered all four in 20 minutes.](%s)",
+           "没人告诉 GPT-6.3 Astra 碎了几份文件。[作者说，20 分钟后，四份都拼了回来。](%s)")%lead["source"],"",
+        "[JSON](data/cases.json) · [Agent skill](skills/ai-in-the-wild/SKILL.md) · "+tr("[Add a test]","[补充实测]")+"("+GIT+"/issues/new/choose)","",
         tr("Choose a view","按内容查看")+"  "+"  ·  ".join("["+v+"]("+URL+loc+"?filter="+k+")" for k,v in
          [("gpt","GPT"),("claude","Claude"),("gemini","Gemini"),("mixed",tr("Mixed results","有反例")),("robot",tr("Robots","机器人"))]),"",
         tr("| What did the model get? | What happened? | Sources |","| 给模型什么 | 结果 | 看现场 |"),"| --- | --- | --- |"]
@@ -241,8 +266,8 @@ def readme(zh,loc,tr,selector,summary):
         s=selector(x)
         refs=" · ".join("["+k+"]("+v+")" for k,v in [(x["creator"],x["source"]),*row_links(x,zh)])
         lines.append("| **["+s["input"]+"]("+x["source"]+")**<br>"+", ".join(x["models"])+" | "+s["result"]+" | "+refs+" |")
-    lines+=["",tr("A single clip gives no success rate. Inputs, tools and time limits differ. Each result links to its source. Videos remain with their creators.",
-        "输入、工具和用时各异，单条视频无法给出成功率。每条都附有出处，原片归各自作者所有。"),"",
+    lines+=["",tr("A single clip gives no success rate. Inputs, tools and time limits differ. Each result links to its source. See [video sources and licenses](VIDEO-CREDITS.md).",
+        "输入、工具和用时各异，单条视频无法给出成功率。每条都附有出处，[片源与许可](VIDEO-CREDITS.md)。"),"",
         tr("## Search offline","## 离线查询"),"",tr("Clone the repo and run with Python 3.10+. No dependencies or API key.","克隆仓库后用 Python 3.10+ 运行，无需安装其他依赖或提供密钥。"),"",
         "~~~sh","python tools/search.py --model Claude","python tools/search.py --kind mixed --json","python tools/search.py 键盘","~~~","",
         tr("## Contribute","## 参与整理"),"",tr("Share the original link, model, input and outcome. Failed attempts and independent checks are especially useful. Leave out private data. [How to contribute](CONTRIBUTING.md)",
@@ -263,7 +288,13 @@ def build():
          "".join(f"<url><loc>{u}</loc></url>\n" for u in pages)+"</urlset>")
     save("docs/llms.txt", f"""# {TITLE}
 
-> Real-world AI demos, external tests and counterexamples. Original media stays with creators. A single clip has no denominator.
+> Real-world GPT-6.3 Astra, Claude and Gemini multimodal tests. Original videos, external measurements and counterexamples. One clip cannot establish a success rate.
+
+## Start with the evidence
+
+- [Which glass is tallest?]({URL}case/cup-video/) Seven seconds of Perception Test video 5988. Compare Agnify's result for GPT-6.3 Astra and GPT-6 Astra. [Clip license]({GIT}/blob/main/VIDEO-CREDITS.md)
+- [Shredded documents]({URL}case/shredder/), [typing sounds]({URL}case/keyboard/), [movie from reflected light]({URL}case/movie/) and [a missed dice roll]({URL}case/dice/?clip=miss).
+- [中文实测与原视频]({URL}zh/) · [知乎的键盘声实验]({URL}zh/case/zhihu-poem/) · [另一份录音的反例]({URL}zh/case/zhihu-miss/) · [真机榜]({URL}zh/robots/).
 
 ## Sources
 

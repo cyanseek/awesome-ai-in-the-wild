@@ -1,14 +1,24 @@
 # Awesome AI in the Wild
 
-**没人告诉 GPT-6.3 Astra 碎了几份文件。[作者说，20 分钟后，四份都拼了回来。](https://x.com/thijs/status/2132926162313920640)**
+**只问哪只杯子最高。GPT-6.3 Astra 选了三只，GPT-6 Astra 只选了高脚杯。**
 
-[**打开实测站**](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/) · [English](README.md) · [JSON](data/cases.json) · [Agent skill](skills/ai-in-the-wild/SKILL.md) · [补充实测](https://github.com/cyanseek/awesome-ai-in-the-wild/issues/new/choose)
+[**看 7 秒原片**](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/cup-video/) · [全部实测](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/) · [真机榜](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/robots/) · [English](README.md)
 
-GPT-6.3 Astra、Claude 和 Gemini 在真实场景的表现。直接看结果、原片和失败样本。
+<a href="https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/cup-video/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/clips/glasses-zh.jpg"><img src="docs/clips/glasses-zh.webp" alt="只问哪只杯子最高。GPT-6.3 Astra 选了三只，GPT-6 Astra 只选了高脚杯。" width="850"></picture></a>
+
+[Agnify 实测](https://blog.agnify.ai/gpt-6-3-astra-grounded-video-qa/#where-it-loses-a-choice-it-leaves-open) · [Perception Test #5988](VIDEO-CREDITS.md) · © 2022 DeepMind Technologies Limited · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 静音节选，另加结果说明。
+
+[猜中骰子](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/?clip=dice) · [换人再掷，猜错了](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/?clip=miss) · [白纸猜电影](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/?clip=movie) · [听键盘声猜诗](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/?clip=typing) · [听笔猜字](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/?clip=letters)
+
+GPT-6.3 Astra、Claude 和 Gemini 的真实世界多模态测评。碎纸复原、听键盘声、白纸反光猜电影、照片定位与机器人，附原视频、输入条件和失败案例。
 
 **[对照 9 款模型的真机表现](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/robots/)** · 18 项任务、860 条计分记录、188 条录像链接。GPT-6.3 Astra 捡纸团 5 次全成，跨障碍只成功 2 次。
 
 [![两项任务的完整成功次数](docs/share/zh/robots.png)](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/robots/)
+
+没人告诉 GPT-6.3 Astra 碎了几份文件。[作者说，20 分钟后，四份都拼了回来。](https://x.com/thijs/status/2132926162313920640)
+
+[JSON](data/cases.json) · [Agent skill](skills/ai-in-the-wild/SKILL.md) · [补充实测](https://github.com/cyanseek/awesome-ai-in-the-wild/issues/new/choose)
 
 按内容查看  [GPT](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/?filter=gpt)  ·  [Claude](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/?filter=claude)  ·  [Gemini](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/?filter=gemini)  ·  [有反例](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/?filter=mixed)  ·  [机器人](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/?filter=robot)
 
@@ -52,7 +62,7 @@ GPT-6.3 Astra、Claude 和 Gemini 在真实场景的表现。直接看结果、�
 | **[一桌露在外面的骰子，能圈出多少？](https://playground.roboflow.com/evals/object-detection)**<br>GPT-6.3 Astra, Gemini 4 Neon, Claude Fable 5.2, Claude Opus 5.5 | 这次骰子全都看得见。12 月 14 日 **600 张图**的 high 档检测得分 mAP@50 为 Astra 75.7%、Neon 71.2%、Fable 68.2%、Opus 60.1%。骰子只是其中一张。 | [Roboflow](https://playground.roboflow.com/evals/object-detection) · [骰子演示](https://x.com/skalskip92/status/2132908982918385708) · [方法](https://x.com/skalskip92/status/2132908965663261163) |
 | **[把面包放进烤面包机](https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/fixed-base-bimanual/toaster-loading/CD-b76e82510bc1.mp4)**<br>GPT-6.3 Astra, Gemini 4 Neon, Claude Fable 5.2, Claude Opus 5.5 | 固定双臂完整完成任务，Astra 是 **4/5**，Neon 是 **2/10**，Fable 和 Opus 都是 0/10。各模型试次不同。 | [Current Robotics](https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/fixed-base-bimanual/toaster-loading/CD-b76e82510bc1.mp4) · [Astra 未完成](https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/fixed-base-bimanual/toaster-loading/CD-e0992bb1e7b7.mp4) · [逐项对照](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/robots/?models=0,1,2,4#toaster-loading) · [计分清单](https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/manifest.csv) |
 
-输入、工具和用时各异，单条视频无法给出成功率。每条都附有出处，原片归各自作者所有。
+输入、工具和用时各异，单条视频无法给出成功率。每条都附有出处，[片源与许可](VIDEO-CREDITS.md)。
 
 ## 离线查询
 

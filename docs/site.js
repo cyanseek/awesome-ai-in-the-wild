@@ -5,11 +5,79 @@
   const zh = document.documentElement.lang.startsWith('zh');
   const langLink = $('header [lang]');
   const tools = $('#tools');
+  const watch = $('#watch');
+  const langHref = langLink.href;
+  const episodes = all('[data-episode]');
+  const first = episodes[0]?.dataset.episode;
+  let active = first;
+  let destination = new URLSearchParams(location.search);
+  const updateUrl = (write) => {
+    const suffix = destination.size ? '?' + destination : '';
+    langLink.href = langHref + suffix + location.hash;
+    if (write && location.protocol !== 'file:') history.replaceState(null,'',location.pathname + suffix + location.hash);
+  };
+  const stop = (row) => {
+    row.querySelector('video')?.pause();
+    row.querySelector('iframe')?.remove();
+  };
+  const conservative = () => matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.connection?.saveData;
+  function showClip(requested, interact = false) {
+    if (!watch) return;
+    active = episodes.some(row => row.dataset.episode === requested) ? requested : first;
+    const row = episodes.find(row => row.dataset.episode === active);
+    const player = row.querySelector('.projector');
+    episodes.forEach(el => {
+      el.hidden = el !== row;
+      if (el.hidden || watch.hidden) stop(el);
+    });
+    all('.reelnav a').forEach(a => {
+      const current = tools && active === 'miss' ? 'dice' : active;
+      a.setAttribute('aria-current',String(a.dataset.show === current));
+    });
+    if (watch.hidden) return;
+    if (player.dataset.player) {
+      if (player.querySelector('iframe') || (!interact && (!requested || conservative()))) return;
+      const frame = document.createElement('iframe');
+      frame.title = player.dataset.label;
+      frame.allow = 'autoplay; fullscreen; picture-in-picture';
+      frame.allowFullscreen = true;
+      frame.setAttribute('credentialless','');
+      frame.referrerPolicy = 'no-referrer';
+      frame.src = player.dataset.player;
+      player.append(frame);
+    } else if (interact || !conservative()) {
+      player.querySelector('video').play().catch(() => {});
+    }
+  }
+  if (watch) {
+    watch.addEventListener('click',event => {
+      const a = event.target.closest('a[data-show],a.playlink');
+      if (!a || event.ctrlKey || event.shiftKey || event.metaKey || event.altKey) return;
+      event.preventDefault();
+      const fromPanel = a.matches('.playlink, .sources a');
+      showClip(a.dataset.show || active, true);
+      destination.set('clip',active);
+      updateUrl(true);
+      if (fromPanel) {
+        const caption = watch.querySelector('.episode:not([hidden]) h2');
+        caption.tabIndex = -1;
+        caption.focus({preventScroll:true});
+      }
+    });
+    if (!tools) {
+      const openSingle = () => {
+        destination = new URLSearchParams(location.search);
+        showClip(destination.get('clip'));
+        updateUrl(false);
+      };
+      addEventListener('popstate',openSingle);
+      openSingle();
+    }
+  }
   if (tools) {
     const q = $('#q');
     const cards = all('article');
     const buttons = all('[data-filter]');
-    const langBase = langLink.href;
     let filter = '';
     const render = (sync = true) => {
       const words = q.value.toLowerCase().trim().split(/\s+/);
@@ -26,9 +94,18 @@
       const p = new URLSearchParams();
       if (filter) p.set('filter',filter);
       if (q.value.trim()) p.set('q',q.value.trim());
-      const search = p.toString() ? '?' + p : '';
-      langLink.href = langBase + search;
-      if (sync && location.protocol !== 'file:') history.replaceState(null,'',location.pathname + search);
+      if (watch) {
+        const wasHidden = watch.hidden;
+        watch.hidden = Boolean(filter || q.value.trim());
+        if (watch.hidden) episodes.forEach(stop);
+        else if (!sync || wasHidden) {
+          const clip = sync ? null : new URLSearchParams(location.search).get('clip');
+          showClip(clip);
+          if (clip && clip === active) p.set('clip',active);
+        } else if (active && active !== first) p.set('clip',active);
+      }
+      destination = p;
+      updateUrl(sync);
     };
     const read = () => {
       const p = new URLSearchParams(location.search);

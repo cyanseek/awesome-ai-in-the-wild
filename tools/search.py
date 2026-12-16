@@ -3,6 +3,10 @@ import argparse
 import json
 from pathlib import Path
 import sys
+if __package__:
+    from .watch import TERMS
+else:
+    from watch import TERMS
 
 
 def main():
@@ -24,7 +28,7 @@ def main():
         if not any(args.model.casefold() in model.casefold() for model in x["models"]):
             continue
         fields = [x["id"], x["input"], x["result"], x["zh"]["input"], x["zh"]["result"],
-                  x["category"], x["creator"], *x["models"]]
+                  x["category"], x["creator"], *x["models"], TERMS.get(x["id"],"")]
         text = " ".join(fields).casefold()
         if all(word.casefold() in text for phrase in args.query for word in phrase.split()):
             matches.append(x)

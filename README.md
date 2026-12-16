@@ -1,14 +1,24 @@
 # Awesome AI in the Wild
 
-**Nobody told GPT-6.3 Astra how many documents went into the shredder. [Thijs says it recovered all four in 20 minutes.](https://x.com/thijs/status/2132926162313920640)**
+**GPT-6.3 Astra picked all three glasses. GPT-6 Astra picked the tallest.**
 
-[**Browse the tests**](https://cyanseek.github.io/awesome-ai-in-the-wild/) · [中文](README.zh-CN.md) · [JSON](data/cases.json) · [Agent skill](skills/ai-in-the-wild/SKILL.md) · [Add a test](https://github.com/cyanseek/awesome-ai-in-the-wild/issues/new/choose)
+[**Play 7 seconds**](https://cyanseek.github.io/awesome-ai-in-the-wild/case/cup-video/) · [All tests](https://cyanseek.github.io/awesome-ai-in-the-wild/) · [Robot benchmark](https://cyanseek.github.io/awesome-ai-in-the-wild/robots/) · [中文实测 · 碎纸复原、键盘声与白纸反光](README.zh-CN.md)
 
-Real-world tests of GPT-6.3 Astra, Claude and Gemini. See the results, original videos and failed attempts.
+<a href="https://cyanseek.github.io/awesome-ai-in-the-wild/case/cup-video/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/clips/glasses-en.jpg"><img src="docs/clips/glasses-en.webp" alt="GPT-6.3 Astra picked all three glasses. GPT-6 Astra picked the tallest." width="850"></picture></a>
+
+[Agnify’s result](https://blog.agnify.ai/gpt-6-3-astra-grounded-video-qa/#where-it-loses-a-choice-it-leaves-open) · [Perception Test #5988](VIDEO-CREDITS.md) · © 2022 DeepMind Technologies Limited · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Muted excerpt, added text.
+
+[The die landed on 3](https://cyanseek.github.io/awesome-ai-in-the-wild/?clip=dice) · [Another creator got a miss](https://cyanseek.github.io/awesome-ai-in-the-wild/?clip=miss) · [A movie from reflected light](https://cyanseek.github.io/awesome-ai-in-the-wild/?clip=movie) · [A poem from typing sounds](https://cyanseek.github.io/awesome-ai-in-the-wild/?clip=typing) · [Hearing a handwritten letter](https://cyanseek.github.io/awesome-ai-in-the-wild/?clip=letters)
+
+Real-world multimodal tests of GPT-6.3 Astra, Claude and Gemini. Compare shredded paper, typing sounds, reflections and robots with original videos and failed attempts.
 
 **[Compare 9 models on real robots](https://cyanseek.github.io/awesome-ai-in-the-wild/robots/)** · 18 tasks, 860 scored records and 188 linked clips. GPT-6.3 Astra put paper in the bin 5/5 times. It finished the obstacle course 2/5 times.
 
 [![Full completions across two tasks](docs/share/en/robots.png)](https://cyanseek.github.io/awesome-ai-in-the-wild/robots/)
+
+Nobody told GPT-6.3 Astra how many documents went into the shredder. [Thijs says it recovered all four in 20 minutes.](https://x.com/thijs/status/2132926162313920640)
+
+[JSON](data/cases.json) · [Agent skill](skills/ai-in-the-wild/SKILL.md) · [Add a test](https://github.com/cyanseek/awesome-ai-in-the-wild/issues/new/choose)
 
 Choose a view  [GPT](https://cyanseek.github.io/awesome-ai-in-the-wild/?filter=gpt)  ·  [Claude](https://cyanseek.github.io/awesome-ai-in-the-wild/?filter=claude)  ·  [Gemini](https://cyanseek.github.io/awesome-ai-in-the-wild/?filter=gemini)  ·  [Mixed results](https://cyanseek.github.io/awesome-ai-in-the-wild/?filter=mixed)  ·  [Robots](https://cyanseek.github.io/awesome-ai-in-the-wild/?filter=robot)
 
@@ -52,7 +62,7 @@ Choose a view  [GPT](https://cyanseek.github.io/awesome-ai-in-the-wild/?filter=g
 | **[Spot the dice on a crowded table](https://playground.roboflow.com/evals/object-detection)**<br>GPT-6.3 Astra, Gemini 4 Neon, Claude Fable 5.2, Claude Opus 5.5 | The dice are visible. Across **600 images**, the Dec 14 high-effort detection scores (mAP@50) were Astra 75.7%, Neon 71.2%, Fable 68.2% and Opus 60.1%. The dice photo is one example. | [Roboflow](https://playground.roboflow.com/evals/object-detection) · [Dice clip](https://x.com/skalskip92/status/2132908982918385708) · [Method](https://x.com/skalskip92/status/2132908965663261163) |
 | **[Put bread in a toaster](https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/fixed-base-bimanual/toaster-loading/CD-b76e82510bc1.mp4)**<br>GPT-6.3 Astra, Gemini 4 Neon, Claude Fable 5.2, Claude Opus 5.5 | Astra finished **4/5** trials and Neon finished **2/10**. Fable and Opus each finished 0/10. These are full completions on fixed arms. | [Current Robotics](https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/fixed-base-bimanual/toaster-loading/CD-b76e82510bc1.mp4) · [Astra miss](https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/fixed-base-bimanual/toaster-loading/CD-e0992bb1e7b7.mp4) · [Compare](https://cyanseek.github.io/awesome-ai-in-the-wild/robots/?models=0,1,2,4#toaster-loading) · [Manifest](https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/manifest.csv) |
 
-A single clip gives no success rate. Inputs, tools and time limits differ. Each result links to its source. Videos remain with their creators.
+A single clip gives no success rate. Inputs, tools and time limits differ. Each result links to its source. See [video sources and licenses](VIDEO-CREDITS.md).
 
 ## Search offline
 
