@@ -74,6 +74,16 @@
     "sha256": "b30c64708d67782e6fefe5b2332267c28a200b87472972b26ddfa6cf1c2b0bf4",
     "source": "2c039951fec56ce10cf0698b0acc8e83e556f1bcf745b1c630d3d95b99fb0d7e"
   },
+  "en/bottle-cap": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/bottle-cap/",
+    "sha256": "e82d29906e7308c2f2ba87e34e1caa2f7ca91f8f9d6347f84f164e2ab0e794e8",
+    "source": "35f0e70e7255d9521d05528b7391a167d8cfd964956191d94d8bd12894661378"
+  },
+  "en/robot-tools": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/robot-tools/",
+    "sha256": "84116cf92747c49af93727372168ed535d08a279a25ad1a338b2c250ea843a3e",
+    "source": "42b14dfdc7fcb5deb6064bfe7048855bb72db97a3565f87429eb01ea49c76c5e"
+  },
   "en/apple-transfer": {
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/apple-transfer/",
     "sha256": "87059664a1a211106d8b11ee331610e725979a500f8dbb6bc5fc8d0838821421",
@@ -283,6 +293,16 @@
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/cup-video/",
     "sha256": "bc417bec3897e52f3ea9e142071ecc2378f92f02123494756864ad481603a200",
     "source": "81c1b7c0d49b8f5a3f863a10c728c46fd019959874f75448538a5af109e1f9fc"
+  },
+  "zh/bottle-cap": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/bottle-cap/",
+    "sha256": "d881ab263bce88834ce281f4c4a924ee11e55bafe76d4de5efa1a18590a1b49b",
+    "source": "cc352104078aae87c53852645edbde69b38d3d10cb179734f5b34026abdbb156"
+  },
+  "zh/robot-tools": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/robot-tools/",
+    "sha256": "ebc62860f81ee55b936682eb7812d8287ea7fc4695279d39e1115ff14db2a051",
+    "source": "c0bd0cc202fd03acba8ca07de8f71f37087d2482aa34ff053400b80d9efd3261"
   },
   "zh/apple-transfer": {
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/apple-transfer/",

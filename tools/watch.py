@@ -46,6 +46,8 @@ CROSS = {
 }
 CREDIT = {"dice":"李莫游", "miss":"北荒孤鳩"}
 TERMS = {
+    "bottle-cap": "Six Easy Tasks SET Codex robot robotics benchmark bottle cap original videos 真实世界 机械臂 机器人 真机视频 拧瓶盖 盖瓶盖",
+    "robot-tools": "RoboDojo-RC Tier 1 Robocurve coding agents Claude Code Gemini Antigravity Codex robot benchmark videos harness Claude 同题 真机视频 机器人 机械臂 立瓶子 盖笔帽",
     "cup-video": "Perception Test tallest cup glass tracking HOTA 玻璃杯 杯子高度 最高的杯子 对比",
     "shredder": "shredder paper shredded documents reconstruction shredded paper 碎纸机 碎纸还原 碎纸复原 拼回 碎纸条",
     "torn-paper": "shredded paper torn paper reconstruction 纸片 拼纸 复原",

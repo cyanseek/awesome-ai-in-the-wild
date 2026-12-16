@@ -21,3 +21,11 @@ Selecting a Bilibili test opens the platform's [embedded player](https://player.
 - [Four handwriting choices · NFS360](https://www.bilibili.com/video/BV1ScCyzaEKE/?t=31)
 
 选择 B 站视频时，浏览器将连接哔哩哔哩的官方播放器。原视频由各自的发布者托管，未转载到本仓库。若当地网络无法播放，可直接读结果、条件和来源。
+
+## Robocurve
+
+[Six Easy Tasks](https://robocurve.org/blog/six-easy-tasks/) · [RoboDojo-RC](https://robocurve.org/blog/codex-vs-inspect-robots/) · [All runs](https://robocurve.org/all-runs/) · [How we selected the recordings](benchmarks/robocurve/)
+
+Robocurve hosts the recordings, human teleoperation demonstration and trial logs. This project distributes links, derived figures and summaries. Its software license does not apply to the original videos. Choosing a recording or opening a playback link with `?watch=` sends media requests to Robocurve. The three-view player starts at 315, 280 and 333 seconds in Bottle trials 10, 17 and 1. The 15-second view manually lines up the last movement in three separate recordings. It leaves each score unchanged. The operator demonstration is a 10-second time-compressed excerpt provided by Robocurve.
+
+真机录像、人工遥操作示范和逐次日志均来自 Robocurve。选择录像或打开带 `?watch=` 的播放链接会直接请求原站。三条上盖录像按放瓶动作选择起点，分别从第 10、17、1 次的 315、280、333 秒开始，同看 15 秒。人工遥操作片段由原作者加速至 10 秒。仓库只附链接和分析，软件许可不涵盖原片。

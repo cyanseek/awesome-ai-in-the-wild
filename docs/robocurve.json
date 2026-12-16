@@ -1,0 +1,1663 @@
+{
+  "source": "https://robocurve.org/all-runs/",
+  "selected_rows_sha256": "b7b76a23fa46b13508df820b0457c24163b6911132a5b2f05f6bb60e1f0bc5da",
+  "batches": {
+    "gpt-tools": {
+      "benchmark": "robodojo-rc-tier-1",
+      "model": "gpt-6.2-astra",
+      "source": "gpt-6.2-astra-ultrafast-high-2026-11-17",
+      "per_task": 20,
+      "effort": "high",
+      "mode": "ultrafast",
+      "control": "end-effector",
+      "tasks": {
+        "Cap Pen": {
+          "score_counts": {
+            "20": 5,
+            "50": 6,
+            "75": 9
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 50,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/gpt-6.2-astra-2026-11-17/videos/a5_rig-5_adhoc_df069a40.mp4",
+              "log": "https://runs.robocurve.org/gpt-6.2-astra-2026-11-17/logs/a5_rig-5_adhoc_df069a40.html"
+            }
+          ]
+        },
+        "Stand Up Bottles": {
+          "score_counts": {
+            "10": 1,
+            "100": 4,
+            "25": 11,
+            "55": 1,
+            "70": 2,
+            "85": 1
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 25,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/gpt-6.2-astra-2026-11-17/videos/a5_rig-6_adhoc_dbbc187e.mp4",
+              "log": "https://runs.robocurve.org/gpt-6.2-astra-2026-11-17/logs/a5_rig-6_adhoc_dbbc187e.html"
+            },
+            {
+              "trial": 2,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/gpt-6.2-astra-2026-11-17/videos/a5_rig-6_adhoc_c580a645.mp4",
+              "log": "https://runs.robocurve.org/gpt-6.2-astra-2026-11-17/logs/a5_rig-6_adhoc_c580a645.html"
+            }
+          ]
+        },
+        "Sort Objects": {
+          "score_counts": {
+            "100": 3,
+            "50": 3,
+            "66": 2,
+            "67": 3,
+            "83": 9
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 83,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/gpt-6.2-astra-2026-11-17/videos/a5_rig-4_adhoc_370cd289.mp4",
+              "log": "https://runs.robocurve.org/gpt-6.2-astra-2026-11-17/logs/a5_rig-4_adhoc_370cd289.html"
+            },
+            {
+              "trial": 7,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/gpt-6.2-astra-2026-11-17/videos/a5_rig-4_adhoc_d7581d48.mp4",
+              "log": "https://runs.robocurve.org/gpt-6.2-astra-2026-11-17/logs/a5_rig-4_adhoc_d7581d48.html"
+            }
+          ]
+        },
+        "Stack Bowls": {
+          "score_counts": {
+            "100": 20
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/gpt-6.2-astra-2026-11-17/videos/omen-2_rig-2_adhoc_76dc7ed1.mp4",
+              "log": "https://runs.robocurve.org/gpt-6.2-astra-2026-11-17/logs/omen-2_rig-2_adhoc_76dc7ed1.html"
+            }
+          ]
+        },
+        "Pack And Pour Fruit": {
+          "score_counts": {
+            "10": 2,
+            "100": 3,
+            "30": 7,
+            "50": 2,
+            "70": 1,
+            "80": 1,
+            "90": 4
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/gpt-6.2-astra-2026-11-17/videos/omen-2_rig-1_adhoc_0a854f66.mp4",
+              "log": "https://runs.robocurve.org/gpt-6.2-astra-2026-11-17/logs/omen-2_rig-1_adhoc_0a854f66.html"
+            },
+            {
+              "trial": 2,
+              "points": 30,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/gpt-6.2-astra-2026-11-17/videos/omen-2_rig-1_adhoc_9a228bbf.mp4",
+              "log": "https://runs.robocurve.org/gpt-6.2-astra-2026-11-17/logs/omen-2_rig-1_adhoc_9a228bbf.html"
+            }
+          ]
+        },
+        "Store In Safe": {
+          "score_counts": {
+            "100": 1,
+            "25": 2,
+            "50": 10,
+            "75": 7
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 50,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/gpt-6.2-astra-2026-11-17/videos/omen-2_rig-3_adhoc_07e83e8b.mp4",
+              "log": "https://runs.robocurve.org/gpt-6.2-astra-2026-11-17/logs/omen-2_rig-3_adhoc_07e83e8b.html"
+            },
+            {
+              "trial": 17,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/gpt-6.2-astra-2026-11-17/videos/omen-2_rig-3_adhoc_a97ee6a3.mp4",
+              "log": "https://runs.robocurve.org/gpt-6.2-astra-2026-11-17/logs/omen-2_rig-3_adhoc_a97ee6a3.html"
+            }
+          ]
+        }
+      }
+    },
+    "claude-tools": {
+      "benchmark": "robodojo-rc-tier-1",
+      "model": "claude-fable-5-2",
+      "source": "claude-fable-5-2-high-2026-11-09",
+      "per_task": 20,
+      "effort": "high",
+      "mode": "fast",
+      "control": "end-effector",
+      "tasks": {
+        "Cap Pen": {
+          "score_counts": {
+            "100": 2,
+            "20": 8,
+            "50": 8,
+            "75": 2
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 50,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/claude-fable-5-2-high-2026-11-09/videos/a5_rig-2_adhoc_57a530f0.mp4",
+              "log": "https://runs.robocurve.org/claude-fable-5-2-high-2026-11-09/logs/a5_rig-2_adhoc_57a530f0.html"
+            },
+            {
+              "trial": 9,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/claude-fable-5-2-high-2026-11-09/videos/a5_rig-5_adhoc_f86d3766.mp4",
+              "log": "https://runs.robocurve.org/claude-fable-5-2-high-2026-11-09/logs/a5_rig-5_adhoc_f86d3766.html"
+            }
+          ]
+        },
+        "Stand Up Bottles": {
+          "score_counts": {
+            "10": 4,
+            "25": 12,
+            "40": 1,
+            "55": 1,
+            "70": 1,
+            "85": 1
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 25,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/claude-fable-5-2-high-2026-11-09/videos/a5_rig-6_adhoc_6ff83667.mp4",
+              "log": "https://runs.robocurve.org/claude-fable-5-2-high-2026-11-09/logs/a5_rig-6_adhoc_6ff83667.html"
+            }
+          ]
+        },
+        "Sort Objects": {
+          "score_counts": {
+            "100": 4,
+            "33": 2,
+            "50": 2,
+            "66": 5,
+            "67": 1,
+            "83": 6
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 33,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/claude-fable-5-2-high-2026-11-09/videos/a5_rig-6_adhoc_c21b4f8d.mp4",
+              "log": "https://runs.robocurve.org/claude-fable-5-2-high-2026-11-09/logs/a5_rig-6_adhoc_c21b4f8d.html"
+            },
+            {
+              "trial": 2,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/claude-fable-5-2-high-2026-11-09/videos/a5_rig-6_adhoc_049d9eaa.mp4",
+              "log": "https://runs.robocurve.org/claude-fable-5-2-high-2026-11-09/logs/a5_rig-6_adhoc_049d9eaa.html"
+            }
+          ]
+        },
+        "Stack Bowls": {
+          "score_counts": {
+            "0": 1,
+            "100": 18,
+            "50": 1
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/claude-fable-5-2-high-2026-11-09/videos/a5_rig-2_adhoc_61c47951.mp4",
+              "log": "https://runs.robocurve.org/claude-fable-5-2-high-2026-11-09/logs/a5_rig-2_adhoc_61c47951.html"
+            },
+            {
+              "trial": 17,
+              "points": 50,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/claude-fable-5-2-high-2026-11-09/videos/a5_rig-2_adhoc_a5629ace.mp4",
+              "log": "https://runs.robocurve.org/claude-fable-5-2-high-2026-11-09/logs/a5_rig-2_adhoc_a5629ace.html"
+            }
+          ]
+        },
+        "Pack And Pour Fruit": {
+          "score_counts": {
+            "10": 3,
+            "30": 11,
+            "50": 5,
+            "80": 1
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 50,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/claude-fable-5-2-high-2026-11-09/videos/a5_rig-1_adhoc_9756f0b3.mp4",
+              "log": "https://runs.robocurve.org/claude-fable-5-2-high-2026-11-09/logs/a5_rig-1_adhoc_9756f0b3.html"
+            }
+          ]
+        },
+        "Store In Safe": {
+          "score_counts": {
+            "100": 6,
+            "25": 4,
+            "50": 2,
+            "75": 8
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/claude-fable-5-2-high-2026-11-09/videos/a5_rig-5_adhoc_80174a1c.mp4",
+              "log": "https://runs.robocurve.org/claude-fable-5-2-high-2026-11-09/logs/a5_rig-5_adhoc_80174a1c.html"
+            },
+            {
+              "trial": 2,
+              "points": 75,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/claude-fable-5-2-high-2026-11-09/videos/a5_rig-5_adhoc_f5bcb67f.mp4",
+              "log": "https://runs.robocurve.org/claude-fable-5-2-high-2026-11-09/logs/a5_rig-5_adhoc_f5bcb67f.html"
+            }
+          ]
+        }
+      }
+    },
+    "codex": {
+      "benchmark": "robodojo-rc-coding-agent",
+      "model": "codex-gpt-6.2-astra",
+      "source": "coding-agent-codex-2026-11-20",
+      "per_task": 20,
+      "effort": "high",
+      "mode": "ultrafast",
+      "control": "direct",
+      "tasks": {
+        "Cap Pen": {
+          "score_counts": {
+            "100": 12,
+            "20": 1,
+            "50": 2,
+            "75": 5
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-codex-2026-11-20/fd1917cf/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-codex-2026-11-20/fd1917cf/index.html"
+            },
+            {
+              "trial": 3,
+              "points": 20,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-codex-2026-11-20/7fd140d9/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-codex-2026-11-20/7fd140d9/index.html"
+            }
+          ]
+        },
+        "Stand Up Bottles": {
+          "score_counts": {
+            "100": 20
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-codex-2026-11-20/17d60317/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-codex-2026-11-20/17d60317/index.html"
+            }
+          ]
+        },
+        "Sort Objects": {
+          "score_counts": {
+            "100": 19,
+            "83": 1
+          },
+          "human_labels": 1,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-codex-2026-11-20/de084e49/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-codex-2026-11-20/de084e49/index.html"
+            },
+            {
+              "trial": 16,
+              "points": 83,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-codex-2026-11-20/0531ca6c/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-codex-2026-11-20/0531ca6c/index.html"
+            }
+          ]
+        },
+        "Stack Bowls": {
+          "score_counts": {
+            "100": 20
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-codex-2026-11-20/c5a45e6e/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-codex-2026-11-20/c5a45e6e/index.html"
+            }
+          ]
+        },
+        "Pack And Pour Fruit": {
+          "score_counts": {
+            "100": 20
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-codex-2026-11-20/cd41b342/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-codex-2026-11-20/cd41b342/index.html"
+            }
+          ]
+        },
+        "Store In Safe": {
+          "score_counts": {
+            "100": 20
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-codex-2026-11-20/29a84dd8/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-codex-2026-11-20/29a84dd8/index.html"
+            }
+          ]
+        }
+      }
+    },
+    "claude-code": {
+      "benchmark": "robodojo-rc-coding-agent",
+      "model": "claude-code-fable-5-2",
+      "source": "coding-agent-claude-code-2026-11-20",
+      "per_task": 20,
+      "effort": "high",
+      "mode": "fast",
+      "control": "direct",
+      "tasks": {
+        "Cap Pen": {
+          "score_counts": {
+            "100": 3,
+            "20": 2,
+            "50": 3,
+            "75": 12
+          },
+          "human_labels": 2,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-claude-code-2026-11-20/34104d7f/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-claude-code-2026-11-20/34104d7f/index.html"
+            },
+            {
+              "trial": 2,
+              "points": 20,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-claude-code-2026-11-20/dbb3dbab/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-claude-code-2026-11-20/dbb3dbab/index.html"
+            }
+          ]
+        },
+        "Stand Up Bottles": {
+          "score_counts": {
+            "100": 19,
+            "70": 1
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-claude-code-2026-11-20/7c3d8b10/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-claude-code-2026-11-20/7c3d8b10/index.html"
+            },
+            {
+              "trial": 7,
+              "points": 70,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-claude-code-2026-11-20/fdddba70/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-claude-code-2026-11-20/fdddba70/index.html"
+            }
+          ]
+        },
+        "Sort Objects": {
+          "score_counts": {
+            "100": 14,
+            "67": 1,
+            "83": 5
+          },
+          "human_labels": 2,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 83,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-claude-code-2026-11-20/4be62f85/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-claude-code-2026-11-20/4be62f85/index.html"
+            },
+            {
+              "trial": 3,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-claude-code-2026-11-20/8fc104ff/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-claude-code-2026-11-20/8fc104ff/index.html"
+            }
+          ]
+        },
+        "Stack Bowls": {
+          "score_counts": {
+            "100": 20
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-claude-code-2026-11-20/fe20fc37/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-claude-code-2026-11-20/fe20fc37/index.html"
+            }
+          ]
+        },
+        "Pack And Pour Fruit": {
+          "score_counts": {
+            "10": 1,
+            "100": 12,
+            "30": 4,
+            "80": 1,
+            "90": 2
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 90,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-claude-code-2026-11-20/2cf0ca0e/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-claude-code-2026-11-20/2cf0ca0e/index.html"
+            },
+            {
+              "trial": 2,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-claude-code-2026-11-20/5ad7b81e/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-claude-code-2026-11-20/5ad7b81e/index.html"
+            }
+          ]
+        },
+        "Store In Safe": {
+          "score_counts": {
+            "0": 1,
+            "100": 18,
+            "50": 1
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 50,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-claude-code-2026-11-20/90a491d8/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-claude-code-2026-11-20/90a491d8/index.html"
+            },
+            {
+              "trial": 2,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-claude-code-2026-11-20/fbdc183a/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-claude-code-2026-11-20/fbdc183a/index.html"
+            }
+          ]
+        }
+      }
+    },
+    "antigravity": {
+      "benchmark": "robodojo-rc-coding-agent",
+      "model": "antigravity-gemini-4-neon-robotics",
+      "source": "coding-agent-antigravity-2026-11-22",
+      "per_task": 20,
+      "effort": "high",
+      "mode": "standard",
+      "control": "direct",
+      "tasks": {
+        "Cap Pen": {
+          "score_counts": {
+            "100": 6,
+            "20": 3,
+            "50": 6,
+            "75": 5
+          },
+          "human_labels": 1,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 50,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-antigravity-2026-11-22/3c6714a5/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-antigravity-2026-11-22/3c6714a5/index.html"
+            },
+            {
+              "trial": 8,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-antigravity-2026-11-22/90cf4dba/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-antigravity-2026-11-22/90cf4dba/index.html"
+            }
+          ]
+        },
+        "Stand Up Bottles": {
+          "score_counts": {
+            "100": 20
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-antigravity-2026-11-22/c5d26b0d/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-antigravity-2026-11-22/c5d26b0d/index.html"
+            }
+          ]
+        },
+        "Sort Objects": {
+          "score_counts": {
+            "100": 11,
+            "50": 1,
+            "67": 2,
+            "83": 6
+          },
+          "human_labels": 2,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-antigravity-2026-11-22/5126ed14/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-antigravity-2026-11-22/5126ed14/index.html"
+            },
+            {
+              "trial": 2,
+              "points": 83,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-antigravity-2026-11-22/59b92856/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-antigravity-2026-11-22/59b92856/index.html"
+            }
+          ]
+        },
+        "Stack Bowls": {
+          "score_counts": {
+            "100": 20
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-antigravity-2026-11-22/abd263f2/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-antigravity-2026-11-22/abd263f2/index.html"
+            }
+          ]
+        },
+        "Pack And Pour Fruit": {
+          "score_counts": {
+            "100": 13,
+            "50": 2,
+            "70": 2,
+            "80": 1,
+            "90": 2
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 90,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-antigravity-2026-11-22/7c4013ff/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-antigravity-2026-11-22/7c4013ff/index.html"
+            },
+            {
+              "trial": 4,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-antigravity-2026-11-22/42a2549e/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-antigravity-2026-11-22/42a2549e/index.html"
+            }
+          ]
+        },
+        "Store In Safe": {
+          "score_counts": {
+            "0": 1,
+            "100": 18,
+            "50": 1
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-antigravity-2026-11-22/d853e630/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-antigravity-2026-11-22/d853e630/index.html"
+            },
+            {
+              "trial": 10,
+              "points": 0,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/coding-agent-antigravity-2026-11-22/5a5d85b9/video.mp4",
+              "log": "https://runs.robocurve.org/coding-agent-antigravity-2026-11-22/5a5d85b9/index.html"
+            }
+          ]
+        }
+      }
+    },
+    "set-63": {
+      "benchmark": "six-easy-tasks-v1",
+      "model": "codex-gpt-6.3-astra",
+      "source": "six-easy-tasks-codex-gpt-6-3-astra-2026-12-11",
+      "per_task": 20,
+      "effort": "high",
+      "mode": "fast",
+      "control": "direct",
+      "tasks": {
+        "Bottle": {
+          "score_counts": {
+            "0": 18,
+            "100": 2
+          },
+          "human_labels": 8,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 0,
+              "human_label": true,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/a4655d86/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/a4655d86/index.html"
+            },
+            {
+              "trial": 2,
+              "points": 0,
+              "human_label": true,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/9e302a98/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/9e302a98/index.html"
+            },
+            {
+              "trial": 3,
+              "points": 0,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/01f97726/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/01f97726/index.html"
+            },
+            {
+              "trial": 4,
+              "points": 0,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/5df76c28/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/5df76c28/index.html"
+            },
+            {
+              "trial": 5,
+              "points": 0,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/96de004d/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/96de004d/index.html"
+            },
+            {
+              "trial": 6,
+              "points": 0,
+              "human_label": true,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/243d3d8f/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/243d3d8f/index.html"
+            },
+            {
+              "trial": 7,
+              "points": 0,
+              "human_label": true,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/523f0faa/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/523f0faa/index.html"
+            },
+            {
+              "trial": 8,
+              "points": 0,
+              "human_label": true,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/387d206e/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/387d206e/index.html"
+            },
+            {
+              "trial": 9,
+              "points": 0,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/06428a38/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/06428a38/index.html"
+            },
+            {
+              "trial": 10,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/02da171d/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/02da171d/index.html"
+            },
+            {
+              "trial": 11,
+              "points": 0,
+              "human_label": true,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/637c45ef/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/637c45ef/index.html"
+            },
+            {
+              "trial": 12,
+              "points": 0,
+              "human_label": true,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/960abb3f/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/960abb3f/index.html"
+            },
+            {
+              "trial": 13,
+              "points": 0,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/a43afe37/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/a43afe37/index.html"
+            },
+            {
+              "trial": 14,
+              "points": 0,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/02006578/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/02006578/index.html"
+            },
+            {
+              "trial": 15,
+              "points": 0,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/7787df11/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/7787df11/index.html"
+            },
+            {
+              "trial": 16,
+              "points": 0,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/f222ac19/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/f222ac19/index.html"
+            },
+            {
+              "trial": 17,
+              "points": 100,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/7bad775e/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/7bad775e/index.html"
+            },
+            {
+              "trial": 18,
+              "points": 0,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/c229aacc/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/c229aacc/index.html"
+            },
+            {
+              "trial": 19,
+              "points": 0,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/78ee44ce/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/78ee44ce/index.html"
+            },
+            {
+              "trial": 20,
+              "points": 0,
+              "human_label": true,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/f9bb69e9/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/f9bb69e9/index.html"
+            }
+          ]
+        },
+        "Envelope": {
+          "score_counts": {
+            "0": 20
+          },
+          "human_labels": 3,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 0,
+              "human_label": true,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/2abcb167/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/2abcb167/index.html"
+            }
+          ]
+        },
+        "Backpack": {
+          "score_counts": {
+            "0": 20
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 0,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/b21b9c62/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/b21b9c62/index.html"
+            }
+          ]
+        },
+        "Container": {
+          "score_counts": {
+            "0": 20
+          },
+          "human_labels": 2,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 0,
+              "human_label": true,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/f0223fcb/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/f0223fcb/index.html"
+            }
+          ]
+        },
+        "Ziplock": {
+          "score_counts": {
+            "0": 20
+          },
+          "human_labels": 1,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 0,
+              "human_label": true,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/391d50f4/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/391d50f4/index.html"
+            }
+          ]
+        },
+        "Padlock": {
+          "score_counts": {
+            "0": 20
+          },
+          "human_labels": 1,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 0,
+              "human_label": true,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/f9fea736/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/f9fea736/index.html"
+            }
+          ]
+        }
+      }
+    },
+    "set-62": {
+      "benchmark": "six-easy-tasks-v1",
+      "model": "codex-gpt-6.2-astra",
+      "source": "six-easy-tasks-codex-2026-11-22",
+      "per_task": 6,
+      "effort": "high",
+      "mode": "ultrafast",
+      "control": "direct",
+      "tasks": {
+        "Bottle": {
+          "score_counts": {
+            "0": 6
+          },
+          "human_labels": 3,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 0,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-2026-11-22/2dd5bd74/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-2026-11-22/2dd5bd74/index.html"
+            }
+          ]
+        },
+        "Envelope": {
+          "score_counts": {
+            "0": 6
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 0,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-2026-11-22/7d8efda0/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-2026-11-22/7d8efda0/index.html"
+            }
+          ]
+        },
+        "Backpack": {
+          "score_counts": {
+            "0": 6
+          },
+          "human_labels": 2,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 0,
+              "human_label": true,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-2026-11-22/5c8abf8b/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-2026-11-22/5c8abf8b/index.html"
+            }
+          ]
+        },
+        "Container": {
+          "score_counts": {
+            "0": 6
+          },
+          "human_labels": 2,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 0,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-2026-11-22/e35c2d51/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-2026-11-22/e35c2d51/index.html"
+            }
+          ]
+        },
+        "Ziplock": {
+          "score_counts": {
+            "0": 6
+          },
+          "human_labels": 3,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 0,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-2026-11-22/d5581b52/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-2026-11-22/d5581b52/index.html"
+            }
+          ]
+        },
+        "Padlock": {
+          "score_counts": {
+            "0": 6
+          },
+          "human_labels": 3,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 0,
+              "human_label": true,
+              "video": "https://runs.robocurve.org/six-easy-tasks-codex-2026-11-22/29e3b965/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-codex-2026-11-22/29e3b965/index.html"
+            }
+          ]
+        }
+      }
+    },
+    "set-fable": {
+      "benchmark": "six-easy-tasks-v1",
+      "model": "claude-code-fable-5-2",
+      "source": "six-easy-tasks-claude-code-2026-11-23",
+      "per_task": 6,
+      "effort": "high",
+      "mode": "fast",
+      "control": "direct",
+      "tasks": {
+        "Bottle": {
+          "score_counts": {
+            "0": 6
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 0,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/six-easy-tasks-claude-code-2026-11-23/75fab102/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-claude-code-2026-11-23/75fab102/index.html"
+            }
+          ]
+        },
+        "Envelope": {
+          "score_counts": {
+            "0": 6
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 0,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/six-easy-tasks-claude-code-2026-11-23/7bd1722f/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-claude-code-2026-11-23/7bd1722f/index.html"
+            }
+          ]
+        },
+        "Backpack": {
+          "score_counts": {
+            "0": 6
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 0,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/six-easy-tasks-claude-code-2026-11-23/f95ca11f/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-claude-code-2026-11-23/f95ca11f/index.html"
+            }
+          ]
+        },
+        "Container": {
+          "score_counts": {
+            "0": 6
+          },
+          "human_labels": 2,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 0,
+              "human_label": true,
+              "video": "https://runs.robocurve.org/six-easy-tasks-claude-code-2026-11-23/e02915ac/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-claude-code-2026-11-23/e02915ac/index.html"
+            }
+          ]
+        },
+        "Ziplock": {
+          "score_counts": {
+            "0": 6
+          },
+          "human_labels": 3,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 0,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/six-easy-tasks-claude-code-2026-11-23/21e525ca/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-claude-code-2026-11-23/21e525ca/index.html"
+            }
+          ]
+        },
+        "Padlock": {
+          "score_counts": {
+            "0": 6
+          },
+          "human_labels": 0,
+          "examples": [
+            {
+              "trial": 1,
+              "points": 0,
+              "human_label": false,
+              "video": "https://runs.robocurve.org/six-easy-tasks-claude-code-2026-11-23/deeb1981/video.mp4",
+              "log": "https://runs.robocurve.org/six-easy-tasks-claude-code-2026-11-23/deeb1981/index.html"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "summary": {
+    "tasks": {
+      "gpt-tools": {
+        "Cap Pen": {
+          "n": 20,
+          "points": 1075,
+          "complete": 0,
+          "zero": 0
+        },
+        "Stand Up Bottles": {
+          "n": 20,
+          "points": 965,
+          "complete": 4,
+          "zero": 0
+        },
+        "Sort Objects": {
+          "n": 20,
+          "points": 1530,
+          "complete": 3,
+          "zero": 0
+        },
+        "Stack Bowls": {
+          "n": 20,
+          "points": 2000,
+          "complete": 20,
+          "zero": 0
+        },
+        "Pack And Pour Fruit": {
+          "n": 20,
+          "points": 1140,
+          "complete": 3,
+          "zero": 0
+        },
+        "Store In Safe": {
+          "n": 20,
+          "points": 1175,
+          "complete": 1,
+          "zero": 0
+        }
+      },
+      "claude-tools": {
+        "Cap Pen": {
+          "n": 20,
+          "points": 910,
+          "complete": 2,
+          "zero": 0
+        },
+        "Stand Up Bottles": {
+          "n": 20,
+          "points": 590,
+          "complete": 0,
+          "zero": 0
+        },
+        "Sort Objects": {
+          "n": 20,
+          "points": 1461,
+          "complete": 4,
+          "zero": 0
+        },
+        "Stack Bowls": {
+          "n": 20,
+          "points": 1850,
+          "complete": 18,
+          "zero": 1
+        },
+        "Pack And Pour Fruit": {
+          "n": 20,
+          "points": 690,
+          "complete": 0,
+          "zero": 0
+        },
+        "Store In Safe": {
+          "n": 20,
+          "points": 1400,
+          "complete": 6,
+          "zero": 0
+        }
+      },
+      "codex": {
+        "Cap Pen": {
+          "n": 20,
+          "points": 1695,
+          "complete": 12,
+          "zero": 0
+        },
+        "Stand Up Bottles": {
+          "n": 20,
+          "points": 2000,
+          "complete": 20,
+          "zero": 0
+        },
+        "Sort Objects": {
+          "n": 20,
+          "points": 1983,
+          "complete": 19,
+          "zero": 0
+        },
+        "Stack Bowls": {
+          "n": 20,
+          "points": 2000,
+          "complete": 20,
+          "zero": 0
+        },
+        "Pack And Pour Fruit": {
+          "n": 20,
+          "points": 2000,
+          "complete": 20,
+          "zero": 0
+        },
+        "Store In Safe": {
+          "n": 20,
+          "points": 2000,
+          "complete": 20,
+          "zero": 0
+        }
+      },
+      "claude-code": {
+        "Cap Pen": {
+          "n": 20,
+          "points": 1390,
+          "complete": 3,
+          "zero": 0
+        },
+        "Stand Up Bottles": {
+          "n": 20,
+          "points": 1970,
+          "complete": 19,
+          "zero": 0
+        },
+        "Sort Objects": {
+          "n": 20,
+          "points": 1882,
+          "complete": 14,
+          "zero": 0
+        },
+        "Stack Bowls": {
+          "n": 20,
+          "points": 2000,
+          "complete": 20,
+          "zero": 0
+        },
+        "Pack And Pour Fruit": {
+          "n": 20,
+          "points": 1590,
+          "complete": 12,
+          "zero": 0
+        },
+        "Store In Safe": {
+          "n": 20,
+          "points": 1850,
+          "complete": 18,
+          "zero": 1
+        }
+      },
+      "antigravity": {
+        "Cap Pen": {
+          "n": 20,
+          "points": 1335,
+          "complete": 6,
+          "zero": 0
+        },
+        "Stand Up Bottles": {
+          "n": 20,
+          "points": 2000,
+          "complete": 20,
+          "zero": 0
+        },
+        "Sort Objects": {
+          "n": 20,
+          "points": 1782,
+          "complete": 11,
+          "zero": 0
+        },
+        "Stack Bowls": {
+          "n": 20,
+          "points": 2000,
+          "complete": 20,
+          "zero": 0
+        },
+        "Pack And Pour Fruit": {
+          "n": 20,
+          "points": 1800,
+          "complete": 13,
+          "zero": 0
+        },
+        "Store In Safe": {
+          "n": 20,
+          "points": 1850,
+          "complete": 18,
+          "zero": 1
+        }
+      },
+      "set-63": {
+        "Bottle": {
+          "n": 20,
+          "points": 200,
+          "complete": 2,
+          "zero": 18
+        },
+        "Envelope": {
+          "n": 20,
+          "points": 0,
+          "complete": 0,
+          "zero": 20
+        },
+        "Backpack": {
+          "n": 20,
+          "points": 0,
+          "complete": 0,
+          "zero": 20
+        },
+        "Container": {
+          "n": 20,
+          "points": 0,
+          "complete": 0,
+          "zero": 20
+        },
+        "Ziplock": {
+          "n": 20,
+          "points": 0,
+          "complete": 0,
+          "zero": 20
+        },
+        "Padlock": {
+          "n": 20,
+          "points": 0,
+          "complete": 0,
+          "zero": 20
+        }
+      },
+      "set-62": {
+        "Bottle": {
+          "n": 6,
+          "points": 0,
+          "complete": 0,
+          "zero": 6
+        },
+        "Envelope": {
+          "n": 6,
+          "points": 0,
+          "complete": 0,
+          "zero": 6
+        },
+        "Backpack": {
+          "n": 6,
+          "points": 0,
+          "complete": 0,
+          "zero": 6
+        },
+        "Container": {
+          "n": 6,
+          "points": 0,
+          "complete": 0,
+          "zero": 6
+        },
+        "Ziplock": {
+          "n": 6,
+          "points": 0,
+          "complete": 0,
+          "zero": 6
+        },
+        "Padlock": {
+          "n": 6,
+          "points": 0,
+          "complete": 0,
+          "zero": 6
+        }
+      },
+      "set-fable": {
+        "Bottle": {
+          "n": 6,
+          "points": 0,
+          "complete": 0,
+          "zero": 6
+        },
+        "Envelope": {
+          "n": 6,
+          "points": 0,
+          "complete": 0,
+          "zero": 6
+        },
+        "Backpack": {
+          "n": 6,
+          "points": 0,
+          "complete": 0,
+          "zero": 6
+        },
+        "Container": {
+          "n": 6,
+          "points": 0,
+          "complete": 0,
+          "zero": 6
+        },
+        "Ziplock": {
+          "n": 6,
+          "points": 0,
+          "complete": 0,
+          "zero": 6
+        },
+        "Padlock": {
+          "n": 6,
+          "points": 0,
+          "complete": 0,
+          "zero": 6
+        }
+      }
+    },
+    "totals": {
+      "gpt-tools": {
+        "n": 120,
+        "points": 7885,
+        "complete": 31,
+        "zero": 0,
+        "human_labels": 0
+      },
+      "claude-tools": {
+        "n": 120,
+        "points": 6901,
+        "complete": 30,
+        "zero": 1,
+        "human_labels": 0
+      },
+      "codex": {
+        "n": 120,
+        "points": 11678,
+        "complete": 111,
+        "zero": 0,
+        "human_labels": 1
+      },
+      "claude-code": {
+        "n": 120,
+        "points": 10682,
+        "complete": 86,
+        "zero": 1,
+        "human_labels": 4
+      },
+      "antigravity": {
+        "n": 120,
+        "points": 10767,
+        "complete": 88,
+        "zero": 1,
+        "human_labels": 3
+      },
+      "set-63": {
+        "n": 120,
+        "points": 200,
+        "complete": 2,
+        "zero": 118,
+        "human_labels": 15
+      },
+      "set-62": {
+        "n": 36,
+        "points": 0,
+        "complete": 0,
+        "zero": 36,
+        "human_labels": 13
+      },
+      "set-fable": {
+        "n": 36,
+        "points": 0,
+        "complete": 0,
+        "zero": 36,
+        "human_labels": 5
+      }
+    },
+    "within_track": [
+      {
+        "a": "gpt-tools",
+        "b": "claude-tools",
+        "task": "Cap Pen",
+        "result": "reversal"
+      },
+      {
+        "a": "gpt-tools",
+        "b": "claude-tools",
+        "task": "Stand Up Bottles",
+        "result": "agree"
+      },
+      {
+        "a": "gpt-tools",
+        "b": "claude-tools",
+        "task": "Sort Objects",
+        "result": "reversal"
+      },
+      {
+        "a": "gpt-tools",
+        "b": "claude-tools",
+        "task": "Stack Bowls",
+        "result": "agree"
+      },
+      {
+        "a": "gpt-tools",
+        "b": "claude-tools",
+        "task": "Pack And Pour Fruit",
+        "result": "agree"
+      },
+      {
+        "a": "gpt-tools",
+        "b": "claude-tools",
+        "task": "Store In Safe",
+        "result": "agree"
+      },
+      {
+        "a": "codex",
+        "b": "claude-code",
+        "task": "Cap Pen",
+        "result": "agree"
+      },
+      {
+        "a": "codex",
+        "b": "claude-code",
+        "task": "Stand Up Bottles",
+        "result": "agree"
+      },
+      {
+        "a": "codex",
+        "b": "claude-code",
+        "task": "Sort Objects",
+        "result": "agree"
+      },
+      {
+        "a": "codex",
+        "b": "claude-code",
+        "task": "Stack Bowls",
+        "result": "tie"
+      },
+      {
+        "a": "codex",
+        "b": "claude-code",
+        "task": "Pack And Pour Fruit",
+        "result": "agree"
+      },
+      {
+        "a": "codex",
+        "b": "claude-code",
+        "task": "Store In Safe",
+        "result": "agree"
+      },
+      {
+        "a": "codex",
+        "b": "antigravity",
+        "task": "Cap Pen",
+        "result": "agree"
+      },
+      {
+        "a": "codex",
+        "b": "antigravity",
+        "task": "Stand Up Bottles",
+        "result": "tie"
+      },
+      {
+        "a": "codex",
+        "b": "antigravity",
+        "task": "Sort Objects",
+        "result": "agree"
+      },
+      {
+        "a": "codex",
+        "b": "antigravity",
+        "task": "Stack Bowls",
+        "result": "tie"
+      },
+      {
+        "a": "codex",
+        "b": "antigravity",
+        "task": "Pack And Pour Fruit",
+        "result": "agree"
+      },
+      {
+        "a": "codex",
+        "b": "antigravity",
+        "task": "Store In Safe",
+        "result": "agree"
+      },
+      {
+        "a": "claude-code",
+        "b": "antigravity",
+        "task": "Cap Pen",
+        "result": "reversal"
+      },
+      {
+        "a": "claude-code",
+        "b": "antigravity",
+        "task": "Stand Up Bottles",
+        "result": "agree"
+      },
+      {
+        "a": "claude-code",
+        "b": "antigravity",
+        "task": "Sort Objects",
+        "result": "agree"
+      },
+      {
+        "a": "claude-code",
+        "b": "antigravity",
+        "task": "Stack Bowls",
+        "result": "tie"
+      },
+      {
+        "a": "claude-code",
+        "b": "antigravity",
+        "task": "Pack And Pour Fruit",
+        "result": "agree"
+      },
+      {
+        "a": "claude-code",
+        "b": "antigravity",
+        "task": "Store In Safe",
+        "result": "tie"
+      }
+    ],
+    "example_count": 86
+  }
+}

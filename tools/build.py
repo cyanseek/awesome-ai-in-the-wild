@@ -9,6 +9,7 @@ from urllib.parse import urlsplit
 import robots
 import watch
 import compare
+import rc
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
@@ -30,7 +31,8 @@ ZH_LABELS = {"Poem report":"猜中古诗的回答","Different recording":"另一
     "Separate test":"他人失误","Close-ups":"补近照","Dice clip":"骰子演示","Astra miss":"Astra 未完成","Compare":"逐项对照","Manifest":"计分清单",
     "Footage notes":"画面分析","Repost":"中文转载","Shredder":"碎纸机型号","Another test":"另一则中文实测","Another poem":"另一首诗",
     "Full video":"完整视频","Photo 4":"第 4 张","Opening":"开场","Setup":"拍摄条件","Reveal":"揭晓","Another miss":"再看一次失误","Another try":"读者反例",
-    "More photos":"更多照片","Conditions":"作者置顶","Scores":"成绩","Method":"方法","Checks":"排查记录",
+    "Pass 10":"第 10 次通过","Pass 17":"第 17 次通过","Miss 1":"第 1 次没过","Teleoperation":"人工遥操作","Run table":"逐条记录",
+    "Codex pass":"Codex 完成","Inspect Robots miss":"Inspect Robots 部分完成","More photos":"更多照片","Conditions":"作者置顶","Scores":"成绩","Method":"方法","Checks":"排查记录",
     "Product":"产品介绍","Correction":"作者更正","Follow-up":"后续","Context":"报道","Smaller text":"换小字",
     "Claude screenshot":"Claude 失手截图","Audio post":"作者录音帖","Prompt note":"提示说明",
     "Video":"视频","Code":"代码","中文":"中文报道"}
@@ -116,7 +118,7 @@ def generate(zh):
     loc = tr("","zh/")
     other = tr("zh/","")
     selector = lambda x: x["zh"] if zh else x
-    summary = tr("Real-world multimodal tests of GPT-6.3 Astra, Claude and Gemini. Compare shredded paper, typing sounds, reflections and robots with original videos and failed attempts.",
+    summary = tr("Real-world multimodal tests of GPT-6.3 Astra, Claude and Gemini. Compare original videos, keyboard audio, shredded documents and robot benchmark results side by side. See failed attempts and test conditions.",
                  "GPT-6.3 Astra、Claude 和 Gemini 的真实世界多模态测评。碎纸复原、听键盘声、白纸反光猜电影、照片定位与机器人，附原视频、输入条件和失败案例。")
     def card(x,lead=False,single=False):
         s = selector(x)
@@ -128,6 +130,10 @@ def generate(zh):
         site = origin(x)
         src = tr("Original","原文") if not site else site
         action = tr("See the test","看实测")
+        target = x["source"]
+        if x["id"] in rc.TITLES:
+            action = tr("Watch all three" if x["id"]==rc.BOTTLE else "Compare setups", "三组同看" if x["id"]==rc.BOTTLE else "对照两组")
+            target = link + ("?watch=trio" if x["id"] == rc.BOTTLE else "")
         if site in ["X","Bilibili","Reddit"]:
             action = tr("Open on ","看原帖 · ") + tr(site,"B 站" if site=="Bilibili" else site)
         elif site=="Zhihu":
@@ -139,13 +145,16 @@ def generate(zh):
         head = "h1" if single else "h2"
         code = x["id"]
         picture = preview(zh,code) if single else None
+        if single and code in rc.TITLES:
+            base = "../../../" if zh else "../../"
+            return rc.render(x, zh, GIT, base+"robocurve.json", URL+loc+case_path(x), base+picture if picture else None)
         extra = f'<a class="save" href="{"../../../" if zh else "../../"}{picture}" download="{code}.png">{tr("Save card","保存结果卡")} ↓</a>' if picture else ""
         return f'''<article id="{code}" class="{cls}" data-cat="{cat}" data-kind="{kind}" data-model="{e(model.lower())}" data-q="{e(tag(x))}">
 {hero}<div class="body"><div class="byline"><span class="category"><svg aria-hidden="true"><use href="#i-{cat}"/></svg>{CATEGORIES[cat][zh]}</span><span class="flag {kind}">{KINDS[kind][zh]}</span></div>
 <{head}><a href="{link}">{e(s["input"])}</a></{head}>
 <div class="model">{e(model)}</div>
 <p>{rich(s["result"])}</p>
-<div class="links"><a class="primary" href="{e(x["source"])}">{action} <span>↗</span></a>{extra}
+<div class="links"><a class="primary" href="{e(target)}">{action} <span>↗</span></a>{extra}
 <a class="perma" href="{link}" title="{tr('Link to this result','这条结果的独立链接')}" aria-label="{tr('Share','分享')} {e(s["input"])}"><svg aria-hidden="true"><use href="#i-link"/></svg></a></div>
 <div class="refs"><a href="{e(x["source"])}">{e(x["creator"])}</a>{aux}</div></div></article>'''
 
@@ -159,6 +168,10 @@ def generate(zh):
             social = f'<meta property="og:image" content="{URL+picture}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{e(desc)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{URL+picture}">'
         svg = (ROOT/"tools/icons.svg").read_text(encoding="utf8")
         version = lambda name: hashlib.sha256((DOCS/name).read_text(encoding="utf8").encode("utf8")).hexdigest()[:9]
+        study = ""
+        if path.strip("/").split("/")[-1] in rc.TITLES:
+            study = (f'<meta name="referrer" content="no-referrer"><link rel="stylesheet" href="{base}robocurve.css?v={version("robocurve.css")}">'
+                     f'<script defer src="{base}robocurve.js?v={version("robocurve.js")}"></script>')
         return f'''<!doctype html>
 <html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">
@@ -167,7 +180,7 @@ def generate(zh):
 <link rel="alternate" type="application/atom+xml" title="{TITLE}" href="{prefix}feed.xml">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:type" content="website"><meta property="og:url" content="{url}"><meta property="og:site_name" content="{TITLE}">
-{social}
+{social}{study}
 <meta name="theme-color" content="#fcfaf5"><link rel="icon" href="{base}mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{base}site.css?v={version('site.css')}"><script defer src="{base}site.js?v={version('site.js')}"></script>
 <script type="application/ld+json">{data_html(structured)}</script></head>
@@ -197,6 +210,9 @@ def generate(zh):
 <section aria-label="{tr('Filter results','筛选结果')}" id="tools" hidden><div class="pills">{filters}</div>
 <label class="search"><svg aria-hidden="true"><use href="#i-search"/></svg><input type="search" id="q" aria-label="{label}" placeholder="{label}"></label></section>
 {watch.feature(DATA,zh)}
+<a class="robot-story" href="case/bottle-cap/?watch=trio"><strong>{tr("Astra scored twice in 120 attempts.", "Astra 真机操作 120 次，得分 2 次。")}</strong>
+<span>{tr("Both scores came from the same bottle task.", "两次都在给瓶子上盖。")}</span>
+<b>{tr("Compare the three recordings","同看三段原片")} <span aria-hidden="true">→</span></b></a>
 <a class="robot-story" href="robots/pairs/"><strong>{tr("Who stood the bottle up more often?", "谁让瓶子站起来的次数更多？")}</strong>
 <span>{tr("Claude led on progress. Gemini finished 3 out of 5 to Claude’s 2.", "Claude 平均进度领先。各试 5 次，Gemini 立起 3 次，Claude 立起 2 次。")}</span>
 <b>{tr("Compare 344 pairs", "看 344 组真机对比")} <span aria-hidden="true">→</span></b></a>
@@ -223,6 +239,10 @@ def generate(zh):
         view+="".join(card(y).replace('href="case/', 'href="../../case/') for y in related)+'</div>'
         structured={"@context":"https://schema.org",**list_item(x)}
         page_title=watch.TITLES[x["id"]][zh] if x["id"] in watch.TITLES else s["input"]+" · "+x["models"][0]
+        if x["id"] in rc.TITLES:
+            page_title = rc.TITLES[x["id"]][zh]
+            structured["isBasedOn"] = rc.DB["source"]
+            structured["subjectOf"] = {"@type":"Dataset", "name":"Robocurve scores by task and setup", "url":URL+"robocurve.json"}
         if x["id"] == watch.CASE:
             structured["@type"]="WebPage"
             structured["mainEntity"]=watch.video_object(zh, URL, URL+loc+path)
@@ -248,7 +268,7 @@ def readme(zh,loc,tr,selector,summary,md):
     title=tr("GPT-6.3 Astra picked all three glasses. GPT-6 Astra picked the tallest.",
              "只问哪只杯子最高。GPT-6.3 Astra 选了三只，GPT-6 Astra 只选了高脚杯。")
     clip=tr("Play 7 seconds","看 7 秒原片")
-    sub=tr("[中文实测 · 碎纸复原、键盘声与白纸反光](README.zh-CN.md)","[English](README.md)")
+    sub=tr("[中文实测视频 · 机器人、碎纸复原、键盘声与白纸反光](README.zh-CN.md)","[English](README.md)")
     lines=["# "+TITLE,"",f"**{title}**","",
         f"[**{clip}**]({cup}) · "+tr("[All tests]","[全部实测]")+"("+base+") · "+
         tr("[Compare models]","[同题对比]")+"("+base+"compare/) · "+tr("[Robot benchmark]","[真机榜]")+"("+base+"robots/) · "+sub,"",
@@ -259,7 +279,7 @@ def readme(zh,loc,tr,selector,summary,md):
             ("dice",tr("The die landed on 3","猜中骰子")),("miss",tr("Another creator got a miss","换人再掷，猜错了")),
             ("movie",tr("A movie from reflected light","白纸猜电影")),("typing",tr("A poem from typing sounds","听键盘声猜诗")),("letters",tr("Hearing a handwritten letter","听笔猜字"))]),"",
         summary,"",
-        tr("**[中文实测与原视频]("+base+"zh/)** · GPT-6.3 Astra、Claude、Gemini 真实世界多模态测评。看[碎纸复原]("+base+"zh/case/shredder/)、[听键盘声猜诗]("+base+"zh/?clip=poets)、[白纸反光猜电影]("+base+"zh/?clip=movie)，也看[失败案例]("+base+"zh/?filter=mixed)。",
+        tr("**[Original videos and misses]("+base+"?filter=mixed)** · [Reassemble four pages]("+base+"case/shredder/) · [A poem by sound]("+base+"?clip=poets) · [Reflected light]("+base+"?clip=movie) · [Robot arms]("+base+"case/bottle-cap/)",
            "**[再听一组键盘声]("+base+"?clip=poets)** · 作者称提示词不变，Astra 猜中，Claude 猜错。[作者原帖与失手截图](https://linux.do/t/topic/3362295/2)"),"",
         tr("Nobody told GPT-6.3 Astra how many documents went into the shredder. [Thijs says it recovered all four in 20 minutes.](%s)",
            "没人告诉 GPT-6.3 Astra 碎了几份文件。[作者说，20 分钟后，四份都拼了回来。](%s)")%lead["source"],"",
@@ -281,7 +301,8 @@ def readme(zh,loc,tr,selector,summary,md):
         tr("Claude Fable 5.2 averaged 70% and finished 2/5. Gemini 4 Neon averaged 60% and finished 3/5. See all 13 reversals in 344 comparisons.",
            "Claude Fable 5.2 平均进度 70%，成功 2/5。Gemini 4 Neon 平均进度 60%，成功 3/5。344 组对比中，有 13 组按两种指标选出了不同的赢家。"),""]
     insert = after_intro + 1
-    lines[insert:insert] = md + [""]
+    lines[insert:insert] = [tr("**[Two passes in 120 real robot trials. Watch three recordings side by side.]","**[双臂真机操作 120 次，只在上盖题得分两次。三段录像同看。]")+"("+base+"case/bottle-cap/?watch=trio)** "+
+        tr("GPT-6.3 Astra in Codex. The judge checked cap placement. [GPT-6.2 Astra with different tools]","GPT-6.3 Astra 经 Codex 操作。判分只核对位置。[扶起三只瓶子，换个工具能差多少？]")+"("+base+"case/robot-tools/)",""] + md + [""]
     for x in DATA:
         s=selector(x)
         refs=" · ".join("["+k+"]("+v+")" for k,v in [(x["creator"],x["source"]),*row_links(x,zh)])
@@ -291,8 +312,8 @@ def readme(zh,loc,tr,selector,summary,md):
         tr("## Search offline","## 离线查询"),"",tr("Clone the repo and run with Python 3.10+. No dependencies or API key.","克隆仓库后用 Python 3.10+ 运行，无需安装其他依赖或提供密钥。"),"",
         "~~~sh","python tools/search.py --model Claude","python tools/search.py --kind mixed --json","python tools/search.py 键盘","~~~","",
         tr("## Try a simulation","## 自己跑仿真"),"",
-        tr("[RoboShift](https://cyanseek.github.io/RoboShift/) lets you give a delivery job to a computer use agent and check the receiving camera. The lab runs locally. Its simulated deliveries are separate from the CurrentDojo robot results.",
-           "[RoboShift](https://cyanseek.github.io/RoboShift/zh/) 可在本地给电脑操作助手派送货任务，查看收货相机，核对是否真的送达。仿真结果与上面的 CurrentDojo 真机成绩分开。"),"",
+        tr("[RoboShift](https://cyanseek.github.io/RoboShift/) lets you give a delivery job to a computer use agent and check the receiving camera. The lab runs locally. [Watch three simulated pushes](https://cyanseek.github.io/RoboShift/pointing/#replay) with different time limits. These simulations have separate scores from the real robot tests.",
+           "[RoboShift](https://cyanseek.github.io/RoboShift/zh/) 可在本地给电脑操作助手派送货任务，查看收货相机，核对是否真的送达。也可[切换三种推法和判分时间](https://cyanseek.github.io/RoboShift/zh/pointing/#replay)。仿真结果与上面的真机成绩分开。"),"",
         tr("## Contribute","## 参与整理"),"",tr("Share the original link, model, input and outcome. Failed attempts and independent checks are especially useful. Leave out private data. [How to contribute](CONTRIBUTING.md)",
         "欢迎附上原片链接、模型、输入和结果，尤其是失败样本和独立复测。请勿提交私人资料。[收录规则](CONTRIBUTING.md)")+
         " · [Atom]("+URL+loc+"feed.xml) · [llms.txt]("+URL+"llms.txt)"]
@@ -329,6 +350,8 @@ def build():
 ## Sources
 
 - [Bilingual JSON]({URL}cases.json): models, input, outcome, creator, original source, follow-up sources and Chinese summaries.
+- [GPT-6.3 Astra on Six Easy Tasks]({URL}case/bottle-cap/) · [中文上盖视频]({URL}zh/case/bottle-cap/). Both passes in 120 trials were on Bottle. The grader checks placement. Tightness remains unverified.
+- [Codex vs Inspect Robots and other software]({URL}case/robot-tools/) · [中文真机对比]({URL}zh/case/robot-tools/). [Robocurve task scores]({URL}robocurve.json) and [recount instructions]({GIT}/tree/main/benchmarks/robocurve). Two suites, 792 records, 86 linked trials. Three ranking reversals in 24 within-track comparisons on RoboDojo-RC. Do not pool with CurrentDojo.
 - [Physical robot results]({URL}robots/) and [derived JSON]({URL}currentdojo.json). CurrentDojo, 860 records, 9 models, 18 tasks, 188 linked recordings. A mobile goal may combine attempts. Missing groups are unreported.
 - [Real robot head-to-heads]({URL}robots/pairs/) · [中文真机对比]({URL}zh/robots/pairs/). Mean progress and full completion disagree in 13 of 344 comparisons. [Derived pair scores]({URL}robots/pairs/results.json) include exact group counts and held-out comparisons. [Protocol]({GIT}/blob/main/benchmarks/currentdojo/REAL_PAIRS.md)
 - [Method]({GIT}/blob/main/CONTRIBUTING.md)

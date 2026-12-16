@@ -14,6 +14,8 @@ GPT-6.3 Astra、Claude 和 Gemini 的真实世界多模态测评。碎纸复原�
 
 **[再听一组键盘声](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/?clip=poets)** · 作者称提示词不变，Astra 猜中，Claude 猜错。[作者原帖与失手截图](https://linux.do/t/topic/3362295/2)
 
+**[双臂真机操作 120 次，只在上盖题得分两次。三段录像同看。](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/bottle-cap/?watch=trio)** GPT-6.3 Astra 经 Codex 操作。判分只核对位置。[扶起三只瓶子，换个工具能差多少？](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/robot-tools/)
+
 **[Astra、Claude、Gemini 同题对比](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/compare/)**
 
 | 任务 | GPT-6.3 Astra | Claude Opus 5.5 | Claude Fable 5.2 | Gemini 4 Neon |
@@ -55,6 +57,8 @@ GPT-6.3 Astra、Claude 和 Gemini 的真实世界多模态测评。碎纸复原�
 | **[挡住笔尖拍了 34 秒，没给选项和字数，整句能读对吗？](https://zhuanlan.zhihu.com/p/2116216345616504767)**<br>GPT-6.3 Astra | 毛三说写的是「你能给人拍宣传片吗」，Astra 猜成「你能给人物写传记吗」。按位置核对，**九字对六字**，整句意思变了。 | [毛三说](https://zhuanlan.zhihu.com/p/2116216345616504767) |
 | **[两只机械臂抢五块积木，各自都要三块。](https://lucyjcai.github.io/robot-arms-compete/)**<br>Claude Fable 5.2, GPT-6.2 Astra | 18 局里 Claude 赢 **13** 局，Astra 赢 **2** 局，另 **3** 局碰撞中止。四组实验的规则和记忆条件不同。 | [Lucy Cai & Kelly Lu](https://lucyjcai.github.io/robot-arms-compete/) · [视频](https://x.com/lucyjcai/status/2131125814045651171) |
 | **[哪只杯子最高？](https://blog.agnify.ai/gpt-6-3-astra-grounded-video-qa/#where-it-loses-a-choice-it-leaves-open)**<br>GPT-6.3 Astra, GPT-6 Astra | GPT-6.3 Astra 把**三个杯子都框了**，前一代 GPT-6 Astra 只框出高脚杯。这一题的跟踪得分分别为 0.56 和 0.98。 | [Agnify](https://blog.agnify.ai/gpt-6-3-astra-grounded-video-qa/#where-it-loses-a-choice-it-leaves-open) · [整套得分](https://blog.agnify.ai/gpt-6-3-astra-grounded-video-qa/#results) |
+| **[真机操作 120 次，仅有的两次得分都在瓶盖上。](https://robocurve.org/blog/six-easy-tasks/#bottle)**<br>GPT-6.3 Astra, GPT-6.2 Astra, Claude Fable 5.2 | GPT-6.3 Astra 经 Codex 操作双臂，**上盖题 2/20**，其余五项各 0/20。裁判看瓶子有没有侧放、盖子有没有盖在瓶口。光凭照片，无法证明已经拧紧。 | [Robocurve](https://robocurve.org/blog/six-easy-tasks/#bottle) · [第 10 次通过](https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/02da171d/video.mp4#t=315) · [第 17 次通过](https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/7bad775e/video.mp4#t=280) · [第 1 次没过](https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/a4655d86/video.mp4#t=333) · [人工遥操作](https://robocurve.org/blog/six-easy-tasks/media/bottle-teleop.mp4) · [逐条记录](https://robocurve.org/all-runs/?leaderboard=six-easy-tasks) |
+| **[同样要扶起三只瓶子，Astra 换个工具能差多少？](https://robocurve.org/blog/codex-vs-inspect-robots/)**<br>GPT-6.2 Astra, Claude Fable 5.2, Gemini 4 Neon | GPT-6.2 Astra 用 Inspect Robots 三瓶全立的有 **4/20**，用 Codex 是 **20/20**。工具、控制方式和调用上限都变了。另一次两边都限 200 次调用，原工具 5/10，增强版 10/10。 | [Robocurve](https://robocurve.org/blog/codex-vs-inspect-robots/) · [Codex 完成](https://runs.robocurve.org/coding-agent-codex-2026-11-20/17d60317/video.mp4) · [Inspect Robots 部分完成](https://runs.robocurve.org/gpt-6.2-astra-2026-11-17/videos/a5_rig-6_adhoc_dbbc187e.mp4) · [逐条记录](https://robocurve.org/all-runs/) |
 | **[搬苹果到指定地点，谁做完了？](https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/apple-transfer/CD-4240725bf780.mp4)**<br>Claude Opus 5.5, GPT-6.3 Astra, Claude Fable 5.2, Gemini 4 Neon | Claude Opus 5.5 完成 **5/5 个目标**，Astra、Fable 和 Neon 都是 2/5。移动任务的一个目标可能包括多次尝试。 | [Current Robotics](https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/apple-transfer/CD-4240725bf780.mp4) · [Astra 未完成](https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/mobile-bimanual/apple-transfer/CD-da3c5dda0c1d.mp4) · [逐项对照](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/robots/?models=0,1,2,4#apple-transfer) · [计分清单](https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/manifest.csv) |
 | **[只拍半截笔杆，纸上写了什么？](https://x.com/hqmank/status/2131982229488492833)**<br>GPT-6.3 Astra | Kai 称，连 Hello World 的大小写都猜对了。TVBS 写下 We are TVBS，模型却答**「I LOVE YOU」**。 | [@hqmank](https://x.com/hqmank/status/2131982229488492833) · [TVBS](https://news.tvbs.com.tw/life/4065744) · [另一则中文实测](https://x.com/_wangbooth/status/2131750398017012027) |
 | **[笔尖和写下的字，全在画面外。](https://www.zhihu.com/question/2115698343007593278/answer/2115961480625628257)**<br>GPT-6.3 Astra | 卜寒兮说，Codex 里的 Astra 猜对了 **“Do not study hard”**。视频有声，只露出部分笔杆，笔尖和写下的字始终没入镜。 | [卜寒兮](https://www.zhihu.com/question/2115698343007593278/answer/2115961480625628257) · [回答摘录](https://isaidumber.today/zh/model/gpt/version/gpt6-3astra#:~:text=笔尖和写字的位置都在画面下沿之外) · [另一则中文实测](https://x.com/hqmank/status/2131982229488492833) · [他人失误](https://www.bilibili.com/video/BV1mcCyzaEy8/) |
@@ -93,7 +97,7 @@ python tools/search.py 键盘
 
 ## 自己跑仿真
 
-[RoboShift](https://cyanseek.github.io/RoboShift/zh/) 可在本地给电脑操作助手派送货任务，查看收货相机，核对是否真的送达。仿真结果与上面的 CurrentDojo 真机成绩分开。
+[RoboShift](https://cyanseek.github.io/RoboShift/zh/) 可在本地给电脑操作助手派送货任务，查看收货相机，核对是否真的送达。也可[切换三种推法和判分时间](https://cyanseek.github.io/RoboShift/zh/pointing/#replay)。仿真结果与上面的真机成绩分开。
 
 ## 参与整理
 

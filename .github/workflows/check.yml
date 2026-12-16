@@ -17,3 +17,6 @@ jobs:
       - run: python -m unittest discover -s tools -p 'test_*.py'
       - run: node --check docs/site.js
       - run: node --check docs/robots/pairs/pairs.js
+      - run: node --check docs/robocurve.js
+      - run: python -B benchmarks/robocurve/recount.py
+      - run: python -B -m unittest discover -s benchmarks/robocurve

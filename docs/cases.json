@@ -314,6 +314,54 @@
     }
   },
   {
+    "id": "bottle-cap",
+    "category": "robot",
+    "kind": "benchmark",
+    "models": [
+      "GPT-6.3 Astra",
+      "GPT-6.2 Astra",
+      "Claude Fable 5.2"
+    ],
+    "creator": "Robocurve",
+    "source": "https://robocurve.org/blog/six-easy-tasks/#bottle",
+    "input": "120 attempts. Two passes. Both on one bottle task.",
+    "result": "GPT-6.3 Astra in Codex scored **2/20 on Bottle** and 0/20 on each of five other tasks. The judge checked whether the bottle lay on its side with the cap in place. The photos cannot establish a tight seal.",
+    "more": {
+      "Pass 10": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/02da171d/video.mp4#t=315",
+      "Pass 17": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/7bad775e/video.mp4#t=280",
+      "Miss 1": "https://runs.robocurve.org/six-easy-tasks-codex-gpt-6-3-astra-2026-12-11/a4655d86/video.mp4#t=333",
+      "Teleoperation": "https://robocurve.org/blog/six-easy-tasks/media/bottle-teleop.mp4",
+      "Run table": "https://robocurve.org/all-runs/?leaderboard=six-easy-tasks"
+    },
+    "zh": {
+      "input": "真机操作 120 次，仅有的两次得分都在瓶盖上。",
+      "result": "GPT-6.3 Astra 经 Codex 操作双臂，**上盖题 2/20**，其余五项各 0/20。裁判看瓶子有没有侧放、盖子有没有盖在瓶口。光凭照片，无法证明已经拧紧。"
+    }
+  },
+  {
+    "id": "robot-tools",
+    "category": "robot",
+    "kind": "benchmark",
+    "models": [
+      "GPT-6.2 Astra",
+      "Claude Fable 5.2",
+      "Gemini 4 Neon"
+    ],
+    "creator": "Robocurve",
+    "source": "https://robocurve.org/blog/codex-vs-inspect-robots/",
+    "input": "Same Astra, same three bottles. Four passes or twenty?",
+    "result": "GPT-6.2 Astra stood all three bottles up **4/20 with Inspect Robots and 20/20 with Codex**. The software, controls and call budgets changed. A separate 200-call test reached 5/10 with the original tools and 10/10 with new ones.",
+    "more": {
+      "Codex pass": "https://runs.robocurve.org/coding-agent-codex-2026-11-20/17d60317/video.mp4",
+      "Inspect Robots miss": "https://runs.robocurve.org/gpt-6.2-astra-2026-11-17/videos/a5_rig-6_adhoc_dbbc187e.mp4",
+      "Run table": "https://robocurve.org/all-runs/"
+    },
+    "zh": {
+      "input": "同样要扶起三只瓶子，Astra 换个工具能差多少？",
+      "result": "GPT-6.2 Astra 用 Inspect Robots 三瓶全立的有 **4/20**，用 Codex 是 **20/20**。工具、控制方式和调用上限都变了。另一次两边都限 200 次调用，原工具 5/10，增强版 10/10。"
+    }
+  },
+  {
     "id": "apple-transfer",
     "category": "robot",
     "kind": "benchmark",
