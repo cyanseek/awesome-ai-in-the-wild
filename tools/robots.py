@@ -63,6 +63,7 @@ def collection(zh, root_url, git):
 <h1>{title}</h1><p class="summary">{desc}</p>
 <p class="source">{tr("860 scored records from Current Robotics. Counts show full completions per trial or mobile goal. A dash means no published result. Clips can be sped up, edited or partial.",
 "按 Current Robotics 的 860 条计分记录复算。每格显示完整成功数和总数，移动双臂按目标计，其余按试次计。横线表示没有报告。录像可能加速、剪辑或只保留部分过程。")}</p>
+<p class="boardlinks"><a href="pairs/">{tr("Compare any two models on the same task", "同一项任务，两款模型谁做得好？")} →</a> · {tr("13 of 344 comparisons change leaders when you count finished jobs instead of average progress.", "从平均进度改看成功次数，344 组对比里有 13 组换了领先者。")}</p>
 <div class="modelpicker" id="picker" hidden><div class="pills">{select}</div>
 <button type="button" id="allmodels">{tr("Show all","全选")}</button><button type="button" id="resetmodels">{tr("Reset","重置")}</button></div>
 <div class="scroller" tabindex="0" role="region" aria-label="{title}"><table><thead><tr><th scope="col">{tr("Task","实测任务")}</th>{heads}</tr></thead>

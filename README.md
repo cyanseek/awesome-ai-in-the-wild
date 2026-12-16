@@ -28,6 +28,8 @@ Apple goals can include retries. The toaster counts trials. A dash means no repo
 
 **[Compare 9 models on real robots](https://cyanseek.github.io/awesome-ai-in-the-wild/robots/)** · 18 tasks, 860 scored records and 188 linked clips. GPT-6.3 Astra put paper in the bin 5/5 times. It finished the obstacle course 2/5 times.
 
+**[Claude led on progress. Gemini stood the bottle up more often.](https://cyanseek.github.io/awesome-ai-in-the-wild/robots/pairs/)** Claude Fable 5.2 averaged 70% and finished 2/5. Gemini 4 Neon averaged 60% and finished 3/5. See all 13 reversals in 344 comparisons.
+
 [![Full completions across two tasks](docs/share/en/robots.png)](https://cyanseek.github.io/awesome-ai-in-the-wild/robots/)
 
 Nobody told GPT-6.3 Astra how many documents went into the shredder. [Thijs says it recovered all four in 20 minutes.](https://x.com/thijs/status/2132926162313920640)
@@ -88,6 +90,10 @@ python tools/search.py --model Claude
 python tools/search.py --kind mixed --json
 python tools/search.py 键盘
 ~~~
+
+## Try a simulation
+
+[RoboShift](https://cyanseek.github.io/RoboShift/) lets you give a delivery job to a computer use agent and check the receiving camera. The lab runs locally. Its simulated deliveries are separate from the CurrentDojo robot results.
 
 ## Contribute
 

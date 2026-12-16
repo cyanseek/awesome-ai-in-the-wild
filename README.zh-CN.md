@@ -28,6 +28,8 @@ GPT-6.3 Astra、Claude 和 Gemini 的真实世界多模态测评。碎纸复原�
 
 **[对照 9 款模型的真机表现](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/robots/)** · 18 项任务、860 条计分记录、188 条录像链接。GPT-6.3 Astra 捡纸团 5 次全成，跨障碍只成功 2 次。
 
+**[Claude 的进度更高，Gemini 立起瓶子的次数更多。](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/robots/pairs/)** Claude Fable 5.2 平均进度 70%，成功 2/5。Gemini 4 Neon 平均进度 60%，成功 3/5。344 组对比中，有 13 组按两种指标选出了不同的赢家。
+
 [![两项任务的完整成功次数](docs/share/zh/robots.png)](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/robots/)
 
 没人告诉 GPT-6.3 Astra 碎了几份文件。[作者说，20 分钟后，四份都拼了回来。](https://x.com/thijs/status/2132926162313920640)
@@ -88,6 +90,10 @@ python tools/search.py --model Claude
 python tools/search.py --kind mixed --json
 python tools/search.py 键盘
 ~~~
+
+## 自己跑仿真
+
+[RoboShift](https://cyanseek.github.io/RoboShift/zh/) 可在本地给电脑操作助手派送货任务，查看收货相机，核对是否真的送达。仿真结果与上面的 CurrentDojo 真机成绩分开。
 
 ## 参与整理
 

@@ -1,5 +1,7 @@
 # CurrentDojo 真机实验逐项复算
 
+[谁立起瓶子的次数更多？查看 344 组真机对比与选法](REAL_PAIRS.zh-CN.md)
+
 [查看汇总 JSON](currentdojo.json) · [复算脚本](currentdojo.py) · [离线测试](test_currentdojo.py) · [原始清单](https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/manifest.csv)
 
 Current Robotics 的 [CurrentDojo 报告](https://current-robotics.com/blog/currentdojo)和[官方榜单](https://current-robotics.com/currentdojo/results/?lang=en)描述了这些外部真机实验。下面的计算只使用公开录像集的 `manifest.csv`，按原作者给出的完成标志计数。没有重做机器人实验或重判录像。

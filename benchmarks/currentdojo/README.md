@@ -1,5 +1,7 @@
 # What does full success look like on a real robot?
 
+[Who stood the bottle up more often? Compare 344 pairs on the same task.](REAL_PAIRS.md)
+
 [See all 18 tasks](https://cyanseek.github.io/awesome-ai-in-the-wild/robots/) · [Results in JSON](currentdojo.json) · [中文](README.zh-CN.md) · [Current Robotics report](https://current-robotics.com/blog/currentdojo)
 
 GPT-6.3 Astra put paper in the bin in **5/5** scored trials. Obstacle crossing averaged **75% progress** but finished only **2/5** times. The difference matters when you need a robot to complete the job.

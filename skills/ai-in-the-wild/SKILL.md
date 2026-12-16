@@ -12,4 +12,6 @@ Read [the public catalogue](https://cyanseek.github.io/awesome-ai-in-the-wild/ca
 3. Answer with the outcome first. Include the test conditions, the creator and direct links. Quote measured denominators. Identify claims from one demonstration. State what could not be verified.
 4. If an exact match is missing, explain the gap. Never infer a success rate from one video, pool different test protocols or equate confidence to accuracy.
 
+For robot comparisons, use [the pair explorer](https://cyanseek.github.io/awesome-ai-in-the-wild/robots/pairs/) and [machine-readable results](https://cyanseek.github.io/awesome-ai-in-the-wild/robots/pairs/results.json). Compare models within a task. Report mean progress and full successes separately. Give the number of trials or mobile goals and cite the original Current Robotics manifest. Missing groups have no score.
+
 Only use public examples. Do not identify private locations, recover secrets or infer a stranger’s private text.

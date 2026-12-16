@@ -91,7 +91,7 @@ def preview(zh,code):
     meta = MANIFEST.get(key)
     if not meta:
         return None
-    if code not in ("robots", "compare"):
+    if code not in ("robots", "compare", "pairs"):
         x = next(c for c in DATA if c["id"] == (watch.CASE if code=="index" else code))
         s = x["zh"] if zh else x
         data = "\n".join((s["input"],s["result"]," · ".join(x["models"]),x["creator"]))
@@ -197,6 +197,9 @@ def generate(zh):
 <section aria-label="{tr('Filter results','筛选结果')}" id="tools" hidden><div class="pills">{filters}</div>
 <label class="search"><svg aria-hidden="true"><use href="#i-search"/></svg><input type="search" id="q" aria-label="{label}" placeholder="{label}"></label></section>
 {watch.feature(DATA,zh)}
+<a class="robot-story" href="robots/pairs/"><strong>{tr("Who stood the bottle up more often?", "谁让瓶子站起来的次数更多？")}</strong>
+<span>{tr("Claude led on progress. Gemini finished 3 out of 5 to Claude’s 2.", "Claude 平均进度领先。各试 5 次，Gemini 立起 3 次，Claude 立起 2 次。")}</span>
+<b>{tr("Compare 344 pairs", "看 344 组真机对比")} <span aria-hidden="true">→</span></b></a>
 <div class="grid">''' + "\n".join(card(x,i==0) for i,x in enumerate(DATA)) + '</div>'
     body+=f'<p id="empty" hidden>{tr("No results for this combination.","没有找到符合条件的实测。")} <a href="./">{tr("Show all","显示全部")}</a></p>'
     title = tr("GPT-6.3 Astra, Claude & Gemini real-world AI demos | Awesome AI in the Wild",
@@ -272,6 +275,11 @@ def readme(zh,loc,tr,selector,summary,md):
     board = preview(zh,"robots")
     if board:
         lines[after_intro+3:after_intro+3]=["[!["+tr("Full completions across two tasks","两项任务的完整成功次数")+"](docs/"+board.split("?")[0]+")]("+URL+loc+"robots/)",""]
+    lines[after_intro+3:after_intro+3] = [
+        tr("**[Claude led on progress. Gemini stood the bottle up more often.]",
+           "**[Claude 的进度更高，Gemini 立起瓶子的次数更多。]")+"("+base+"robots/pairs/)** "+
+        tr("Claude Fable 5.2 averaged 70% and finished 2/5. Gemini 4 Neon averaged 60% and finished 3/5. See all 13 reversals in 344 comparisons.",
+           "Claude Fable 5.2 平均进度 70%，成功 2/5。Gemini 4 Neon 平均进度 60%，成功 3/5。344 组对比中，有 13 组按两种指标选出了不同的赢家。"),""]
     insert = after_intro + 1
     lines[insert:insert] = md + [""]
     for x in DATA:
@@ -282,6 +290,9 @@ def readme(zh,loc,tr,selector,summary,md):
         "输入、工具和用时各异，单条视频无法给出成功率。每条都附有出处，[片源与许可](VIDEO-CREDITS.md)。"),"",
         tr("## Search offline","## 离线查询"),"",tr("Clone the repo and run with Python 3.10+. No dependencies or API key.","克隆仓库后用 Python 3.10+ 运行，无需安装其他依赖或提供密钥。"),"",
         "~~~sh","python tools/search.py --model Claude","python tools/search.py --kind mixed --json","python tools/search.py 键盘","~~~","",
+        tr("## Try a simulation","## 自己跑仿真"),"",
+        tr("[RoboShift](https://cyanseek.github.io/RoboShift/) lets you give a delivery job to a computer use agent and check the receiving camera. The lab runs locally. Its simulated deliveries are separate from the CurrentDojo robot results.",
+           "[RoboShift](https://cyanseek.github.io/RoboShift/zh/) 可在本地给电脑操作助手派送货任务，查看收货相机，核对是否真的送达。仿真结果与上面的 CurrentDojo 真机成绩分开。"),"",
         tr("## Contribute","## 参与整理"),"",tr("Share the original link, model, input and outcome. Failed attempts and independent checks are especially useful. Leave out private data. [How to contribute](CONTRIBUTING.md)",
         "欢迎附上原片链接、模型、输入和结果，尤其是失败样本和独立复测。请勿提交私人资料。[收录规则](CONTRIBUTING.md)")+
         " · [Atom]("+URL+loc+"feed.xml) · [llms.txt]("+URL+"llms.txt)"]
@@ -295,7 +306,10 @@ def build():
     save("docs/currentdojo.json",(robots.FOLDER/"currentdojo.json").read_text(encoding="utf8"))
     for zh in (False,True):
         generate(zh)
-    pages = [URL+lang+p for lang in ("","zh/") for p in ["","robots/","compare/"]+[case_path(x) for x in DATA]]
+    import pairs
+    pairs.build(writer=save)
+    save("docs/robots/pairs/results.json",(robots.FOLDER/"real_pairs.json").read_text(encoding="utf8"))
+    pages = [URL+lang+p for lang in ("","zh/") for p in ["","robots/","robots/pairs/","compare/"]+[case_path(x) for x in DATA]]
     save("docs/sitemap.xml",'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+
          "".join(f"<url><loc>{u}</loc></url>\n" for u in pages)+"</urlset>")
     save("docs/llms.txt", f"""# {TITLE}
@@ -316,6 +330,7 @@ def build():
 
 - [Bilingual JSON]({URL}cases.json): models, input, outcome, creator, original source, follow-up sources and Chinese summaries.
 - [Physical robot results]({URL}robots/) and [derived JSON]({URL}currentdojo.json). CurrentDojo, 860 records, 9 models, 18 tasks, 188 linked recordings. A mobile goal may combine attempts. Missing groups are unreported.
+- [Real robot head-to-heads]({URL}robots/pairs/) · [中文真机对比]({URL}zh/robots/pairs/). Mean progress and full completion disagree in 13 of 344 comparisons. [Derived pair scores]({URL}robots/pairs/results.json) include exact group counts and held-out comparisons. [Protocol]({GIT}/blob/main/benchmarks/currentdojo/REAL_PAIRS.md)
 - [Method]({GIT}/blob/main/CONTRIBUTING.md)
 - [中文]({URL}zh/)
 - [Feed]({URL}feed.xml)

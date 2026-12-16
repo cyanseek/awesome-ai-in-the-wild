@@ -199,6 +199,11 @@
     "sha256": "7f29634e18614eba5e1933a0ad4eb1b21baaed9139293ece0459415568a1a18b",
     "source": "bedc60adcd0a4707117eb192d460b388a251e0bf9bbb7fbc1a0c8ba5e50855fa"
   },
+  "en/pairs": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/robots/pairs/",
+    "sha256": "2e6c308b50078b12d9f3e1059597d50b93ab52413203918635258fe879d86976",
+    "source": "4f9647309128ef3301e9ea2452955407c157c2c04090a56b196082e4937d757b"
+  },
   "en/index": {
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/",
     "sha256": "eff090c550f566595fd51e0d7c5d83c4c746d8324d13c24c1433b8200e07e1af",
@@ -403,6 +408,11 @@
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/compare/",
     "sha256": "6043d50b45a4b639cd47bf1efc5d0b97300e6d8c6fc6161d805b900a426dae6e",
     "source": "74aeda92e7d8c2d699d70429b25a9c29bc7042b4b675557c4ed3109c77317f94"
+  },
+  "zh/pairs": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/robots/pairs/",
+    "sha256": "0f56eb742bae8b71fe687589279f4f60930405ee4b0cf8be56e3836aaeda7e8d",
+    "source": "b26cf32a1e0a8a87b47f98f7815096bd00f079a314042e425c7321cc40138e3f"
   },
   "zh/index": {
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/",

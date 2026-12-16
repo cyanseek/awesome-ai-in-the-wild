@@ -16,6 +16,7 @@
 
 - [Bilingual JSON](https://cyanseek.github.io/awesome-ai-in-the-wild/cases.json): models, input, outcome, creator, original source, follow-up sources and Chinese summaries.
 - [Physical robot results](https://cyanseek.github.io/awesome-ai-in-the-wild/robots/) and [derived JSON](https://cyanseek.github.io/awesome-ai-in-the-wild/currentdojo.json). CurrentDojo, 860 records, 9 models, 18 tasks, 188 linked recordings. A mobile goal may combine attempts. Missing groups are unreported.
+- [Real robot head-to-heads](https://cyanseek.github.io/awesome-ai-in-the-wild/robots/pairs/) · [中文真机对比](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/robots/pairs/). Mean progress and full completion disagree in 13 of 344 comparisons. [Derived pair scores](https://cyanseek.github.io/awesome-ai-in-the-wild/robots/pairs/results.json) include exact group counts and held-out comparisons. [Protocol](https://github.com/cyanseek/awesome-ai-in-the-wild/blob/main/benchmarks/currentdojo/REAL_PAIRS.md)
 - [Method](https://github.com/cyanseek/awesome-ai-in-the-wild/blob/main/CONTRIBUTING.md)
 - [中文](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/)
 - [Feed](https://cyanseek.github.io/awesome-ai-in-the-wild/feed.xml)

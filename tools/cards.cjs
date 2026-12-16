@@ -52,6 +52,9 @@ async function main(){
    list.push({id:"compare",url:"compare/",name:t("Opus moved the apple 5/5. Loaded the toaster 0/10.","Opus 搬苹果 5/5，放面包 0/10。"),
     text:t("Astra finished **2/5** apple goals and **4/5** toaster trials. Goals can include retries. Watch both the successes and the misses.","Astra 搬苹果完成 **2/5** 个目标，放面包成功 **4/5** 次。搬苹果允许多次尝试。两项都有成功和失败录像。"),
     models:"GPT-6.3 Astra · Claude Opus 5.5",kind:t("Model comparison","同题对比"),creator:"Current Robotics"});
+   list.push({id:"pairs",url:"robots/pairs/",name:t("Who stood the bottle up more often?","谁让瓶子站起来的次数更多？"),
+    text:t("Claude averaged **70%** progress and finished **2/5**. Gemini averaged **60%** and finished **3/5**. The leader changes in 13 of 344 comparisons.","Claude 平均进度 **70%**，立起 **2/5** 次。Gemini 平均进度 **60%**，立起 **3/5** 次。344 组真机对比里，有 13 组换个指标就换了赢家。"),
+    models:"Claude Fable 5.2 · Gemini 4 Neon",kind:t("Real robots","真机实测"),creator:"Current Robotics"});
    list.push({...list.find(c=>c.id==="cup-video"),id:"index",url:""});
    for(const r of list){
     const href=base+t("","zh/")+r.url;

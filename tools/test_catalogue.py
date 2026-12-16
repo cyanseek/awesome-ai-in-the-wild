@@ -33,7 +33,7 @@ class Links(HTMLParser):
 class CatalogueTest(unittest.TestCase):
     def test_local_routes(self):
         pages = list(DOCS.rglob("index.html"))
-        self.assertEqual(len(pages),2*(len(CASES)+3))
+        self.assertEqual(len(pages),2*(len(CASES)+4))
         for path in pages:
             with self.subTest(page=path):
                 parser = Links()
@@ -59,7 +59,7 @@ class CatalogueTest(unittest.TestCase):
             entries = ET.parse(path).findall("{http://www.w3.org/2005/Atom}entry")
             self.assertEqual(len(entries),len(CASES))
         site = ET.parse(DOCS/"sitemap.xml")
-        self.assertEqual(len(site.getroot()),2*(len(CASES)+3))
+        self.assertEqual(len(site.getroot()),2*(len(CASES)+4))
 
     def test_cli(self):
         def search(*args):
