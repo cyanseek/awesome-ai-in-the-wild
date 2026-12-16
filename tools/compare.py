@@ -96,6 +96,7 @@ def build(data, zh, base):
        "两位朋友拿同一段录音都没复现第一次的结果。换了提示后，Astra 和 Claude Fable 都只答对部分文字。Fable 版本未披露。")}</p>
 <div class="match-links"><a href="{escape(keys['more']['Follow-up'])}">{tr("Creator’s follow-up","作者后续")} ↗</a>
 <a href="../case/keyboard/">{tr("What changed","实测条件")} →</a>
+<a href="../case/typing-claude/?clip=poets">{tr("A different author tried Claude","另一位作者的 Claude 失手截图与原片")} →</a>
 <a href="../case/zhihu-miss/">{tr("Different audio","换一段录音")} →</a></div></aside>
 <aside><h2>{tr("Did they both reassemble the same paper?","两款模型拼过同一批碎纸吗？")}</h2>
 <p>{tr("The four-document demonstration reports Astra only. Zavo separately tests programs on generated scans. Its Shredder score combines several measures, including whether neighboring pieces line up.",

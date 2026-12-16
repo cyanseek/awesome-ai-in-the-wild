@@ -90,6 +90,29 @@
     }
   },
   {
+    "id": "typing-claude",
+    "category": "audio",
+    "kind": "mixed",
+    "models": [
+      "GPT-6.3 Astra",
+      "Claude"
+    ],
+    "creator": "AndsomeR",
+    "source": "https://linux.do/t/topic/3362295",
+    "input": "Astra and Claude on Chinese poetry typed at a keyboard",
+    "result": "The creator reports a match for Astra and **a miss for Claude**. They say the prompt stayed the same. The thread links the clip, audio and a screenshot. Claude’s version and full trial counts are unknown.",
+    "more": {
+      "Video": "https://www.bilibili.com/video/BV1w5UFzCE8x/?t=0",
+      "Claude screenshot": "https://linux.do/t/topic/3362295/2",
+      "Audio post": "https://linux.do/t/topic/3362295/16",
+      "Prompt note": "https://linux.do/t/topic/3362295/18"
+    },
+    "zh": {
+      "input": "听键盘声猜古诗，换成 Claude 呢？",
+      "result": "作者称 Astra 猜中了，**Claude 猜错了一首**，提示词没换。帖子附原片、录音与 Claude 失手截图。Claude 的具体版本和完整试次未披露。"
+    }
+  },
+  {
     "id": "zhihu-poem",
     "category": "audio",
     "kind": "report",

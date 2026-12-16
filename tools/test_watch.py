@@ -35,7 +35,7 @@ class Watch(unittest.TestCase):
     def test_official_players_and_originals(self):
         home = unescape((DOCS / "index.html").read_text(encoding="utf8"))
         players = re.findall(r'data-player="([^"]+)"', home)
-        self.assertEqual(len(players), 5)
+        self.assertEqual(len(players), 6)
         originals = [url for c in CASES.values() for url in (c["source"], *c["more"].values())]
         for url in players:
             self.assertTrue(url.startswith("https://player.bilibili.com/player.html?bvid="))
@@ -55,7 +55,7 @@ class Watch(unittest.TestCase):
             home = (DOCS / lang / "index.html").read_text(encoding="utf8")
             self.assertIn('href="compare/"', home)
             links = re.findall(r'class="shareclip" href="case/([a-z-]+)/\?clip=([a-z]+)"', home)
-            self.assertEqual(len(set(links)), 6)
+            self.assertEqual(len(set(links)), 7)
             for slug, clip in links:
                 detail = (DOCS / lang / "case" / slug / "index.html").read_text(encoding="utf8")
                 self.assertIn('data-episode="' + clip + '"', detail)

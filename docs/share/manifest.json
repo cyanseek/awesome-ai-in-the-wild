@@ -19,6 +19,11 @@
     "sha256": "3a50f4222977cfcba7eefb3ac8656a8aa22ca004511604cf1384cfe55a893bb3",
     "source": "cba1e0deeacbb783d3e5be3f269de63357d0143b5b0d0209b1d64342430a6e85"
   },
+  "en/typing-claude": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/typing-claude/",
+    "sha256": "f9c3fa862a05fec1d13bf28c4e578ea509bc92a72227217d025cc53b40577362",
+    "source": "b877c9e5e14c0aba6032a430557f33e8817ddc9d134885e7cc62da7a0d23273b"
+  },
   "en/zhihu-poem": {
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/zhihu-poem/",
     "sha256": "595c07c317403abbd97612d9848e769d97ef9f8aeff334f57afcd137d61ae0c2",
@@ -218,6 +223,11 @@
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/keyboard/",
     "sha256": "d65105245cd2440fecbe2b87d668325fe20898fc9b471f8f00f7d0c79881d9b4",
     "source": "19fee8de22fe7d7b3ee419fe8f0397c1cbd26151b597cc8fe0db64e36ed5a4f0"
+  },
+  "zh/typing-claude": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/typing-claude/",
+    "sha256": "2ab93910abe57e6f784a6e785ced9b1d3047aff09a743fd20f5de2875141b8e2",
+    "source": "0d13f85260d1f0e6ebdd4b2bbe82ae93b1e14bdb4cb3cf0604466f779b40debf"
   },
   "zh/zhihu-poem": {
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/zhihu-poem/",

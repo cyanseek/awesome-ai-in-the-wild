@@ -32,6 +32,7 @@ ZH_LABELS = {"Poem report":"猜中古诗的回答","Different recording":"另一
     "Full video":"完整视频","Photo 4":"第 4 张","Opening":"开场","Setup":"拍摄条件","Reveal":"揭晓","Another miss":"再看一次失误","Another try":"读者反例",
     "More photos":"更多照片","Conditions":"作者置顶","Scores":"成绩","Method":"方法","Checks":"排查记录",
     "Product":"产品介绍","Correction":"作者更正","Follow-up":"后续","Context":"报道","Smaller text":"换小字",
+    "Claude screenshot":"Claude 失手截图","Audio post":"作者录音帖","Prompt note":"提示说明",
     "Video":"视频","Code":"代码","中文":"中文报道"}
 STALE = []
 
@@ -255,20 +256,23 @@ def readme(zh,loc,tr,selector,summary,md):
             ("dice",tr("The die landed on 3","猜中骰子")),("miss",tr("Another creator got a miss","换人再掷，猜错了")),
             ("movie",tr("A movie from reflected light","白纸猜电影")),("typing",tr("A poem from typing sounds","听键盘声猜诗")),("letters",tr("Hearing a handwritten letter","听笔猜字"))]),"",
         summary,"",
+        tr("**[中文实测与原视频]("+base+"zh/)** · GPT-6.3 Astra、Claude、Gemini 真实世界多模态测评。看[碎纸复原]("+base+"zh/case/shredder/)、[听键盘声猜诗]("+base+"zh/?clip=poets)、[白纸反光猜电影]("+base+"zh/?clip=movie)，也看[失败案例]("+base+"zh/?filter=mixed)。",
+           "**[再听一组键盘声]("+base+"?clip=poets)** · 作者称提示词不变，Astra 猜中，Claude 猜错。[作者原帖与失手截图](https://linux.do/t/topic/3362295/2)"),"",
         tr("Nobody told GPT-6.3 Astra how many documents went into the shredder. [Thijs says it recovered all four in 20 minutes.](%s)",
            "没人告诉 GPT-6.3 Astra 碎了几份文件。[作者说，20 分钟后，四份都拼了回来。](%s)")%lead["source"],"",
         "[JSON](data/cases.json) · [Raw JSON](https://raw.githubusercontent.com/cyanseek/awesome-ai-in-the-wild/main/data/cases.json) · [Agent skill](skills/ai-in-the-wild/SKILL.md) · "+tr("[Add a test]","[补充实测]")+"("+GIT+"/issues/new/choose)","",
         tr("Choose a view","按内容查看")+"  "+"  ·  ".join("["+v+"]("+URL+loc+"?filter="+k+")" for k,v in
          [("gpt","GPT"),("claude","Claude"),("gemini","Gemini"),("mixed",tr("Mixed results","有反例")),("robot",tr("Robots","机器人"))]),"",
         tr("| What did the model get? | What happened? | Sources |","| 给模型什么 | 结果 | 看现场 |"),"| --- | --- | --- |"]
-    lines[lines.index(summary)+1:lines.index(summary)+1] = ["",
+    after_intro = lines.index(summary) + 3
+    lines[after_intro:after_intro] = ["",
         tr("**[Compare 9 models on real robots]","**[对照 9 款模型的真机表现]")+"("+URL+loc+"robots/)** · "+
         tr("18 tasks, 860 scored records and 188 linked clips. GPT-6.3 Astra put paper in the bin 5/5 times. It finished the obstacle course 2/5 times.",
            "18 项任务、860 条计分记录、188 条录像链接。GPT-6.3 Astra 捡纸团 5 次全成，跨障碍只成功 2 次。")]
     board = preview(zh,"robots")
     if board:
-        lines[lines.index(summary)+4:lines.index(summary)+4]=["[!["+tr("Full completions across two tasks","两项任务的完整成功次数")+"](docs/"+board.split("?")[0]+")]("+URL+loc+"robots/)",""]
-    insert = lines.index(summary) + 2
+        lines[after_intro+3:after_intro+3]=["[!["+tr("Full completions across two tasks","两项任务的完整成功次数")+"](docs/"+board.split("?")[0]+")]("+URL+loc+"robots/)",""]
+    insert = after_intro + 1
     lines[insert:insert] = md + [""]
     for x in DATA:
         s=selector(x)
@@ -305,6 +309,7 @@ def build():
 
 - [Which glass is tallest?]({URL}case/cup-video/) Seven seconds of Perception Test video 5988. Compare Agnify's result for GPT-6.3 Astra and GPT-6 Astra. [Clip license]({GIT}/blob/main/VIDEO-CREDITS.md)
 - [Shredded documents]({URL}case/shredder/), [typing sounds]({URL}case/keyboard/), [movie from reflected light]({URL}case/movie/) and [a missed dice roll]({URL}case/dice/?clip=miss).
+- [Another typing test]({URL}case/typing-claude/?clip=poets). Creator’s 85-second video and a reported Claude miss. [Source](https://linux.do/t/topic/3362295)
 - [中文实测与原视频]({URL}zh/) · [知乎的键盘声实验]({URL}zh/case/zhihu-poem/) · [另一份录音的反例]({URL}zh/case/zhihu-miss/) · [真机榜]({URL}zh/robots/).
 
 ## Sources

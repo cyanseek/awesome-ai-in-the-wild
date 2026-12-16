@@ -17,6 +17,7 @@ Selecting a Bilibili test opens the platform's [embedded player](https://player.
 - [Dice cup · 李莫游](https://www.bilibili.com/video/BV1WVUFz5Ey7/?t=39) and [another roll · 北荒孤鳩](https://www.bilibili.com/video/BV1eEUAzqEMJ/?t=18). These are separate reports.
 - [Light on paper · 子时以后](https://www.bilibili.com/video/BV1tcUuz5Emt/?t=26)
 - [Typing and a poem · 破壁人5th](https://www.bilibili.com/video/BV1FnC2ztE2V/?t=180)
+- [Another typing test · AndsomeR](https://www.bilibili.com/video/BV1w5UFzCE8x/) · [original thread and Claude follow-up](https://linux.do/t/topic/3362295)
 - [Four handwriting choices · NFS360](https://www.bilibili.com/video/BV1ScCyzaEKE/?t=31)
 
 选择 B 站视频时，浏览器将连接哔哩哔哩的官方播放器。原视频由各自的发布者托管，未转载到本仓库。若当地网络无法播放，可直接读结果、条件和来源。

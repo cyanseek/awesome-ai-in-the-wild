@@ -28,6 +28,10 @@ CLIPS = [
      ("The reveal was a poem by Su Shi.", "视频揭晓的是苏轼《赠刘景文》。"),
      ("The prompt already specified a poem. This edited clip cannot establish what else was available to the model.",
       "题目开头就限定了古诗。剪辑无法证明模型只收到了键盘声。换成别人的录音，结果也变了。")),
+    ("poets", "typing-claude", "Video", 0, ("Another poem", "再听一组"),
+     ("The author reports a hit for Astra and a miss for Claude.", "作者说 Astra 猜中，Claude 猜错。"),
+     ("The author says the prompt did not change. The original thread includes a Claude screenshot and the audio post. Model version and total trials for Claude are unknown.",
+      "作者称提示词没换。帖子附 Claude 失手截图和键盘录音。Claude 版本和完整试次未披露。")),
     ("letters", "pen-four-choice", "", 31, ("Handwriting", "听笔猜字"),
      ("Ten out of ten, three ways.", "同一套四选一，三种输入都答对了。"),
      ("One writer, the same ten A–D questions. Audio only, silent video and both scored 10/10. One audio load was retried.",
@@ -36,6 +40,7 @@ CLIPS = [
 CROSS = {
     "dice": ("miss", "Watch the miss", "看失手那次"),
     "miss": ("dice", "Watch the hit", "看猜中那次"),
+    "poets": ("keyboard", "A failed repeat", "换人后没复现"),
     "typing": ("zhihu-miss", "A different recording", "换份录音就猜错"),
     "letters": ("nine-characters", "Without choices", "去掉选项，九字对六字"),
 }
@@ -55,14 +60,15 @@ TERMS = {
     "nine-characters": "笔迹 看笔 听笔 识字 手写 反例 handwriting pen",
     "water-pours": "水量 倒水 听声 water volume pouring",
 }
-for key in ("keyboard","zhihu-poem","zhihu-miss","zhihu-keyboard","poetry-clip","poem","typing"):
+for key in ("keyboard","typing-claude","zhihu-poem","zhihu-miss","zhihu-keyboard","poetry-clip","poem","typing"):
     TERMS[key] = "typing keyboard sounds keystrokes 键盘声 听键盘 打字声 键盘声音" + (
-        " poem 古诗" if key in ("zhihu-poem","zhihu-miss","poetry-clip","poem") else "")
+        " poem 古诗" if key in ("typing-claude","zhihu-poem","zhihu-miss","poetry-clip","poem") else "")
 TITLES = {
     "shredder": ("Can GPT-6.3 Astra reconstruct shredded documents?", "GPT-6.3 Astra 能还原碎纸机处理的文件吗？"),
     "movie": ("GPT-6.3 Astra identified a movie from light on white paper", "GPT-6.3 Astra 看白纸反光猜电影"),
     "dice": ("GPT-6.3 Astra dice cup test, one hit and two misses", "GPT-6.3 Astra 猜骰子点数，有命中也有失手"),
     "keyboard": ("GPT-6.3 Astra and Claude on typing sounds", "GPT-6.3 Astra 与 Claude 听键盘声猜字的结果"),
+    "typing-claude": ("GPT-6.3 Astra vs Claude on keyboard sounds, a creator’s report", "GPT-6.3 Astra 与 Claude 听键盘声猜诗，原片与失手截图"),
     "zhihu-poem": ("Astra and GLM on the same keyboard recording", "知乎实测，Astra 与 GLM 听同一段键盘声猜古诗"),
     "zhihu-miss": ("When GPT-6.3 Astra missed on a different typing recording", "换一段键盘录音，GPT-6.3 Astra 连字数都猜错了"),
     "four-photos": ("Where were these four photos taken? GPT-6.3 Astra on image geolocation", "看图识地，GPT-6.3 Astra 判断四张照片的拍摄地"),
@@ -111,7 +117,7 @@ def feature(data, zh, case=None):
         lines.append(f'<nav class="reelnav" aria-label="{tr("Choose a clip","选择视频")}">')
         for key,slug,src,t,tab,*_ in selected:
             url = cases+slug+"/" if home else source(records[slug],src)
-            if home and key=="miss":
+            if home and key in ("miss", "poets"):
                 continue
             lines.append(f'<a href="{escape(url)}" data-show="{key}" aria-current="{str(key==start).lower()}">{tab[zh]}</a>')
         lines.append('</nav>')
@@ -137,6 +143,12 @@ def feature(data, zh, case=None):
             lines.append(f'<a href="{href}">{tr("See Agnify’s boxes","看 Agnify 的标注")} ↗</a>')
         else:
             lines.append(f'<a href="{escape(href)}">{tr("Open on Bilibili","看 B 站原片")} ↗</a>')
+        if key == "typing":
+            pair_url = escape(records["typing-claude"]["more"]["Video"])
+            inline = 'data-show="poets" ' if home else ''
+            lines.append(f'<a {inline}href="{pair_url}">{tr("Another author tried Claude","另一位作者还试了 Claude")} →</a>')
+        if key == "poets":
+            lines.append(f'<a href="{item["more"]["Claude screenshot"]}">{tr("Claude screenshot","看 Claude 失手截图")} ↗</a>')
         if key in CROSS:
             target,en,cn=CROSS[key]
             if target in ("dice","miss"):

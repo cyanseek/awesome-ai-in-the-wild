@@ -31,7 +31,7 @@
       if (el.hidden || watch.hidden) stop(el);
     });
     all('.reelnav a').forEach(a => {
-      const current = tools && active === 'miss' ? 'dice' : active;
+      const current = (tools && {miss: 'dice', poets: 'typing'}[active]) || active;
       a.setAttribute('aria-current',String(a.dataset.show === current));
     });
     if (watch.hidden) return;
