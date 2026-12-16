@@ -146,6 +146,8 @@ def feature(data, zh, case=None):
                 lines.append(f'<a href="{cases+target}/">{tr(en,cn)} →</a>')
         if home:
             lines.append(f'<a href="{cases+slug}/">{tr("Test details","实测条件")} →</a>')
+        share = cases+slug+"/?clip="+key
+        lines.append(f'<a class="shareclip" href="{share}">{tr("Share clip","分享片段")}</a>')
         lines.append('</div>')
         if video:
             lines.append(f'''<div class="credit"><a href="{DATASET}">Perception Test #5988</a> · © 2022 DeepMind Technologies Limited · <a href="{LICENSE}">CC BY 4.0</a> · {tr("Muted excerpt","静音节选")}</div>''')

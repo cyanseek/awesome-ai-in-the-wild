@@ -189,10 +189,15 @@
     "sha256": "dd7504bf91d0fad35cdbcb222035666eb53f38eb9bbd5dffe3c8b0db1fb3def4",
     "source": "f9781aa9e770fb6e78ad6b801ed5000a5b9391a983feeb06917ad52adf3bae71"
   },
+  "en/compare": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/compare/",
+    "sha256": "7f29634e18614eba5e1933a0ad4eb1b21baaed9139293ece0459415568a1a18b",
+    "source": "bedc60adcd0a4707117eb192d460b388a251e0bf9bbb7fbc1a0c8ba5e50855fa"
+  },
   "en/index": {
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/",
-    "sha256": "8a13be78c84945565e1165f3a55ad4f7a227d07276a2a4b55aa31372a8cfa98f",
-    "source": "b14dbd714e04c89e55addb150eed31de2f01e9544272a475bdbb4c337bdc6120"
+    "sha256": "eff090c550f566595fd51e0d7c5d83c4c746d8324d13c24c1433b8200e07e1af",
+    "source": "2c039951fec56ce10cf0698b0acc8e83e556f1bcf745b1c630d3d95b99fb0d7e"
   },
   "zh/shredder": {
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/shredder/",
@@ -384,9 +389,14 @@
     "sha256": "1a50106bd3ab88b12451e081e9510c57f3d673df5b32b0bd1b704db4d9155fb9",
     "source": "73a2d6612adbdf82325f6927c88b684885e619793b4ba3c9c38f006f70c89ce3"
   },
+  "zh/compare": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/compare/",
+    "sha256": "6043d50b45a4b639cd47bf1efc5d0b97300e6d8c6fc6161d805b900a426dae6e",
+    "source": "74aeda92e7d8c2d699d70429b25a9c29bc7042b4b675557c4ed3109c77317f94"
+  },
   "zh/index": {
     "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/",
-    "sha256": "38c4808050314850f58018143a82c5d56de310d9653a41956b8452d02bbee078",
-    "source": "1017f97570bf26610b8206443390b776d2c77949d34566d42ee24afa5f29df82"
+    "sha256": "3ae310b04e66134df63040e7ed7cf6a2c43676ed10efdbbbbf8c99eff8fe2c07",
+    "source": "81c1b7c0d49b8f5a3f863a10c728c46fd019959874f75448538a5af109e1f9fc"
   }
 }

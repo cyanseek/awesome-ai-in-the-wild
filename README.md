@@ -2,7 +2,7 @@
 
 **GPT-6.3 Astra picked all three glasses. GPT-6 Astra picked the tallest.**
 
-[**Play 7 seconds**](https://cyanseek.github.io/awesome-ai-in-the-wild/case/cup-video/) · [All tests](https://cyanseek.github.io/awesome-ai-in-the-wild/) · [Robot benchmark](https://cyanseek.github.io/awesome-ai-in-the-wild/robots/) · [中文实测 · 碎纸复原、键盘声与白纸反光](README.zh-CN.md)
+[**Play 7 seconds**](https://cyanseek.github.io/awesome-ai-in-the-wild/case/cup-video/) · [All tests](https://cyanseek.github.io/awesome-ai-in-the-wild/) · [Compare models](https://cyanseek.github.io/awesome-ai-in-the-wild/compare/) · [Robot benchmark](https://cyanseek.github.io/awesome-ai-in-the-wild/robots/) · [中文实测 · 碎纸复原、键盘声与白纸反光](README.zh-CN.md)
 
 <a href="https://cyanseek.github.io/awesome-ai-in-the-wild/case/cup-video/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/clips/glasses-en.jpg"><img src="docs/clips/glasses-en.webp" alt="GPT-6.3 Astra picked all three glasses. GPT-6 Astra picked the tallest." width="850"></picture></a>
 
@@ -12,13 +12,25 @@
 
 Real-world multimodal tests of GPT-6.3 Astra, Claude and Gemini. Compare shredded paper, typing sounds, reflections and robots with original videos and failed attempts.
 
+**[Astra vs Claude vs Gemini](https://cyanseek.github.io/awesome-ai-in-the-wild/compare/)**
+
+| Task | GPT-6.3 Astra | Claude Opus 5.5 | Claude Fable 5.2 | Gemini 4 Neon |
+| --- | ---: | ---: | ---: | ---: |
+| [Move an apple](https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/apple-transfer/CD-4240725bf780.mp4) | 2/5 | 5/5 | 2/5 | 2/5 |
+| [Load a toaster](https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/fixed-base-bimanual/toaster-loading/CD-b76e82510bc1.mp4) | 4/5 | 0/10 | 0/10 | 2/10 |
+| [Pick the right object](https://blog.agnify.ai/gpt-6-3-astra-grounded-video-qa/#results) | 97.3% | 92.7% | — | 96.0% |
+| [Read the exact value](https://playground.roboflow.com/evals/ocr) | 79.6% | 69.6% | 77.4% | 83.5% |
+| [Detect objects in photos](https://playground.roboflow.com/evals/object-detection) | 75.7% | 60.1% | 68.2% | 71.2% |
+
+Apple goals can include retries. The toaster counts trials. A dash means no reported score. Compare within each row.
+
 **[Compare 9 models on real robots](https://cyanseek.github.io/awesome-ai-in-the-wild/robots/)** · 18 tasks, 860 scored records and 188 linked clips. GPT-6.3 Astra put paper in the bin 5/5 times. It finished the obstacle course 2/5 times.
 
 [![Full completions across two tasks](docs/share/en/robots.png)](https://cyanseek.github.io/awesome-ai-in-the-wild/robots/)
 
 Nobody told GPT-6.3 Astra how many documents went into the shredder. [Thijs says it recovered all four in 20 minutes.](https://x.com/thijs/status/2132926162313920640)
 
-[JSON](data/cases.json) · [Agent skill](skills/ai-in-the-wild/SKILL.md) · [Add a test](https://github.com/cyanseek/awesome-ai-in-the-wild/issues/new/choose)
+[JSON](data/cases.json) · [Raw JSON](https://raw.githubusercontent.com/cyanseek/awesome-ai-in-the-wild/main/data/cases.json) · [Agent skill](skills/ai-in-the-wild/SKILL.md) · [Add a test](https://github.com/cyanseek/awesome-ai-in-the-wild/issues/new/choose)
 
 Choose a view  [GPT](https://cyanseek.github.io/awesome-ai-in-the-wild/?filter=gpt)  ·  [Claude](https://cyanseek.github.io/awesome-ai-in-the-wild/?filter=claude)  ·  [Gemini](https://cyanseek.github.io/awesome-ai-in-the-wild/?filter=gemini)  ·  [Mixed results](https://cyanseek.github.io/awesome-ai-in-the-wild/?filter=mixed)  ·  [Robots](https://cyanseek.github.io/awesome-ai-in-the-wild/?filter=robot)
 

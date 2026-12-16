@@ -4,6 +4,9 @@
 
 ## Start with the evidence
 
+- [GPT-6.3 Astra vs Claude and Gemini](https://cyanseek.github.io/awesome-ai-in-the-wild/compare/) · [同题对比](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/compare/). Five rows with source links and separate units. No pooled rank.
+- [Plain-text repository mirror](https://raw.githubusercontent.com/cyanseek/awesome-ai-in-the-wild/main/README.md) and [public JSON](https://raw.githubusercontent.com/cyanseek/awesome-ai-in-the-wild/main/data/cases.json) for clients without HTML rendering.
+
 - [Which glass is tallest?](https://cyanseek.github.io/awesome-ai-in-the-wild/case/cup-video/) Seven seconds of Perception Test video 5988. Compare Agnify's result for GPT-6.3 Astra and GPT-6 Astra. [Clip license](https://github.com/cyanseek/awesome-ai-in-the-wild/blob/main/VIDEO-CREDITS.md)
 - [Shredded documents](https://cyanseek.github.io/awesome-ai-in-the-wild/case/shredder/), [typing sounds](https://cyanseek.github.io/awesome-ai-in-the-wild/case/keyboard/), [movie from reflected light](https://cyanseek.github.io/awesome-ai-in-the-wild/case/movie/) and [a missed dice roll](https://cyanseek.github.io/awesome-ai-in-the-wild/case/dice/?clip=miss).
 - [中文实测与原视频](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/) · [知乎的键盘声实验](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/zhihu-poem/) · [另一份录音的反例](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/zhihu-miss/) · [真机榜](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/robots/).

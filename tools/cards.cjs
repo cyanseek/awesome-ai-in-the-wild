@@ -49,7 +49,10 @@ async function main(){
    list.push({id:"robots",url:"robots/",name:t("5/5 on paper. 2/5 on obstacles.","捡纸团 5/5，跨障碍 2/5。"),
     text:t("Same model, same humanoid platform. **860 scored records** with original clips of successes and misses across 9 models and 18 robot tasks.","同一款模型，同一款人形机器人。按 **860 条计分记录**复算，逐项对照 9 款模型的 18 项任务，附成功和失败录像。"),
     models:"GPT-6.3 Astra · CurrentDojo",kind:t("Real robots","真机实测"),creator:"Current Robotics"});
-   list.push({...list[0],id:"index",url:""});
+   list.push({id:"compare",url:"compare/",name:t("Opus moved the apple 5/5. Loaded the toaster 0/10.","Opus 搬苹果 5/5，放面包 0/10。"),
+    text:t("Astra finished **2/5** apple goals and **4/5** toaster trials. Goals can include retries. Watch both the successes and the misses.","Astra 搬苹果完成 **2/5** 个目标，放面包成功 **4/5** 次。搬苹果允许多次尝试。两项都有成功和失败录像。"),
+    models:"GPT-6.3 Astra · Claude Opus 5.5",kind:t("Model comparison","同题对比"),creator:"Current Robotics"});
+   list.push({...list.find(c=>c.id==="cup-video"),id:"index",url:""});
    for(const r of list){
     const href=base+t("","zh/")+r.url;
     const code=await QR.toDataURL(href,{margin:4,width:184,errorCorrectionLevel:"M",color:{dark:"#111b30"}});

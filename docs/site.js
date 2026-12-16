@@ -167,7 +167,7 @@
     $('#picker').hidden = false;
   }
   let timer;
-  all('.perma').forEach(a => a.addEventListener('click', async ev => {
+  all('.perma, .shareclip').forEach(a => a.addEventListener('click', async ev => {
     if (!navigator.clipboard || ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey) return;
     ev.preventDefault();
     try {

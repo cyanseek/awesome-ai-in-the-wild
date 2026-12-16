@@ -48,3 +48,19 @@ class Watch(unittest.TestCase):
                              ("white paper", "movie"), ("geolocation", "four-photos")]:
             out = subprocess.check_output([sys.executable, ROOT / "tools/search.py", "--json", phrase])
             self.assertIn(slug, [x["id"] for x in json.loads(out)])
+
+
+    def test_comparison_and_share_targets(self):
+        for lang in ("", "zh"):
+            home = (DOCS / lang / "index.html").read_text(encoding="utf8")
+            self.assertIn('href="compare/"', home)
+            links = re.findall(r'class="shareclip" href="case/([a-z-]+)/\?clip=([a-z]+)"', home)
+            self.assertEqual(len(set(links)), 6)
+            for slug, clip in links:
+                detail = (DOCS / lang / "case" / slug / "index.html").read_text(encoding="utf8")
+                self.assertIn('data-episode="' + clip + '"', detail)
+            page = (DOCS / lang / "compare/index.html").read_text(encoding="utf8")
+            self.assertEqual(page.count('<dd class="high">'), 5)
+            self.assertEqual(page.count("<dd>—</dd>"), 1)
+            for slug in ("apple-transfer", "toaster-loading"):
+                self.assertIn(CASES[slug]["more"]["Astra miss"], page)

@@ -2,7 +2,7 @@
 
 **只问哪只杯子最高。GPT-6.3 Astra 选了三只，GPT-6 Astra 只选了高脚杯。**
 
-[**看 7 秒原片**](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/cup-video/) · [全部实测](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/) · [真机榜](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/robots/) · [English](README.md)
+[**看 7 秒原片**](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/cup-video/) · [全部实测](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/) · [同题对比](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/compare/) · [真机榜](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/robots/) · [English](README.md)
 
 <a href="https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/cup-video/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/clips/glasses-zh.jpg"><img src="docs/clips/glasses-zh.webp" alt="只问哪只杯子最高。GPT-6.3 Astra 选了三只，GPT-6 Astra 只选了高脚杯。" width="850"></picture></a>
 
@@ -12,13 +12,25 @@
 
 GPT-6.3 Astra、Claude 和 Gemini 的真实世界多模态测评。碎纸复原、听键盘声、白纸反光猜电影、照片定位与机器人，附原视频、输入条件和失败案例。
 
+**[Astra、Claude、Gemini 同题对比](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/compare/)**
+
+| 任务 | GPT-6.3 Astra | Claude Opus 5.5 | Claude Fable 5.2 | Gemini 4 Neon |
+| --- | ---: | ---: | ---: | ---: |
+| [搬苹果](https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/apple-transfer/CD-4240725bf780.mp4) | 2/5 | 5/5 | 2/5 | 2/5 |
+| [把面包放进烤面包机](https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/fixed-base-bimanual/toaster-loading/CD-b76e82510bc1.mp4) | 4/5 | 0/10 | 0/10 | 2/10 |
+| [按描述选中视频里的物体](https://blog.agnify.ai/gpt-6-3-astra-grounded-video-qa/#results) | 97.3% | 92.7% | — | 96.0% |
+| [精确读出数值](https://playground.roboflow.com/evals/ocr) | 79.6% | 69.6% | 77.4% | 83.5% |
+| [在照片中检测物体](https://playground.roboflow.com/evals/object-detection) | 75.7% | 60.1% | 68.2% | 71.2% |
+
+苹果按目标计，允许多次尝试。面包按试次计。横线表示未列成绩。仅在同一行对比。
+
 **[对照 9 款模型的真机表现](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/robots/)** · 18 项任务、860 条计分记录、188 条录像链接。GPT-6.3 Astra 捡纸团 5 次全成，跨障碍只成功 2 次。
 
 [![两项任务的完整成功次数](docs/share/zh/robots.png)](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/robots/)
 
 没人告诉 GPT-6.3 Astra 碎了几份文件。[作者说，20 分钟后，四份都拼了回来。](https://x.com/thijs/status/2132926162313920640)
 
-[JSON](data/cases.json) · [Agent skill](skills/ai-in-the-wild/SKILL.md) · [补充实测](https://github.com/cyanseek/awesome-ai-in-the-wild/issues/new/choose)
+[JSON](data/cases.json) · [Raw JSON](https://raw.githubusercontent.com/cyanseek/awesome-ai-in-the-wild/main/data/cases.json) · [Agent skill](skills/ai-in-the-wild/SKILL.md) · [补充实测](https://github.com/cyanseek/awesome-ai-in-the-wild/issues/new/choose)
 
 按内容查看  [GPT](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/?filter=gpt)  ·  [Claude](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/?filter=claude)  ·  [Gemini](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/?filter=gemini)  ·  [有反例](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/?filter=mixed)  ·  [机器人](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/?filter=robot)
 

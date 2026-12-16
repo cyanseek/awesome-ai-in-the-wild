@@ -189,3 +189,55 @@ table{width:100%;border-spacing:0;isolation:isolate;font-variant-numeric:tabular
 .projector[data-player]{background-color:#102039;background-image:radial-gradient(#7b97c335 1px,transparent 1px),linear-gradient(150deg,#213a60,#0b1124);background-size:17px 17px,cover}
 .projector .playlink{background:#e9efff;color:#152745;border-radius:32px;font-weight:700}
 .watch .projector a.playlink:hover{color:#011d36;background:#91ffe1}
+
+.quicklinks,.match-links,.names{display:flex;flex-wrap:wrap;gap:8px}
+.quicklinks .boardlink{line-height:1.4;white-space:nowrap}
+.pair-link{margin-top:18px;color:var(--blue);font-weight:650}
+.shareclip{color:#9ee3dc}
+.matchup{max-width:1100px;margin:7px auto 45px}
+.matchup h1{font-size:clamp(28px,4vw,52px);line-height:1.15;letter-spacing:-.045em;text-wrap:balance}
+.matchup p{font-size:15px;line-height:1.5;color:var(--muted)}
+.matchup .opening{color:var(--ink);font-size:clamp(18px,2vw,23px);margin:18px 0 5px;font-weight:570}
+.matchup section{display:grid;grid-template-columns:minmax(270px,1.1fr) 2fr;align-items:center;gap:25px;background:white;margin:11px 0;padding:22px;border:1px solid var(--line);border-radius:17px}
+.matchup h2{font-size:21px;line-height:1.32;letter-spacing:-.03em;margin:0 0 7px}
+.matchup h2 a:hover,.match-links a,.match-links a:hover{color:var(--blue)}
+.match-links{font-size:14px;font-weight:620;gap:5px 14px;margin-top:10px}
+.matchup dl{margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+.matchup dl div{display:flex;flex-direction:column;align-items:center;text-align:center}
+.matchup dt{font-weight:610;color:#4b5363;line-height:1.3;font-size:clamp(13px,1.3vw,16px)}
+.matchup dt b{display:none}
+.matchup dd{font-weight:760;font-size:clamp(21px,2.6vw,32px);letter-spacing:-.04em;line-height:1.2;margin:7px 0 0;font-variant-numeric:tabular-nums}
+.matchup aside{background:#eef2ff;margin:17px 0;padding:23px;border-radius:16px}
+.matchup aside p{color:#344057}
+.names{display:none}
+@media(max-width:1000px){
+ .matchup section{grid-template-columns:1fr;gap:14px}
+ .matchup dl{border-top:1px solid var(--line);padding-top:14px}
+}
+@media(max-width:740px){
+ .matchup section,.matchup aside{padding:17px}
+ .matchup .opening{margin:10px 0 6px}
+ .matchup h2{font-size:19px}
+ .matchup p{font-size:14px}
+ .quicklinks{gap:5px}
+ .quicklinks .boardlink{font-size:12px;padding:6px 8px}
+}
+@media(max-width:560px){
+ .matchup dt b{display:block}
+ .matchup dt span{display:none}
+ .matchup dd{font-size:clamp(16px,5.1vw,24px)}
+ .names{display:flex;gap:3px 16px;margin:13px 0;color:var(--blue);font-weight:610;font-size:13px}
+ .matchup h1{font-size:26px}
+}
+@media(max-width:450px){
+ .quicklinks{gap:4px}
+ .quicklinks .boardlink{font-size:11.5px;padding:6px}
+ .intro h1{font-size:clamp(16px,5.25vw,22px)}
+}
+@media(max-width:348px){
+ .quicklinks .boardlink{font-size:10.5px;padding:5px}
+ .intro h1{font-size:16px}
+}
+
+.matchup dd.high{background:#dff6ed;color:#00674a;border-radius:8px;padding:1px 7px;margin-top:6px}
+@media(max-width:410px){.matchup dd.high{padding:1px 4px}}
