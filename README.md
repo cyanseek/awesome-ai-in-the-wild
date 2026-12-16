@@ -10,7 +10,7 @@
 
 [The die landed on 3](https://cyanseek.github.io/awesome-ai-in-the-wild/?clip=dice) · [Another creator got a miss](https://cyanseek.github.io/awesome-ai-in-the-wild/?clip=miss) · [A movie from reflected light](https://cyanseek.github.io/awesome-ai-in-the-wild/?clip=movie) · [A poem from typing sounds](https://cyanseek.github.io/awesome-ai-in-the-wild/?clip=typing) · [Hearing a handwritten letter](https://cyanseek.github.io/awesome-ai-in-the-wild/?clip=letters)
 
-Real-world multimodal tests of GPT-6.3 Astra, Claude and Gemini. Compare original videos, keyboard audio, shredded documents and robot benchmark results side by side. See failed attempts and test conditions.
+Real-world multimodal tests of GPT-6.3 Astra, Claude and Gemini. Compare audio, vision and robotics results side by side. Listen to keyboard audio and watch the original videos of shredded documents and robot manipulation. Check the test conditions and failed attempts.
 
 **[Original videos and misses](https://cyanseek.github.io/awesome-ai-in-the-wild/?filter=mixed)** · [Reassemble four pages](https://cyanseek.github.io/awesome-ai-in-the-wild/case/shredder/) · [A poem by sound](https://cyanseek.github.io/awesome-ai-in-the-wild/?clip=poets) · [Reflected light](https://cyanseek.github.io/awesome-ai-in-the-wild/?clip=movie) · [Robot arms](https://cyanseek.github.io/awesome-ai-in-the-wild/case/bottle-cap/)
 

@@ -118,8 +118,8 @@ def generate(zh):
     loc = tr("","zh/")
     other = tr("zh/","")
     selector = lambda x: x["zh"] if zh else x
-    summary = tr("Real-world multimodal tests of GPT-6.3 Astra, Claude and Gemini. Compare original videos, keyboard audio, shredded documents and robot benchmark results side by side. See failed attempts and test conditions.",
-                 "GPT-6.3 Astra、Claude 和 Gemini 的真实世界多模态测评。碎纸复原、听键盘声、白纸反光猜电影、照片定位与机器人，附原视频、输入条件和失败案例。")
+    summary = tr("Real-world multimodal tests of GPT-6.3 Astra, Claude and Gemini. Compare audio, vision and robotics results side by side. Listen to keyboard audio and watch the original videos of shredded documents and robot manipulation. Check the test conditions and failed attempts.",
+                 "GPT-6.3 Astra、Claude 和 Gemini 的真实世界多模态测评。从听键盘声、碎纸复原、白纸反光猜电影，到照片定位和机械臂操作。并排看声音、视觉和机器人任务的结果，点开原视频核对测试条件和失败案例。")
     def card(x,lead=False,single=False):
         s = selector(x)
         link = ("../../" if single else "") + case_path(x)

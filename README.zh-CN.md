@@ -10,7 +10,7 @@
 
 [猜中骰子](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/?clip=dice) · [换人再掷，猜错了](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/?clip=miss) · [白纸猜电影](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/?clip=movie) · [听键盘声猜诗](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/?clip=typing) · [听笔猜字](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/?clip=letters)
 
-GPT-6.3 Astra、Claude 和 Gemini 的真实世界多模态测评。碎纸复原、听键盘声、白纸反光猜电影、照片定位与机器人，附原视频、输入条件和失败案例。
+GPT-6.3 Astra、Claude 和 Gemini 的真实世界多模态测评。从听键盘声、碎纸复原、白纸反光猜电影，到照片定位和机械臂操作。并排看声音、视觉和机器人任务的结果，点开原视频核对测试条件和失败案例。
 
 **[再听一组键盘声](https://cyanseek.github.io/awesome-ai-in-the-wild/zh/?clip=poets)** · 作者称提示词不变，Astra 猜中，Claude 猜错。[作者原帖与失手截图](https://linux.do/t/topic/3362295/2)
 
