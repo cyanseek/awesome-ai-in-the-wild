@@ -1,0 +1,352 @@
+{
+  "en/shredder": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/shredder/",
+    "sha256": "e8fd985539e1de39ba11d1a2395b517f9e8b2cac199d65efc0416bc67812f15d",
+    "source": "b14dbd714e04c89e55addb150eed31de2f01e9544272a475bdbb4c337bdc6120"
+  },
+  "en/movie": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/movie/",
+    "sha256": "25b994cf11b92ea048453f77a3ddf5b6c59d8152ba48cd102d031cb36079a32c",
+    "source": "30d8077db956c9dff33918e84daec41f5b3dcd4c53a7f3deb4c54bf4ab62c58f"
+  },
+  "en/dice": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/dice/",
+    "sha256": "25ebb971bf22f1ccee0c2fc4082399fd28c6269a41af23b8ae194c5e0bc3931f",
+    "source": "fa6f5ccfa348858608d42c3c698ec97a156e87b577f7f3350f1a5532fb9a51ad"
+  },
+  "en/keyboard": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/keyboard/",
+    "sha256": "3a50f4222977cfcba7eefb3ac8656a8aa22ca004511604cf1384cfe55a893bb3",
+    "source": "cba1e0deeacbb783d3e5be3f269de63357d0143b5b0d0209b1d64342430a6e85"
+  },
+  "en/zhihu-poem": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/zhihu-poem/",
+    "sha256": "595c07c317403abbd97612d9848e769d97ef9f8aeff334f57afcd137d61ae0c2",
+    "source": "e1c37c70242579cc1093223b549cdd35547853329c9b8a61c92fffbd98592b07"
+  },
+  "en/zhihu-miss": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/zhihu-miss/",
+    "sha256": "7a1493344575a6a83b33efaecec93be05432edac558d56bd974dbeff83bb83f1",
+    "source": "6ea7980b7d2a5d0b45ecb78c6e1e768a700d709312de8a730151381a99d0f581"
+  },
+  "en/four-photos": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/four-photos/",
+    "sha256": "407ba0b875b8e32785582254138579d880eecc6699b1c864c54fdec246c24c59",
+    "source": "3af944e2f605e25b1cee312aaba332c4804bf9771a25ce1d3aec2a4c711bfb8e"
+  },
+  "en/lecco": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/lecco/",
+    "sha256": "85880139cf916274c13cad73a1227a5cc10f214f402b2c6a8756d529f27b9933",
+    "source": "dcf268d6e1bfcbf71b436d0f5292f074c44dcb127795d495dcaa3c36adc49981"
+  },
+  "en/eye": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/eye/",
+    "sha256": "b0089206ce1e8a9b13b33028e4486e6f639c6eb206dbcde1506a014bbf16cf84",
+    "source": "8c128631ed87df8f91230f2275ca9b37a3bc858dc615ea42a931976529d979a9"
+  },
+  "en/zhihu-keyboard": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/zhihu-keyboard/",
+    "sha256": "86694604a52e88b0a256bb41a86066727ac0cf12b5568b81c8b55ea977ed03a1",
+    "source": "6a8b98423b56e617070b2bf5dfd1332f4a3c88c2cf711635194cd90921a1f49f"
+  },
+  "en/arm-race": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/arm-race/",
+    "sha256": "2b1a4689ae5f628d09a74dcd566fce3fdfeaef62f10ca2dcad48b9c6a314e7f6",
+    "source": "3a4ef7ef8b21cc9a291a60ccbc68dd3dd5a806f7dec937958a275c15c65c4d19"
+  },
+  "en/cup-video": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/cup-video/",
+    "sha256": "b30c64708d67782e6fefe5b2332267c28a200b87472972b26ddfa6cf1c2b0bf4",
+    "source": "2c039951fec56ce10cf0698b0acc8e83e556f1bcf745b1c630d3d95b99fb0d7e"
+  },
+  "en/apple-transfer": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/apple-transfer/",
+    "sha256": "87059664a1a211106d8b11ee331610e725979a500f8dbb6bc5fc8d0838821421",
+    "source": "05753b76e3488aae140d57f3fa0ed572f49cc6386152a53638d270fc86bdf6ea"
+  },
+  "en/pen": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/pen/",
+    "sha256": "a7a0dbe58ba840a0c703a0b7f7164975a5fd7c84cc45c872302e96dad73219a6",
+    "source": "a6e14e815e6a9379497a8f1bce45878daf18479960a225ff16e5cdf7f6fd62a7"
+  },
+  "en/zhihu-pen": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/zhihu-pen/",
+    "sha256": "69209f11f3f17878ee073feba51d9d721ad73fefabe0c3a7c61171354548e12d",
+    "source": "0b8276d0f25c15d5e513dbdcd477dbe9cb2ce41a20384d37dfce26c41a1c6de4"
+  },
+  "en/torn-paper": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/torn-paper/",
+    "sha256": "0dfc82cb1e7d3144cd039e7bb7a88ed35e2505347c9c7794c41fc1710d4d5c91",
+    "source": "e6eaf80fbc53079c4485c75819d60ab8773eab6a66818c078810ad536f111626"
+  },
+  "en/poetry-clip": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/poetry-clip/",
+    "sha256": "47c09f1403c06c716ec11f7398542b091505482492272e9a22b94cfdaadde4cd",
+    "source": "950cfc1ccc534afa0656f66166de9225040b9919946804c2027527505f59a639"
+  },
+  "en/poem": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/poem/",
+    "sha256": "85382dde090b367da055785ffaf0e7551ba2dbc0c676818b9b87ebe911256a2a",
+    "source": "6282b4c02d2b3baeac0f9f2771d8eb2a53e4d70199cccc507170cba9bcc37c5b"
+  },
+  "en/meter": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/meter/",
+    "sha256": "3ec06329d259df196e3e1c030b7c607e6b07c1a9bc8ad4947362f83e08cc7051",
+    "source": "5c683afb1a97125086f78f1a269d022ff0c7391bda25754359d5b0adb3b52cb3"
+  },
+  "en/white-paper": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/white-paper/",
+    "sha256": "9cbd4d64b3b99490cf422e097a59b0563533c5c308e9780f61d4dcc80b2c7ed1",
+    "source": "2fa1df5815a9311e8b4450c4ed8f53c7f5e3187ced5c638e8458a985f97039e8"
+  },
+  "en/location": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/location/",
+    "sha256": "d8809f62360ace344f94cc6fe2b34244993127cc78a3f58e2aab843ded61f97c",
+    "source": "cc955bcd662540b59916a5ba202f8760f1cf32f5624866b6b3ff71649e0d6c28"
+  },
+  "en/typing": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/typing/",
+    "sha256": "94837dcb461e65bfdce5db27864037e8e9b65d0ede30147839cb412b7635dd0f",
+    "source": "9d08d5dd6df66c5878b4347aa7289121e50734a384541613112246791db1862e"
+  },
+  "en/soundscape": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/soundscape/",
+    "sha256": "e750580442520bd718055dbedd462f2088abc496f8a50ae675cf78a2c31d3b73",
+    "source": "151b20e294a1305074b8c14aa037160dbb63a15d882ba4ce0f877ea7f8fdfb97"
+  },
+  "en/zip-tie": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/zip-tie/",
+    "sha256": "8331e5b9ef4102b7a7f5add9576dbdc56611c2173c8e51c1b17ffb4c53ba9083",
+    "source": "195d8aea7f3f879b44b435753ce9c9bb5399cc4a6c392b0897c1c634b7a6fe9a"
+  },
+  "en/skydive": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/skydive/",
+    "sha256": "e5fdc304e24c637f08ce3ec62426ba2a9957ae215d26913f6ae9085b33158d73",
+    "source": "332d7301ebb4a97ff679d7f3e1b8bc2d34a806a4020bf8f35a3db80d6907a3d0"
+  },
+  "en/gift-box": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/gift-box/",
+    "sha256": "a60eac17ee173407156f9d1a32274ef10ed0edc8acec4d98a2d176c999891110",
+    "source": "8fad6e501bb51f7b098cf852e08720766127d145e394906963e5ba4bc8c3f414"
+  },
+  "en/robotics": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/robotics/",
+    "sha256": "0442c485e96d585cbc3579b15f368dc31afb623428c562091b26bd33d84a62a4",
+    "source": "07fe5ab6a5e70f211b3f589dd0bf4ceeed3005ab712f2d843630959b0d279ab4"
+  },
+  "en/go2": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/go2/",
+    "sha256": "6735bc07f45aea99c15aad2596198adab2a95cb3e87fd4255c83a742c72f9fb4",
+    "source": "7d37b7d118663ae4488f8daa09185ef3cb347a69ed0f8e13fbf1e8228b0037cb"
+  },
+  "en/brackets": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/brackets/",
+    "sha256": "04b40f7075c104d2340f87583d2e69bd36052856ecf2231c72512141e8151d16",
+    "source": "ca25615c21feaad7809a4abc91f3389742bed09ac2da69c41c5ddbad3b903897"
+  },
+  "en/navigation": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/navigation/",
+    "sha256": "5fcb000af8f4ffb5138a004d9fc2edf3d1b6b7ee7ab1639884e5a57aba66531f",
+    "source": "c6cf99805bc4ba73bddfa99de0a4865ff2f7b268cea817a236dfbe94da0505b4"
+  },
+  "en/tracked-video": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/tracked-video/",
+    "sha256": "5fe67169d3176b84fb9d0a7259dab76e50a937f054809ef2b5c1f824de5278ca",
+    "source": "0d145ea35b2b512cc572153ee3e93cab47d96d546e25078e21a9476650f72820"
+  },
+  "en/visible-dice": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/visible-dice/",
+    "sha256": "79f04494d683a668b14188d6763e268da49e1ab295b316f2bec62195ae34c23f",
+    "source": "b54476b1e80407f54f6f3239c036b468ffcb369de8190ce73e73aa5d83bba7cf"
+  },
+  "en/toaster-loading": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/case/toaster-loading/",
+    "sha256": "9cecfae8bb56751f19ea0154ac68c405a7635778266eda9641853a1f3ab4e55c",
+    "source": "ef1965029f6c74c5db1a6716ba76909980cf14044a0de75eb1da9624d2dbbba6"
+  },
+  "en/robots": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/robots/",
+    "sha256": "dd7504bf91d0fad35cdbcb222035666eb53f38eb9bbd5dffe3c8b0db1fb3def4",
+    "source": "f9781aa9e770fb6e78ad6b801ed5000a5b9391a983feeb06917ad52adf3bae71"
+  },
+  "en/index": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/",
+    "sha256": "8a13be78c84945565e1165f3a55ad4f7a227d07276a2a4b55aa31372a8cfa98f",
+    "source": "b14dbd714e04c89e55addb150eed31de2f01e9544272a475bdbb4c337bdc6120"
+  },
+  "zh/shredder": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/shredder/",
+    "sha256": "f04fddd83b5a39ac47b35e2d95c39da146c7bcebca47ae6649fc01e6f11ae02b",
+    "source": "1017f97570bf26610b8206443390b776d2c77949d34566d42ee24afa5f29df82"
+  },
+  "zh/movie": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/movie/",
+    "sha256": "348abd174b5054afdc68b6426cc50fc98afcadee8a013e1037ad6680dbc77431",
+    "source": "0b09a8d27c0458aafebc89c15044790be2e9805a038a2aac163d71a8dca1a48a"
+  },
+  "zh/dice": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/dice/",
+    "sha256": "3baadd669cd53fb7b2639aaea7d1c5c0d3a69fbf16ff95aea990e97e7ac78736",
+    "source": "5774aeb4ab91f675a139d0ab163cee34fb24cbbfa20d800628956a4fa725aec8"
+  },
+  "zh/keyboard": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/keyboard/",
+    "sha256": "d65105245cd2440fecbe2b87d668325fe20898fc9b471f8f00f7d0c79881d9b4",
+    "source": "19fee8de22fe7d7b3ee419fe8f0397c1cbd26151b597cc8fe0db64e36ed5a4f0"
+  },
+  "zh/zhihu-poem": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/zhihu-poem/",
+    "sha256": "5d8d28d8fdefbef3569f9b54ad6497d9db20738aa1ee97d1e5d9e945081ae03e",
+    "source": "b71819dc16454757e3a4f4f0214305160fbeeb5425fe1a1d78581a1afa859707"
+  },
+  "zh/zhihu-miss": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/zhihu-miss/",
+    "sha256": "24f54c659ca6495df234ea319ce0b8dc1ca252a50f13781ab543f852cbc42bde",
+    "source": "58b2b61a057c13cf6e477d7daaf6c1e649070a3439bafb3491769e773b049619"
+  },
+  "zh/four-photos": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/four-photos/",
+    "sha256": "f2ccc961f56678dbead571798e746d16fdc85af26716ea249c5771c203311203",
+    "source": "6cfbc6f321c00610e7034d9557bf5654665e881c1fa3f37653d78b08f8416dee"
+  },
+  "zh/lecco": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/lecco/",
+    "sha256": "18bbdf8e9dfb5729c01e50633ead38a50b207fedca070c359d106d673ce6dde7",
+    "source": "c2ec4bc8e213f404bdc4544d55be66d633a856261c08d6b120398ef779f42e7a"
+  },
+  "zh/eye": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/eye/",
+    "sha256": "bcda5edb3868c60f4a09e6ad44c7f752e56a587783be168f74a3e54ab049b5d1",
+    "source": "335fa487f8bf85ed025a85f9f5a498c41f42e2fa44da8c8734d73815225c62e3"
+  },
+  "zh/zhihu-keyboard": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/zhihu-keyboard/",
+    "sha256": "996eed3c83777c1a088b9dcb1cdaa5e78f1c763145e741f46c9fb43577f37f61",
+    "source": "7a3c933405402d724a6291aa30bd82cfdbf0eb622bf3822a0a621d23bee13591"
+  },
+  "zh/arm-race": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/arm-race/",
+    "sha256": "c4150ff88a8eaf8340843aeaa0c069ea0969c196699c88d2e997869d0abd3d6c",
+    "source": "849ae045c0c7402a178cc8e4064b75339795a92f2a1233e1a669df9030bd9937"
+  },
+  "zh/cup-video": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/cup-video/",
+    "sha256": "bc417bec3897e52f3ea9e142071ecc2378f92f02123494756864ad481603a200",
+    "source": "81c1b7c0d49b8f5a3f863a10c728c46fd019959874f75448538a5af109e1f9fc"
+  },
+  "zh/apple-transfer": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/apple-transfer/",
+    "sha256": "055f5f00afb580a5bdfa64ce81f44c874f990b092dfc492b8d2ea1f5c89967de",
+    "source": "3f5441b89afb5cbdb8cd2951dad85043a3f1552a557282926162f0ee9c04423c"
+  },
+  "zh/pen": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/pen/",
+    "sha256": "18d904321d3f767b7c623ee49ae9a8e80a52563ba85be65ed2e0a954fba372a2",
+    "source": "83aa9895939526cddf815b7d8ab89209b6a84ec930921fbaf48c091db81ed6ab"
+  },
+  "zh/zhihu-pen": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/zhihu-pen/",
+    "sha256": "1b67dc4c39abd3b8ae8120190ddec450d7d7d2c12ace1cb1925ecae0178a35c6",
+    "source": "42bf473eb8efa1a0fcdade9aa89f9284ae76977b6a42bbb3f8dd91f19c6fc7f9"
+  },
+  "zh/torn-paper": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/torn-paper/",
+    "sha256": "897f760f65b91cb4ce7f9b00250e028a170c0709e94dc059529e62fa41e818ad",
+    "source": "d0794c8c6da89579155ac20bf8acaf33f97e2c8d4329387bfa839abc24313b46"
+  },
+  "zh/poetry-clip": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/poetry-clip/",
+    "sha256": "c3dec266e4c67e938e0dd7a68ee01a357231c8b828d5f5b4baaa1803a81d9725",
+    "source": "337613e4fccc6a0226bfc8320f6f33ae7fed8aa89a8f8c8f93912d889236a7ec"
+  },
+  "zh/poem": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/poem/",
+    "sha256": "1624e04ce12e51ec5ed6f51b544dea22563c2aebe694ab01481c84fcc74239ab",
+    "source": "bd71a74da84a5e1e5c97b79606198d200ca5b8112b79a97977b52a212b454d57"
+  },
+  "zh/meter": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/meter/",
+    "sha256": "37bf213e1e3fa00258b63d5121bf3ed595164358fb3132d3f848f02ee2baa06b",
+    "source": "d6c31aba80c96977fa3ca18fae518902da748af590ce7f974ef1abe083d8b2f1"
+  },
+  "zh/white-paper": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/white-paper/",
+    "sha256": "9d69672db648ae44249b51bde8ec1d98a385d5005f9e9c611ffa2359efab5fea",
+    "source": "e76a38ff6ddc2eb5b67f8835956fbdd010807093b27242ddb4581cc53b249770"
+  },
+  "zh/location": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/location/",
+    "sha256": "d8facf9ee9beb1834903b885403cb539ac8db5a1e6759c151d8979358658337e",
+    "source": "763dc89e4ef475e97d1680dafeac755e9bc8c19f0ea12d33d2e7c902a239eceb"
+  },
+  "zh/typing": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/typing/",
+    "sha256": "56d37efbb3988c1975f86c9447b7c6ec0add1b37eeeda574182b8d2db2c4ecdd",
+    "source": "4b15dca9f0145a89572556467a0af94bf1e3377a772066b4f0eb220eb38aba3f"
+  },
+  "zh/soundscape": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/soundscape/",
+    "sha256": "368f50bcc018fefeb70c9d48fa6cfcbd2a396ca06c5927bff9f63d57d933aebd",
+    "source": "d78f389f9a99fe637b4f32a6aab6281d39ec283210a5072a97265612f579bfa6"
+  },
+  "zh/zip-tie": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/zip-tie/",
+    "sha256": "1fb2d0d81a5b9199a0fec5d5c7f1801c67cb53aa2594c9a8d0562a2d14f8c353",
+    "source": "254b1d92fce224cf19ab4bd4dcc154c9f273f9b9255c53228aa4bf36b0bdfaa7"
+  },
+  "zh/skydive": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/skydive/",
+    "sha256": "573e2034500b3b658a37a5abad61ca90e603d3357658485b58727c4795b66b23",
+    "source": "6aa76ade15e82f18a25d1471b0b7a8fff261166521e3f94d2f81b9099f92f560"
+  },
+  "zh/gift-box": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/gift-box/",
+    "sha256": "a6a6799d3a54b99a7bcc07e84c985583b8b8316029c1623cc50aca80b1a502a6",
+    "source": "df60352b16c5de13bfac2b811d60780738ed1db2908e117c388278d3964683a0"
+  },
+  "zh/robotics": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/robotics/",
+    "sha256": "53396510b384e8f12a4f8cf933796a11d55f8a7043f94f0ce2ed82e6e6af94bd",
+    "source": "50f6e90b325ce735e7774ef6e647f0edfb2a80dcdfc940b9b1a2c34ad143cebf"
+  },
+  "zh/go2": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/go2/",
+    "sha256": "5297690d87c1b9a523b9a8894dad9555c3e43d91c57e5c7d25999a734057f1cd",
+    "source": "4b1abc8a466b9e1a7061b352563aad5603452cee0cc79ea12558d34cfafa2fb1"
+  },
+  "zh/brackets": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/brackets/",
+    "sha256": "a5d7f575239b830145eb0898470d4b91929fc2a6a596be32925cfe64c46e7ea7",
+    "source": "eb90bca94245043461d3cb8867e5cc59587f37fc17d3e80ca5487ad7e2949fef"
+  },
+  "zh/navigation": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/navigation/",
+    "sha256": "23dc618ca47e072cf5abc5a1fa0a1d22f3c038d003e0c40bb9f14bb8389b817d",
+    "source": "83404a0adc25fb523dd496af0010673719819dd929f13e4e22ebe7f46e93f5e8"
+  },
+  "zh/tracked-video": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/tracked-video/",
+    "sha256": "08fcb51f0e5f231274018da422a17f32eb126de44fe836776e6c37aadd6f51a2",
+    "source": "ab1e5c2560cc3365f4d68208c9304f7aa12b00f11d6e1233eaa871092c46de29"
+  },
+  "zh/visible-dice": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/visible-dice/",
+    "sha256": "29582ae20764a651b397ddc0fdd2602fede6d27dbcda981cf06ee18bd70e51b3",
+    "source": "283239f67ab3a33c7d06c3f9b48736d8de1a0d7d45c7a95f2eac94d9ca2fac64"
+  },
+  "zh/toaster-loading": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/case/toaster-loading/",
+    "sha256": "4f1012fa534ea73b68dc15bf6cbb320e5d7254f81154cb8286fc1e970459f1fb",
+    "source": "3ab4bff56e9f49b49017d33925387ded05a78f46b0c596a419bc8bcf205a528f"
+  },
+  "zh/robots": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/robots/",
+    "sha256": "1a50106bd3ab88b12451e081e9510c57f3d673df5b32b0bd1b704db4d9155fb9",
+    "source": "73a2d6612adbdf82325f6927c88b684885e619793b4ba3c9c38f006f70c89ce3"
+  },
+  "zh/index": {
+    "href": "https://cyanseek.github.io/awesome-ai-in-the-wild/zh/",
+    "sha256": "38c4808050314850f58018143a82c5d56de310d9653a41956b8452d02bbee078",
+    "source": "1017f97570bf26610b8206443390b776d2c77949d34566d42ee24afa5f29df82"
+  }
+}

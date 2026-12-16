@@ -7,6 +7,7 @@ A real object, sound, photograph, scene or robot must be part of the input. A re
 ## Evidence
 
 - **Demo** covers a published example. Attribute the result to its creator.
+- **Self-report** means that a poster described a result without sufficient raw evidence. Link the traceable record and spell out what is missing.
 - **Mixed results** pairs a claim with a miss, a retest or a relevant limitation. Follow-up conditions may differ.
 - **Study** links a documented experiment or field report.
 - **Benchmark** links a scored task suite. Keep units, trial counts, dates and model versions visible.
@@ -25,6 +26,16 @@ python -m http.server 8000 --directory docs
 ~~~
 
 Check both `/` and `/zh/` on localhost. Submit the source changes and generated pages together. The catalogue links to third parties. This project does not license their footage.
+
+### Optional link previews
+
+The maintainer can regenerate the 1200 × 630 summary cards using Node.js, Chrome and a font with Chinese glyphs. Run the commands below from the checkout. The script renders only the catalogue text, checks the QR code in each image, and writes a manifest of source and image hashes. It does not load external footage. A case works without a preview. When its text changes, the build omits the older image until it has been regenerated.
+
+~~~sh
+npm install --no-save --package-lock=false --ignore-scripts playwright-core@1.66.0 qrcode@1.5.4 pngjs@7.0.0 jsqr@1.4.0
+node tools/cards.cjs
+python tools/build.py
+~~~
 
 ## 中文投稿
 

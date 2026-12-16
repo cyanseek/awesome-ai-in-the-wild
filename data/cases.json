@@ -5,18 +5,22 @@
       "GPT-6.3 Astra"
     ],
     "category": "image",
-    "kind": "demo",
-    "input": "Four shredded documents. One scan.",
-    "result": "Thijs says Astra put all four back together in **20 minutes**. He never told it how many documents went into the shredder.",
+    "kind": "mixed",
+    "input": "Four documents went through a shredder.",
+    "result": "Thijs reports **all four in 20 minutes**, without giving a page count. Both sides appear in the demo. Another tester saw mismatched text on different paper and didn’t name the model.",
     "creator": "@thijs",
     "source": "https://x.com/thijs/status/2132926162313920640",
     "more": {
       "Context": "https://runtimewire.com/article/gpt-6-3-astra-shredded-documents",
-      "中文": "https://www.ithome.com/1/042/665.htm"
+      "中文": "https://www.ithome.com/1/042/665.htm",
+      "Footage notes": "https://fstoppers.com/artificial-intelligence/stanford-student-says-ai-model-rebuilt-shredded-photo-and-three-documents-20-906019",
+      "Shredder": "https://x.com/thijs/status/2132945718017232942",
+      "Separate test": "https://x.com/hardiksd/status/2132934369367269654",
+      "Close-ups": "https://x.com/hardiksd/status/2132939367463457262"
     },
     "zh": {
-      "input": "四份文件过了碎纸机，只留下一张俯拍图。",
-      "result": "作者没说碎了几份。按他的记录，Astra 用 **20 分钟**把四份都拼了回来。"
+      "input": "四份文件，被碎纸机打成了碎片。",
+      "result": "作者没说碎了几份。他称 **20 分钟拼回四份**，演示可见纸片正反面。另一人换了纸，复原的字对不上，未注明型号。"
     }
   },
   {
@@ -54,7 +58,8 @@
       "TVBS": "https://news.tvbs.com.tw/life/4065744",
       "YouTube": "https://www.youtube.com/watch?v=3e472gERkqY",
       "Reveal": "https://www.bilibili.com/video/BV1WVUFz5Ey7/?t=45",
-      "Another miss": "https://www.bilibili.com/video/BV1eEUAzqEMJ/?t=22"
+      "Another miss": "https://www.bilibili.com/video/BV1eEUAzqEMJ/?t=22",
+      "Zhihu comment": "https://www.zhihu.com/question/2115698343007593278/answer/2116109643785180154#comment-11636807334"
     },
     "zh": {
       "input": "摇完骰盅，里面是几点？",
@@ -66,20 +71,64 @@
     "category": "audio",
     "kind": "mixed",
     "models": [
-      "GPT-6.3 Astra"
+      "GPT-6.3 Astra",
+      "Claude Fable"
     ],
     "creator": "@op7418",
     "source": "https://x.com/op7418/status/2132000510773432730",
     "input": "Just a typing recording?",
-    "result": "The author reported a match on Chinese text. **Two friends couldn’t repeat it** on the same audio. A later attempt got fragments. Other clues weren’t ruled out.",
+    "result": "The author reported a match, but **two friends couldn’t repeat it** on the same audio. After a prompt change, Fable and Astra got fragments. Fable’s version is unknown. Other clues weren’t ruled out.",
     "more": {
       "Correction": "https://x.com/op7418/status/2132026916198871121",
       "Follow-up": "https://x.com/op7418/status/2132057296339616066",
-      "Checks": "https://x.com/op7418/status/2132044620922278186"
+      "Checks": "https://x.com/op7418/status/2132044620922278186",
+      "Zhihu thread": "https://www.zhihu.com/question/2115855807636160853"
     },
     "zh": {
       "input": "只听键盘声，能猜出输入的中文吗？",
-      "result": "作者说第一次猜中了。**两位朋友用同一段录音都没复现**，后来只猜中部分文字。首次测试没有排除其他线索。"
+      "result": "作者称第一次猜中了。**两位朋友用同一录音都没复现**。改提示后，Fable 和 Astra 都只答对部分文字。Fable 版本未披露，首次测试未排除其他线索。"
+    }
+  },
+  {
+    "id": "zhihu-poem",
+    "category": "audio",
+    "kind": "report",
+    "models": [
+      "GPT-6.3 Astra",
+      "GLM 5.4 Max"
+    ],
+    "creator": "知乎用户",
+    "source": "https://www.zhihu.com/question/2115855807636160853/answer/2116114462168069257",
+    "input": "Two models heard the same 23 seconds of typing.",
+    "result": "The author says **Astra got the poem**. On another computer, GLM 5.4 Max still missed it after 47 minutes. A later DeepSeek run cited public discussion, so it wasn’t a blind test.",
+    "more": {
+      "Author’s recording": "https://github.com/menzi11/my-keyboard-snitched",
+      "Different recording": "https://www.zhihu.com/question/2115855807636160853/answer/2116341137623495608",
+      "Everyday text": "https://www.zhihu.com/question/2115855807636160853/answer/2116229479559328902"
+    },
+    "zh": {
+      "input": "同一段 23 秒的键盘声，换个模型还能猜中吗？",
+      "result": "知乎答主称，**Astra 猜出了古诗**。同一段录音换台电脑交给 GLM 5.4 Max，47 分钟没猜中。后来 DeepSeek 引用了网上的分析，这一轮不能算盲测。"
+    }
+  },
+  {
+    "id": "zhihu-miss",
+    "category": "audio",
+    "kind": "report",
+    "models": [
+      "GPT-6.3 Astra Ultra"
+    ],
+    "creator": "知乎答主",
+    "source": "https://www.zhihu.com/question/2115855807636160853/answer/2116341137623495608",
+    "input": "What if the text isn’t a familiar poem?",
+    "result": "A second Zhihu contributor tried **a different recording**. Even in Ultra mode, the model got the character count wrong. The account comes from a public excerpt.",
+    "more": {
+      "Answer excerpt": "https://isaidumber.today/zh/model/gpt/version/gpt6-3astra#:~:text=字数都猜错了",
+      "Poem report": "https://www.zhihu.com/question/2115855807636160853/answer/2116114462168069257"
+    },
+    "zh": {
+      "input": "换段内容，还能听出来吗？",
+      "result": "另一位知乎答主用了**自己的录音**，内容与《静夜思》无关。开到 Ultra，连字数都没猜对。依据公开摘录，两人用的录音不同。"
     }
   },
   {
@@ -129,18 +178,39 @@
     ],
     "category": "video",
     "kind": "mixed",
-    "input": "Can Astra read a reflection in an eye?",
-    "result": "The author used large letters, with his laptop and face in view. He later reported **0–20% confidence** for whole words in smaller type. That’s confidence, not accuracy.",
+    "input": "What can Astra read in an eye reflection?",
+    "result": "The laptop and the author’s face were in frame. He reports **0–20% confidence** for whole words in the demo. A later photo shows smaller text. No accuracy figure was given.",
     "creator": "@DoctorYev",
     "source": "https://x.com/DoctorYev/status/2132540568379220366",
     "more": {
-      "Smaller text": "https://x.com/DoctorYev/status/2132884162206220649",
       "Setup": "https://x.com/DoctorYev/status/2132564544778305811",
-      "中文": "https://www.bilibili.com/video/BV1hYUuzHE8C/"
+      "Repost": "https://www.bilibili.com/video/BV1hYUuzHE8C/",
+      "Follow-up": "https://x.com/DoctorYev/status/2132884162206220649"
     },
     "zh": {
-      "input": "眼睛里的倒影，能读到多小的字？",
-      "result": "原片用了大字，脸和电脑都在镜头里。换成小字后，作者报告整词**置信度为 0–20%**，没有报告正确率。"
+      "input": "眼睛里的倒影，能读出多少字？",
+      "result": "原片里脸和电脑都在镜头中。作者称，演示中整词**置信度为 0–20%**。后来另发了小字号照片，未公布正确率。"
+    }
+  },
+  {
+    "id": "zhihu-keyboard",
+    "category": "audio",
+    "kind": "report",
+    "models": [
+      "GPT-6.3 Astra Ultra"
+    ],
+    "creator": "知乎提问者",
+    "source": "https://www.zhihu.com/question/2115855807636160853",
+    "input": "A typing test across three devices",
+    "result": "The archived Zhihu question reports a match in **about 10 minutes**. The poster found familiar poetry easier. The recording, answers and number of trials remain unverified.",
+    "more": {
+      "Question archive": "https://52tool.net/zhihu/detail/447",
+      "Poem report": "https://www.zhihu.com/question/2115855807636160853/answer/2116114462168069257",
+      "Different recording": "https://www.zhihu.com/question/2115855807636160853/answer/2116341137623495608"
+    },
+    "zh": {
+      "input": "知乎网友把打字、录音和推理分给三台设备",
+      "result": "热榜存档中的提问者称，**约 10 分钟**猜中了输入内容，常见古诗更容易猜中。未核到原始录音、完整作答与试次。"
     }
   },
   {
@@ -164,6 +234,50 @@
     }
   },
   {
+    "id": "cup-video",
+    "category": "video",
+    "kind": "benchmark",
+    "models": [
+      "GPT-6.3 Astra",
+      "GPT-6 Astra"
+    ],
+    "creator": "Agnify",
+    "source": "https://blog.agnify.ai/gpt-6-3-astra-grounded-video-qa/#where-it-loses-a-choice-it-leaves-open",
+    "input": "Which glass is the tallest?",
+    "result": "Astra 6.3 marked **all three**. The earlier GPT-6 Astra singled out the tall glass. Tracking scores for this example were 0.56 and 0.98 respectively.",
+    "more": {
+      "Results": "https://blog.agnify.ai/gpt-6-3-astra-grounded-video-qa/#results"
+    },
+    "zh": {
+      "input": "哪只杯子最高？",
+      "result": "GPT-6.3 Astra 把**三个杯子都框了**，前一代 GPT-6 Astra 只框出高脚杯。这一题的跟踪得分分别为 0.56 和 0.98。"
+    }
+  },
+  {
+    "id": "apple-transfer",
+    "category": "robot",
+    "kind": "benchmark",
+    "models": [
+      "Claude Opus 5.5",
+      "GPT-6.3 Astra",
+      "Claude Fable 5.2",
+      "Gemini 4 Neon"
+    ],
+    "creator": "Current Robotics",
+    "source": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/mobile-bimanual/apple-transfer/CD-4240725bf780.mp4",
+    "input": "Move the apple to its destination",
+    "result": "Claude Opus 5.5 completed **5/5 goals**. Astra, Fable and Neon each completed 2/5. A mobile goal can include more than one attempt.",
+    "more": {
+      "Astra miss": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/mobile-bimanual/apple-transfer/CD-da3c5dda0c1d.mp4",
+      "Compare": "https://cyanseek.github.io/awesome-ai-in-the-wild/robots/?models=0,1,2,4#apple-transfer",
+      "Manifest": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/manifest.csv"
+    },
+    "zh": {
+      "input": "搬苹果到指定地点，谁做完了？",
+      "result": "Claude Opus 5.5 完成 **5/5 个目标**，Astra、Fable 和 Neon 都是 2/5。移动任务的一个目标可能包括多次尝试。"
+    }
+  },
+  {
     "id": "pen",
     "models": [
       "GPT-6.3 Astra"
@@ -171,16 +285,55 @@
     "category": "video",
     "kind": "mixed",
     "input": "A moving pen with the tip out of frame",
-    "result": "One author got “Hello World” down to the capital letters. TVBS wrote “We are TVBS” and got “I LOVE YOU”.",
+    "result": "Kai says Astra matched “Hello World” down to the capitals. TVBS wrote “We are TVBS” and got **“I LOVE YOU”**.",
     "creator": "@hqmank",
     "source": "https://x.com/hqmank/status/2131982229488492833",
     "more": {
       "TVBS": "https://news.tvbs.com.tw/life/4065744",
-      "中文": "https://x.com/_wangbooth/status/2131750398017012027"
+      "Another test": "https://x.com/_wangbooth/status/2131750398017012027"
     },
     "zh": {
       "input": "只拍半截笔杆，纸上写了什么？",
-      "result": "一位作者连 Hello World 的大小写都猜对了。TVBS 写下 We are TVBS，模型答 I LOVE YOU。"
+      "result": "Kai 称，连 Hello World 的大小写都猜对了。TVBS 写下 We are TVBS，模型却答**「I LOVE YOU」**。"
+    }
+  },
+  {
+    "id": "zhihu-pen",
+    "category": "video",
+    "kind": "report",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "creator": "知乎答主",
+    "source": "https://www.zhihu.com/question/2115698343007593278/answer/2115961480625628257",
+    "input": "The entire line stayed below the frame.",
+    "result": "The tip was out of sight, but the shaft moved and the recording had sound. A Zhihu contributor reports that Astra got **“Do not study hard”** right. Based on a public excerpt.",
+    "more": {
+      "Answer excerpt": "https://isaidumber.today/zh/model/gpt/version/gpt6-3astra#:~:text=笔尖和写字的位置都在画面下沿之外",
+      "Another test": "https://x.com/hqmank/status/2131982229488492833"
+    },
+    "zh": {
+      "input": "笔尖和写下的字，全在画面外。",
+      "result": "视频里能看见笔杆在动，也能听到声音。按知乎回答的公开摘录，Astra 答对了整句 **“Do not study hard”**。"
+    }
+  },
+  {
+    "id": "torn-paper",
+    "category": "image",
+    "kind": "mixed",
+    "models": [
+      "Gemini 3"
+    ],
+    "creator": "Space Kangaroo",
+    "source": "https://www.youtube.com/watch?v=yyZWQ8q6l4M",
+    "input": "Four pieces, then six",
+    "result": "In a paper puzzle, Gemini read the **four-piece** sentence. A report describes two misses on another sentence in six pieces. Both the words and the puzzle changed.",
+    "more": {
+      "Report": "https://tech.supercarblondie.com/man-tests-if-gemini-3-ai-can-successfully-repair-torn-piece-of-paper-as-image-puzzle/"
+    },
+    "zh": {
+      "input": "四片拼对了，六片还能读出来吗？",
+      "result": "据演示报道，Gemini 读对了**四片**纸上的句子。另一句话被撕成六片，两次都没读对。句子和碎片数都变了。"
     }
   },
   {
@@ -213,14 +366,34 @@
     "creator": "马娟",
     "source": "https://linux.do/t/topic/3365373",
     "input": "A poem typed into a keyboard",
-    "result": "The author reports that Astra identified **Quiet Night Thought** from a recording. A reader reports a different poem was misidentified. Both used familiar texts.",
+    "result": "The author reports that Astra identified **Quiet Night Thought**. A reader reports a miss on another poem, without specifying the model.",
     "more": {
       "Another try": "https://linux.do/t/topic/3365373/9",
-      "Video": "https://www.bilibili.com/video/BV1FnC2ztE2V/"
+      "Another poem": "https://www.bilibili.com/video/BV1FnC2ztE2V/"
     },
     "zh": {
       "input": "听键声猜古诗，换一首还行吗？",
-      "result": "楼主说录音被认成了正确的**《静夜思》**。一位读者反馈，《定风波》被错认成了《水调歌头》。两次都用了熟悉的诗词。"
+      "result": "楼主说录音被正确认成了**《静夜思》**。一位读者说《定风波》被错认成《水调歌头》，该回复未指明型号。"
+    }
+  },
+  {
+    "id": "meter",
+    "category": "image",
+    "kind": "benchmark",
+    "models": [
+      "Gemini 4 Neon",
+      "GPT-6.3 Astra",
+      "Claude Fable 5.2",
+      "Claude Opus 5.5"
+    ],
+    "creator": "Roboflow",
+    "source": "https://playground.roboflow.com/evals/ocr",
+    "input": "Five hands on an old power meter",
+    "result": "Example 02 reads **99009**. Across the exact-value tasks on Dec 14, high effort scores were 83.5% for Neon, 79.6% for Astra, 77.4% for Fable and 69.6% for Opus. Individual meter predictions aren’t shown.",
+    "more": {},
+    "zh": {
+      "input": "看老电表上的五根指针，读数是多少？",
+      "result": "示例 02 的标准答案是 **99009**。12 月 14 日整组单值读取题中，high 档 Neon 83.5%、Astra 79.6%、Fable 77.4%、Opus 69.6%。该题未列各模型单独答案。"
     }
   },
   {
@@ -254,9 +427,9 @@
     "input": "Where were 50 photos taken?",
     "result": "GeoBench Photos scores distance. The Nov 23 snapshot lists **4,424** for Claude Fable 5.2 and **4,371** for Opus 5.5. Compare the same set of 50 photospheres.",
     "creator": "GeoBench",
-    "source": "https://geobench.org/",
+    "source": "https://atlas.village.dev/benchmarks/geobench-photos",
     "more": {
-      "Scores": "https://atlas.village.dev/benchmarks/geobench-photos",
+      "GeoBench": "https://geobench.org/",
       "More photos": "https://www.geoguessbench.com/"
     },
     "zh": {
@@ -272,7 +445,7 @@
     "category": "video",
     "kind": "mixed",
     "input": "A phone clip of someone typing",
-    "result": "Astra inferred words from a clip with hand movements and sound. It struggled with random characters. This test did not isolate audio.",
+    "result": "The creator reports that Astra recognized words using a clip with hand movements and sound. What the Fact reports poor results with random characters.",
     "creator": "TheReal4982",
     "source": "https://www.reddit.com/r/OpenAI/comments/1yj4jm9/",
     "more": {
@@ -282,7 +455,7 @@
     },
     "zh": {
       "input": "键盘没入镜，打了什么字？",
-      "result": "Astra 猜出了一些词，换成随机字符后效果明显变差。手机视频同时有手部动作和键声，没有单独测纯音频。"
+      "result": "原作者称识别出了单词。视频同时有手部动作和键声。另据 What the Fact 报道，换成随机字符后几乎没能识别。"
     }
   },
   {
@@ -293,13 +466,13 @@
     "category": "audio",
     "kind": "demo",
     "input": "56 seconds of sound",
-    "result": "The author put the original footage next to the scene Astra wrote code to reconstruct from audio alone.",
+    "result": "The author reports giving Astra just **56 seconds of sound**. The top shows the original footage. Below is the scene Astra reconstructed with code.",
     "creator": "@lawery_rolin",
     "source": "https://x.com/lawery_rolin/status/2131565952256930149",
     "more": {},
     "zh": {
       "input": "只听 56 秒，现场是什么样？",
-      "result": "作者将现场实拍与 Astra 听声音后写代码重建的画面并排放出，可以直接看它猜中了什么。"
+      "result": "作者称只给了 **56 秒的声音**。上方是现场实拍，下方是 Astra 听完后写代码重建的画面。"
     }
   },
   {
@@ -328,16 +501,16 @@
     "models": [
       "OpenAI Skydive"
     ],
-    "creator": "Tutor Intelligence",
+    "creator": "Josh Gruenstein",
     "source": "https://x.com/joshgruenstein/status/2132690652102037679",
     "input": "Can a voice command move a real robot?",
-    "result": "Tutor Intelligence reports a **first-try** success through a desktop control panel. One uncut clip, no repeat count or underlying model version.",
+    "result": "Josh Gruenstein of Tutor Intelligence reports **first-try** success through a desktop panel. He describes the video as uncut. No underlying model or repeat count is given.",
     "more": {
       "Product": "https://openai.com/index/meet-skydive/"
     },
     "zh": {
       "input": "对电脑说一句话，真机械臂能动手吗？",
-      "result": "Tutor Intelligence 称通过电脑控制界面**第一次就成功**了。公开了一段原速视频，未披露底层模型版本和多次测试结果。"
+      "result": "Tutor Intelligence 的 Josh Gruenstein 称，通过电脑控制界面**第一次就成功**。作者标注视频未剪辑，未说明底层模型和重复测试次数。"
     }
   },
   {
@@ -383,15 +556,15 @@
       "Claude Opus 4.6"
     ],
     "category": "robot",
-    "kind": "study",
+    "kind": "mixed",
     "input": "A robot dog’s view of an office",
-    "result": "Anthropic saw Claude use a crosshair to judge alignment on a physical Go2. See the physical Go2 section for the depth overlay test.",
+    "result": "Claude used a crosshair to adjust its heading on a physical Go2. In another run it misjudged a bin’s position and dragged it **about two meters** before the team stopped it.",
     "creator": "Anthropic",
     "source": "https://www.anthropic.com/research/claude-plays-robotics",
     "more": {},
     "zh": {
       "input": "机器狗视角下的办公室",
-      "result": "Anthropic 在实体 Go2 上观察到，Claude 会借画面中央的准星判断是否对齐。原文还记录了深度图实验。"
+      "result": "Claude 看着准星修正了机器狗的朝向。另一次它误判垃圾桶的位置，撞上后拖着走了**约两米**，研究人员叫停。"
     }
   },
   {
@@ -399,16 +572,17 @@
     "category": "robot",
     "kind": "study",
     "models": [
+      "Gemini Robotics ER",
       "Gemini Robotics 2.5"
     ],
     "creator": "Google DeepMind",
     "source": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
     "input": "Pick the right bracket for the next car",
-    "result": "Google reports **96%** success in a factory pilot sorting brackets for assembly. The report gives no trial count for that figure.",
+    "result": "Google reports **96%** success picking and packing automotive parts in a factory pilot. ER tracked the workflow and Robotics 2.5 controlled the arms. Trial count undisclosed.",
     "more": {},
     "zh": {
       "input": "下一辆车要装哪种支架？",
-      "result": "Google 称，机器人在工厂试点里按装配顺序分拣支架，成功率为 **96%**。原文未给出该数字对应的试次。"
+      "result": "Google 称，工厂试点拣放汽车零件的成功率为 **96%**，未公布试次。ER 跟踪工序，Robotics 2.5 控制机械臂。按序放支架是其中的示例。"
     }
   },
   {
@@ -427,6 +601,72 @@
     "zh": {
       "input": "允许走动观察，模型能找到哪里？",
       "result": "Claude Opus 4.8 在竞赛定位子集平均得 **4,352.4** 分。每题最多操作 40 步，和单张静态图的条件不同。"
+    }
+  },
+  {
+    "id": "tracked-video",
+    "category": "video",
+    "kind": "benchmark",
+    "models": [
+      "GPT-6.3 Astra",
+      "Gemini 4 Neon",
+      "Claude Opus 5.5"
+    ],
+    "creator": "Agnify",
+    "source": "https://blog.agnify.ai/gpt-6-3-astra-grounded-video-qa/#results",
+    "input": "Can it follow the right object?",
+    "result": "On the same **300 questions**, target selection was 97.3% for Astra, 96.0% for Neon and 92.7% for Opus. Joint detection and tracking scores were 0.6229, 0.6216 and 0.5944. The top two overlap within uncertainty.",
+    "more": {},
+    "zh": {
+      "input": "选对了物体，能一直跟住吗？",
+      "result": "同一批 **300 题**，Astra、Neon、Opus 选对物体的比例为 97.3%、96.0%、92.7%。检测与跟踪联合得分为 0.6229、0.6216、0.5944，前两者差异落在误差范围内。"
+    }
+  },
+  {
+    "id": "visible-dice",
+    "category": "image",
+    "kind": "benchmark",
+    "models": [
+      "GPT-6.3 Astra",
+      "Gemini 4 Neon",
+      "Claude Fable 5.2",
+      "Claude Opus 5.5"
+    ],
+    "creator": "Roboflow",
+    "source": "https://playground.roboflow.com/evals/object-detection",
+    "input": "Spot the dice on a crowded table",
+    "result": "The dice are visible. Across **600 images**, the Dec 14 high-effort detection scores (mAP@50) were Astra 75.7%, Neon 71.2%, Fable 68.2% and Opus 60.1%. The dice photo is one example.",
+    "more": {
+      "Dice clip": "https://x.com/skalskip92/status/2132908982918385708",
+      "Method": "https://x.com/skalskip92/status/2132908965663261163"
+    },
+    "zh": {
+      "input": "一桌露在外面的骰子，能圈出多少？",
+      "result": "这次骰子全都看得见。12 月 14 日 **600 张图**的 high 档检测得分 mAP@50 为 Astra 75.7%、Neon 71.2%、Fable 68.2%、Opus 60.1%。骰子只是其中一张。"
+    }
+  },
+  {
+    "id": "toaster-loading",
+    "category": "robot",
+    "kind": "benchmark",
+    "models": [
+      "GPT-6.3 Astra",
+      "Gemini 4 Neon",
+      "Claude Fable 5.2",
+      "Claude Opus 5.5"
+    ],
+    "creator": "Current Robotics",
+    "source": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/fixed-base-bimanual/toaster-loading/CD-b76e82510bc1.mp4",
+    "input": "Put bread in a toaster",
+    "result": "Astra finished **4/5** trials and Neon finished **2/10**. Fable and Opus each finished 0/10. These are full completions on fixed arms.",
+    "more": {
+      "Astra miss": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/recordings/gpt-6.3-astra/fixed-base-bimanual/toaster-loading/CD-e0992bb1e7b7.mp4",
+      "Compare": "https://cyanseek.github.io/awesome-ai-in-the-wild/robots/?models=0,1,2,4#toaster-loading",
+      "Manifest": "https://huggingface.co/datasets/JeffChen2001/currentdojo-recordings/blob/1e334f65838229c17a60f77f70b83b1a4345b259/manifest.csv"
+    },
+    "zh": {
+      "input": "把面包放进烤面包机",
+      "result": "固定双臂完整完成任务，Astra 是 **4/5**，Neon 是 **2/10**，Fable 和 Opus 都是 0/10。各模型试次不同。"
     }
   }
 ]

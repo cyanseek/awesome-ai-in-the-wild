@@ -9,7 +9,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("query", nargs="*", help="words that must all occur (English or Chinese)")
     parser.add_argument("--model", default="", help="case-insensitive part of a model or product name")
-    parser.add_argument("--kind", choices=("demo", "mixed", "benchmark", "study"))
+    parser.add_argument("--kind", choices=("demo", "mixed", "benchmark", "study", "report"))
     parser.add_argument("--category", choices=("audio", "video", "image", "robot"))
     parser.add_argument("--json", action="store_true")
     parser.add_argument("--zh", action="store_true", help="display Chinese summaries")

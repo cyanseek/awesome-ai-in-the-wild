@@ -17,11 +17,17 @@ TITLE = "Awesome AI in the Wild"
 UPDATED = "2026-12-16"
 SOURCE = (ROOT / "data/cases.json").read_text(encoding="utf8")
 DATA = json.loads(SOURCE)
-KINDS = {"demo": ("Demo", "作者演示"), "mixed": ("Mixed results", "有反例"),
+MANIFEST = json.loads((DOCS / "share/manifest.json").read_text(encoding="utf8"))
+KINDS = {"report": ("Self-report","用户自述"), "demo": ("Demo", "作者演示"), "mixed": ("Mixed results", "有反例"),
          "study": ("Study", "研究记录"), "benchmark": ("Benchmark", "多题评测")}
 CATEGORIES = {"image": ("Image", "图像"), "video": ("Video", "视频"),
               "audio": ("Audio", "声音"), "robot": ("Robots", "机器人")}
-ZH_LABELS = {"Full video":"完整视频","Photo 4":"第 4 张","Opening":"开场","Setup":"拍摄条件","Reveal":"揭晓","Another miss":"再看一次失误","Another try":"读者反例",
+ZH_LABELS = {"Poem report":"猜中古诗的回答","Different recording":"另一段录音","Zhihu thread":"知乎讨论",
+    "Author’s recording":"作者公开录音","Everyday text":"日常文字","Answer excerpt":"回答摘录","Zhihu comment":"知乎评论中的失误",
+    "Question archive":"题目存档","Independent retest":"另一组尝试","Report":"结果报道","Results":"整套得分",
+    "Separate test":"他人失误","Close-ups":"补近照","Dice clip":"骰子演示","Astra miss":"Astra 未完成","Compare":"逐项对照","Manifest":"计分清单",
+    "Footage notes":"画面分析","Repost":"中文转载","Shredder":"碎纸机型号","Another test":"另一则中文实测","Another poem":"另一首诗",
+    "Full video":"完整视频","Photo 4":"第 4 张","Opening":"开场","Setup":"拍摄条件","Reveal":"揭晓","Another miss":"再看一次失误","Another try":"读者反例",
     "More photos":"更多照片","Conditions":"作者置顶","Scores":"成绩","Method":"方法","Checks":"排查记录",
     "Product":"产品介绍","Correction":"作者更正","Follow-up":"后续","Context":"报道","Smaller text":"换小字",
     "Video":"视频","Code":"代码","中文":"中文报道"}
@@ -64,7 +70,8 @@ def rich(s):
 
 
 def origin(x):
-    return {"x.com":"X", "www.bilibili.com":"Bilibili", "www.reddit.com":"Reddit"}.get(urlsplit(x["source"]).hostname,"")
+    return {"x.com":"X", "www.bilibili.com":"Bilibili", "www.reddit.com":"Reddit",
+            "www.zhihu.com":"Zhihu","huggingface.co":"Hugging Face","www.youtube.com":"YouTube"}.get(urlsplit(x["source"]).hostname,"")
 
 
 def tag(x):
@@ -76,12 +83,28 @@ def data_html(obj):
     return json.dumps(obj,ensure_ascii=False,separators=(",",":")).replace("<",r"\u003c")
 
 
+def preview(zh,code):
+    key = ("zh/" if zh else "en/")+code
+    meta = MANIFEST.get(key)
+    if not meta:
+        return None
+    if code != "robots":
+        x = DATA[0] if code=="index" else next(c for c in DATA if c["id"]==code)
+        s = x["zh"] if zh else x
+        data = "\n".join((s["input"],s["result"]," · ".join(x["models"]),x["creator"]))
+        if hashlib.sha256(data.encode("utf8")).hexdigest()!=meta["source"]:
+            return None
+    file = "share/"+key+".png"
+    assert hashlib.sha256((DOCS/file).read_bytes()).hexdigest()==meta["sha256"]
+    return file+"?v="+meta["sha256"][:9]
+
+
 def case_path(x):
     return "case/" + x["id"] + "/"
 
 
 def row_links(x,zh):
-    return [(ZH_LABELS.get(k,k) if zh else k,v) for k,v in x["more"].items()]
+    return [(ZH_LABELS.get(k,k) if zh else k,v.replace(URL+"robots/",URL+"zh/robots/") if zh else v) for k,v in x["more"].items()]
 
 
 def generate(zh):
@@ -104,16 +127,22 @@ def generate(zh):
         action = tr("See the test","看实测")
         if site in ["X","Bilibili","Reddit"]:
             action = tr("Open on ","看原帖 · ") + tr(site,"B 站" if site=="Bilibili" else site)
+        elif site=="Zhihu":
+            action=tr("Read on Zhihu","看知乎原文")
+        elif site in ("Hugging Face","YouTube"):
+            action=tr("Watch clip","看录像")
         cls = "story" + (" lead" if lead else "") + (" solo" if single else "")
         hero = '<div class="cover" aria-hidden="true"></div>' if lead else ""
         head = "h1" if single else "h2"
         code = x["id"]
+        picture = preview(zh,code) if single else None
+        extra = f'<a class="save" href="{"../../../" if zh else "../../"}{picture}" download="{code}.png">{tr("Save card","保存结果卡")} ↓</a>' if picture else ""
         return f'''<article id="{code}" class="{cls}" data-cat="{cat}" data-kind="{kind}" data-model="{e(model.lower())}" data-q="{e(tag(x))}">
 {hero}<div class="body"><div class="byline"><span class="category"><svg aria-hidden="true"><use href="#i-{cat}"/></svg>{CATEGORIES[cat][zh]}</span><span class="flag {kind}">{KINDS[kind][zh]}</span></div>
 <{head}><a href="{link}">{e(s["input"])}</a></{head}>
 <div class="model">{e(model)}</div>
 <p>{rich(s["result"])}</p>
-<div class="links"><a class="primary" href="{e(x["source"])}">{action} <span>↗</span></a>
+<div class="links"><a class="primary" href="{e(x["source"])}">{action} <span>↗</span></a>{extra}
 <a class="perma" href="{link}" title="{tr('Link to this result','这条结果的独立链接')}" aria-label="{tr('Share','分享')} {e(s["input"])}"><svg aria-hidden="true"><use href="#i-link"/></svg></a></div>
 <div class="refs"><a href="{e(x["source"])}">{e(x["creator"])}</a>{aux}</div></div></article>'''
 
@@ -121,6 +150,10 @@ def generate(zh):
         base = "../"*len([p for p in (loc+path).split("/") if p])
         prefix = "../"*len([p for p in path.split("/") if p]) or "./"
         url = URL+loc+path
+        picture = preview(zh,path.strip("/").split("/")[-1] or "index")
+        social = ""
+        if picture:
+            social = f'<meta property="og:image" content="{URL+picture}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{e(desc)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{URL+picture}">'
         svg = (ROOT/"tools/icons.svg").read_text(encoding="utf8")
         version = lambda name: hashlib.sha256((DOCS/name).read_text(encoding="utf8").encode("utf8")).hexdigest()[:9]
         return f'''<!doctype html>
@@ -131,6 +164,7 @@ def generate(zh):
 <link rel="alternate" type="application/atom+xml" title="{TITLE}" href="{prefix}feed.xml">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:type" content="website"><meta property="og:url" content="{url}"><meta property="og:site_name" content="{TITLE}">
+{social}
 <meta name="theme-color" content="#fcfaf5"><link rel="icon" href="{base}mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{base}site.css?v={version('site.css')}"><script defer src="{base}site.js?v={version('site.js')}"></script>
 <script type="application/ld+json">{data_html(structured)}</script></head>
@@ -189,8 +223,8 @@ def generate(zh):
 
 def readme(zh,loc,tr,selector,summary):
     lead=DATA[0]
-    lines=["# "+TITLE,"",tr("**Four shredded documents. One scan. [See how GPT-6.3 Astra put them back together.](%s)**",
-        "**四份文件过了碎纸机。只给一张俯拍图，[看 GPT-6.3 Astra 怎么把它们拼回来。](%s)**")%lead["source"],"",
+    lines=["# "+TITLE,"",tr("**Nobody told GPT-6.3 Astra how many documents went into the shredder. [Thijs says it recovered all four in 20 minutes.](%s)**",
+        "**没人告诉 GPT-6.3 Astra 碎了几份文件。[作者说，20 分钟后，四份都拼了回来。](%s)**")%lead["source"],"",
         tr("[**Browse the tests**]","[**打开实测站**]")+"("+URL+loc+") · "+tr("[中文](README.zh-CN.md)","[English](README.md)")+
         " · [JSON](data/cases.json) · [Agent skill](skills/ai-in-the-wild/SKILL.md) · "+tr("[Add a test]","[补充实测]")+"("+GIT+"/issues/new/choose)","",summary,"",
         tr("Choose a view","按内容查看")+"  "+"  ·  ".join("["+v+"]("+URL+loc+"?filter="+k+")" for k,v in
@@ -200,6 +234,9 @@ def readme(zh,loc,tr,selector,summary):
         tr("**[Compare 9 models on real robots]","**[对照 9 款模型的真机表现]")+"("+URL+loc+"robots/)** · "+
         tr("18 tasks, 860 scored records and 188 linked clips. GPT-6.3 Astra put paper in the bin 5/5 times. It finished the obstacle course 2/5 times.",
            "18 项任务、860 条计分记录、188 条录像链接。GPT-6.3 Astra 捡纸团 5 次全成，跨障碍只成功 2 次。")]
+    board = preview(zh,"robots")
+    if board:
+        lines[lines.index(summary)+4:lines.index(summary)+4]=["[!["+tr("Full completions across two tasks","两项任务的完整成功次数")+"](docs/"+board.split("?")[0]+")]("+URL+loc+"robots/)",""]
     for x in DATA:
         s=selector(x)
         refs=" · ".join("["+k+"]("+v+")" for k,v in [(x["creator"],x["source"]),*row_links(x,zh)])
