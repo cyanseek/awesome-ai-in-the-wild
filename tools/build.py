@@ -1,0 +1,240 @@
+"""Publish the same attributed results as HTML, Markdown, JSON and Atom. Python 3.10+."""
+import hashlib
+from html import escape as e
+import json
+from pathlib import Path
+import re
+import sys
+from urllib.parse import urlsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+DOCS = ROOT / "docs"
+PROJECT = "cyanseek/awesome-ai-in-the-wild"
+GIT = "https://github.com/" + PROJECT
+URL = "https://cyanseek.github.io/awesome-ai-in-the-wild/"
+TITLE = "Awesome AI in the Wild"
+UPDATED = "2026-12-16"
+SOURCE = (ROOT / "data/cases.json").read_text(encoding="utf8")
+DATA = json.loads(SOURCE)
+KINDS = {"demo": ("Demo", "作者演示"), "mixed": ("Mixed results", "有反例"),
+         "study": ("Study", "研究记录"), "benchmark": ("Benchmark", "多题评测")}
+CATEGORIES = {"image": ("Image", "图像"), "video": ("Video", "视频"),
+              "audio": ("Audio", "声音"), "robot": ("Robots", "机器人")}
+ZH_LABELS = {"Setup":"拍摄条件","Reveal":"揭晓","Another miss":"再看一次失误","Another try":"读者反例",
+    "More photos":"更多照片","Conditions":"作者置顶","Scores":"成绩","Method":"方法","Checks":"排查记录",
+    "Product":"产品介绍","Correction":"作者更正","Follow-up":"后续","Context":"报道","Smaller text":"换小字",
+    "Video":"视频","Code":"代码","中文":"中文报道"}
+STALE = []
+
+
+def save(name, body):
+    target = ROOT / name
+    body = body.rstrip() + ("\n" if body else "")
+    if "--check" in sys.argv:
+        if not target.exists() or target.read_text(encoding="utf8") != body:
+            STALE.append(str(name))
+        return
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(body, encoding="utf8", newline="\n")
+
+
+def validate():
+    assert len({x["id"] for x in DATA}) == len(DATA)
+    for x in DATA:
+        assert re.fullmatch("[a-z0-9-]+", x["id"]) and x["creator"].strip()
+        assert x["kind"] in KINDS and x["category"] in CATEGORIES
+        assert x["models"] and all(m.strip() for m in x["models"])
+        for s in (x,x["zh"]):
+            for field in ("input","result"):
+                assert s[field].strip() and "|" not in s[field] and "\n" not in s[field]
+                assert s[field].count("**") % 2 == 0
+        for href in [x["source"],*x["more"].values()]:
+            u = urlsplit(href)
+            assert u.scheme == "https" and u.hostname and not u.username
+            assert not re.search(r'[\s<>"()\\]',href)
+
+
+def plain(s):
+    return s.replace("**","")
+
+
+def rich(s):
+    return re.sub(r"\*\*(.+?)\*\*",r"<strong>\1</strong>",e(s))
+
+
+def origin(x):
+    return {"x.com":"X", "www.bilibili.com":"Bilibili", "www.reddit.com":"Reddit"}.get(urlsplit(x["source"]).hostname,"")
+
+
+def tag(x):
+    return " ".join([x["id"], x["category"], *x["models"],x["creator"],x["input"],
+                     x["result"],x["zh"]["input"],x["zh"]["result"]]).lower()
+
+
+def data_html(obj):
+    return json.dumps(obj,ensure_ascii=False,separators=(",",":")).replace("<",r"\u003c")
+
+
+def case_path(x):
+    return "case/" + x["id"] + "/"
+
+
+def row_links(x,zh):
+    return [(ZH_LABELS.get(k,k) if zh else k,v) for k,v in x["more"].items()]
+
+
+def generate(zh):
+    tr = lambda a,b: b if zh else a
+    lang = tr("en","zh-CN")
+    loc = tr("","zh/")
+    other = tr("zh/","")
+    selector = lambda x: x["zh"] if zh else x
+    summary = tr("Real-world tests of GPT-6.3 Astra, Claude and Gemini. See the results, original videos and failed attempts.",
+                 "GPT-6.3 Astra、Claude 和 Gemini 在真实场景的表现。直接看结果、原片和失败样本。")
+    def card(x,lead=False,single=False):
+        s = selector(x)
+        link = ("../../" if single else "") + case_path(x)
+        model = " · ".join(x["models"])
+        cat = x["category"]
+        kind = x["kind"]
+        aux = "".join(f'<a href="{e(h)}">{e(k)} ↗</a>' for k,h in row_links(x,zh))
+        site = origin(x)
+        src = tr("Original","原文") if not site else site
+        action = tr("See the test","看实测")
+        if site in ["X","Bilibili","Reddit"]:
+            action = tr("Open on ","看原帖 · ") + tr(site,"B 站" if site=="Bilibili" else site)
+        cls = "story" + (" lead" if lead else "") + (" solo" if single else "")
+        hero = '<div class="cover" aria-hidden="true"></div>' if lead else ""
+        head = "h1" if single else "h2"
+        code = x["id"]
+        return f'''<article id="{code}" class="{cls}" data-cat="{cat}" data-kind="{kind}" data-model="{e(model.lower())}" data-q="{e(tag(x))}">
+{hero}<div class="body"><div class="byline"><span class="category"><svg aria-hidden="true"><use href="#i-{cat}"/></svg>{CATEGORIES[cat][zh]}</span><span class="flag {kind}">{KINDS[kind][zh]}</span></div>
+<{head}><a href="{link}">{e(s["input"])}</a></{head}>
+<div class="model">{e(model)}</div>
+<p>{rich(s["result"])}</p>
+<div class="links"><a class="primary" href="{e(x["source"])}">{action} <span>↗</span></a>
+<a class="perma" href="{link}" title="{tr('Link to this result','这条结果的独立链接')}" aria-label="{tr('Share','分享')} {e(s["input"])}"><svg aria-hidden="true"><use href="#i-link"/></svg></a></div>
+<div class="refs"><a href="{e(x["source"])}">{e(x["creator"])}</a>{aux}</div></div></article>'''
+
+    def layout(path,body,title,desc,structured):
+        base = "../"*len([p for p in (loc+path).split("/") if p])
+        prefix = "../"*len([p for p in path.split("/") if p]) or "./"
+        url = URL+loc+path
+        svg = (ROOT/"tools/icons.svg").read_text(encoding="utf8")
+        version = lambda name: hashlib.sha256((DOCS/name).read_text(encoding="utf8").encode("utf8")).hexdigest()[:9]
+        return f'''<!doctype html>
+<html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e(title)}</title><meta name="description" content="{e(desc)}">
+<link rel="canonical" href="{url}"><link rel="alternate" hreflang="en" href="{URL+path}">
+<link rel="alternate" hreflang="zh-CN" href="{URL}zh/{path}"><link rel="alternate" hreflang="x-default" href="{URL+path}">
+<link rel="alternate" type="application/atom+xml" title="{TITLE}" href="{prefix}feed.xml">
+<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
+<meta property="og:type" content="website"><meta property="og:url" content="{url}"><meta property="og:site_name" content="{TITLE}">
+<meta name="theme-color" content="#fcfaf5"><link rel="icon" href="{base}mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{base}site.css?v={version('site.css')}"><script defer src="{base}site.js?v={version('site.js')}"></script>
+<script type="application/ld+json">{data_html(structured)}</script></head>
+<body>{svg}<header><a class="brand" href="{prefix}"><img src="{base}mark.svg" width="37" height="37" alt="">AI in the Wild</a>
+<nav><a href="{base+other+path}" lang="{tr('zh-CN','en')}">{tr('中文','English')}</a><a href="{GIT}">GitHub ↗</a>
+<a class="contrib" href="{GIT}/issues/new/choose">{tr('+ Add a test','+ 补充实测')}</a></nav></header>
+<main>{body}</main><footer><p>{tr('Results belong to the cited tests. A single clip gives no success rate. All footage stays with its creators.','结果来自各条实测。单条视频无法给出成功率。原片均由原作者发布和保管。')}</p>
+<nav><a href="{GIT}">GitHub ↗</a><a href="{base}cases.json">JSON</a><a href="{base}llms.txt">llms.txt</a><a href="{prefix}feed.xml">Atom</a><a href="{GIT}/blob/main/CONTRIBUTING.md">{tr("Method","收录规则")}</a></nav></footer>
+<div role="status" id="notice" hidden></div></body></html>'''
+    def list_item(x):
+        s=selector(x)
+        return {"@type":"CreativeWork","name":s["input"],"url":URL+loc+case_path(x),
+            "description":plain(s["result"]),"citation":[x["source"],*x["more"].values()],
+            "keywords":x["models"],"inLanguage":lang}
+    items = [{"@type":"ListItem","position":i,"item":list_item(x)} for i,x in enumerate(DATA,1)]
+    listing = {"@context":"https://schema.org","@type":"ItemList","name":TITLE,
+               "description":summary,"url":URL+loc,"itemListElement":items}
+    def btn(k,label):
+        return f'<button type="button" data-filter="{k}" aria-pressed="{"false" if k else "true"}">{label}</button>'
+    filters = "".join(btn(k,v) for k,v in [("",tr("All","全部")),("gpt","GPT"),("claude","Claude"),
+               ("gemini","Gemini"),("mixed",tr("Mixed results","有反例")),("robot",tr("Robots","机器人"))])
+    options = "".join(f'<option value="{k}">{v[zh]}</option>' for k,v in CATEGORIES.items())
+    label = tr("Search by model, test or author","搜索模型、实测或作者")
+    body = f'''<section class="intro"><h1>{tr("Real-world AI tests", "现实世界的 AI 实测")}</h1><p>{tr("Original sources, hits and misses.", "结果、原片和反例放在一起。")}</p>
+<span class="stamp">{UPDATED} <b>·</b> <span id="total" aria-live="polite">{len(DATA)}</span> {tr("tests","条")}</span></section>
+<section aria-label="{tr('Filter results','筛选结果')}" id="tools" hidden><div class="pills">{filters}</div>
+<label class="search"><svg aria-hidden="true"><use href="#i-search"/></svg><input type="search" id="q" aria-label="{label}" placeholder="{label}"></label></section>
+<div class="grid">''' + "\n".join(card(x,i==0) for i,x in enumerate(DATA)) + '</div>'
+    body+=f'<p id="empty" hidden>{tr("No results for this combination.","没有找到符合条件的实测。")} <a href="./">{tr("Show all","显示全部")}</a></p>'
+    title = tr("Awesome AI in the Wild · Real-world GPT-6.3 Astra, Claude and Gemini tests",
+               "现实世界的 AI 实测 · GPT-6.3 Astra、Claude、Gemini | Awesome AI in the Wild")
+    save("docs/"+loc+"index.html",layout("",body,title,summary,listing))
+    for i,x in enumerate(DATA):
+        s = selector(x)
+        path=case_path(x)
+        related = sorted([z for z in DATA if z!=x],key=lambda z:z["category"]!=x["category"])[:3]
+        view = f'<a class="back" href="../../">← {tr("All tests","全部实测")}</a>'+card(x,x["id"]=="shredder",True)
+        view+=f'<h2 class="more">{tr("More tests","更多实测")}</h2><div class="grid">'
+        view+="".join(card(y).replace('href="case/', 'href="../../case/') for y in related)+'</div>'
+        page=layout(path,view,s["input"]+" · "+x["models"][0]+" | AI in the Wild",plain(s["result"]),
+                    {"@context":"https://schema.org",**list_item(x)})
+        save("docs/"+loc+path+"index.html",page)
+    utc = UPDATED+"T00:00:00Z"
+    feed=[f'<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{lang}">',
+          f'<id>{URL+loc}</id><title>{TITLE}</title><link href="{URL+loc}feed.xml" rel="self"/>',
+          f'<link href="{URL+loc}"/><updated>{utc}</updated><author><name>{TITLE}</name></author>']
+    for x in DATA:
+        u = URL+loc+case_path(x)
+        s = selector(x)
+        feed.append(f'<entry><id>{u}</id><title>{e(s["input"])}</title><link href="{u}"/><link href="{e(x["source"])}" rel="related"/><updated>{utc}</updated><summary>{e(plain(s["result"]))}</summary></entry>')
+    save("docs/"+loc+"feed.xml","\n".join(feed+["</feed>"]))
+    readme(zh,loc,tr,selector,summary)
+
+
+def readme(zh,loc,tr,selector,summary):
+    lead=DATA[0]
+    lines=["# "+TITLE,"",tr("**Four shredded documents. One scan. [See how GPT-6.3 Astra put them back together.](%s)**",
+        "**四份文件过了碎纸机。只给一张俯拍图，[看 GPT-6.3 Astra 怎么把它们拼回来。](%s)**")%lead["source"],"",
+        tr("[**Browse the tests**]","[**打开实测站**]")+"("+URL+loc+") · "+tr("[中文](README.zh-CN.md)","[English](README.md)")+
+        " · [JSON](data/cases.json) · [Agent skill](skills/ai-in-the-wild/SKILL.md) · "+tr("[Add a test]","[补充实测]")+"("+GIT+"/issues/new/choose)","",summary,"",
+        tr("Choose a view","按内容查看")+"  "+"  ·  ".join("["+v+"]("+URL+loc+"?filter="+k+")" for k,v in
+         [("gpt","GPT"),("claude","Claude"),("gemini","Gemini"),("mixed",tr("Mixed results","有反例")),("robot",tr("Robots","机器人"))]),"",
+        tr("| What did the model get? | What happened? | Sources |","| 给模型什么 | 结果 | 看现场 |"),"| --- | --- | --- |"]
+    for x in DATA:
+        s=selector(x)
+        refs=" · ".join("["+k+"]("+v+")" for k,v in [(x["creator"],x["source"]),*row_links(x,zh)])
+        lines.append("| **["+s["input"]+"]("+x["source"]+")**<br>"+", ".join(x["models"])+" | "+s["result"]+" | "+refs+" |")
+    lines+=["",tr("A single clip gives no success rate. Inputs, tools and time limits differ. Each result links to its source. Videos remain with their creators.",
+        "输入、工具和用时各异，单条视频无法给出成功率。每条都附有出处，原片归各自作者所有。"),"",
+        tr("## Search offline","## 离线查询"),"",tr("Clone the repo and run with Python 3.10+. No dependencies or API key.","克隆仓库后用 Python 3.10+ 运行，无需安装其他依赖或提供密钥。"),"",
+        "~~~sh","python tools/search.py --model Claude","python tools/search.py --kind mixed --json","python tools/search.py 键盘","~~~","",
+        tr("## Contribute","## 参与整理"),"",tr("Share the original link, model, input and outcome. Failed attempts and independent checks are especially useful. Leave out private data. [How to contribute](CONTRIBUTING.md)",
+        "欢迎附上原片链接、模型、输入和结果，尤其是失败样本和独立复测。请勿提交私人资料。[收录规则](CONTRIBUTING.md)")+
+        " · [Atom]("+URL+loc+"feed.xml) · [llms.txt]("+URL+"llms.txt)"]
+    save(tr("README.md","README.zh-CN.md"),"\n".join(lines))
+
+
+def build():
+    validate()
+    save("docs/.nojekyll","")
+    save("docs/cases.json",SOURCE)
+    for zh in (False,True):
+        generate(zh)
+    pages = [URL+lang+p for lang in ("","zh/") for p in [""]+[case_path(x) for x in DATA]]
+    save("docs/sitemap.xml",'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+
+         "".join(f"<url><loc>{u}</loc></url>\n" for u in pages)+"</urlset>")
+    save("docs/llms.txt", f"""# {TITLE}
+
+> Real-world AI demos, external tests and counterexamples. Original media stays with creators. A single clip has no denominator.
+
+## Sources
+
+- [Bilingual JSON]({URL}cases.json): models, input, outcome, creator, original source, follow-up sources and Chinese summaries.
+- [Method]({GIT}/blob/main/CONTRIBUTING.md)
+- [中文]({URL}zh/)
+- [Feed]({URL}feed.xml)
+- [Agent skill]({GIT}/blob/main/skills/ai-in-the-wild/SKILL.md)
+
+## Tests
+
+"""+"\n".join(f'- [{x["input"]}]({URL+case_path(x)}) — {", ".join(x["models"])}. {plain(x["result"])} [Source]({x["source"]})' for x in DATA))
+    if STALE:
+        sys.exit("Regenerate with python tools/build.py: "+", ".join(STALE))
+    print(f"{len(DATA)} cases, {len(pages)} pages")
+
+
+if __name__=="__main__":
+    build()

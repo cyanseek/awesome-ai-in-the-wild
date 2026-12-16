@@ -1,0 +1,23 @@
+name: Add a real-world test · 补充实测
+description: Share an original example, correction or failed attempt. 欢迎原始案例和反例。
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Original link · 原始链接
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model or product · 模型或产品
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What went in and what happened? · 输入和结果
+      description: Include known limits, tools, retries and counterexamples. Omit private data. 请注明限制和失败样本，隐去私人资料。
+    validations:
+      required: true

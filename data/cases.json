@@ -6,8 +6,8 @@
     ],
     "category": "image",
     "kind": "demo",
-    "input": "Four documents, one scan",
-    "result": "Thijs says Astra pieced all four back together in 20 minutes without knowing how many documents went in.",
+    "input": "Four shredded documents. One scan.",
+    "result": "Thijs says Astra put all four back together in **20 minutes**. He never told it how many documents went into the shredder.",
     "creator": "@thijs",
     "source": "https://x.com/thijs/status/2132926162313920640",
     "more": {
@@ -15,8 +15,172 @@
       "中文": "https://www.ithome.com/1/042/665.htm"
     },
     "zh": {
-      "input": "四份碎纸，一张俯扫图",
-      "result": "没告诉模型有几份文件。原作者称，Astra 用 20 分钟把四份都拼回来了。"
+      "input": "四份文件过了碎纸机，只留下一张俯拍图。",
+      "result": "作者没说碎了几份。按他的记录，Astra 用 **20 分钟**把四份都拼了回来。"
+    }
+  },
+  {
+    "id": "movie",
+    "category": "video",
+    "kind": "demo",
+    "models": [
+      "GPT-6.3 Astra Ultra"
+    ],
+    "creator": "子时以后",
+    "source": "https://www.bilibili.com/video/BV1tcUuz5Emt/?t=30",
+    "input": "36 seconds of light on white paper",
+    "result": "The answer on screen is **A Chinese Odyssey Part One**. The clip was muted. Astra could search the web and write code, with Douban’s Top 250 as the shortlist.",
+    "more": {
+      "Conditions": "https://www.bilibili.com/video/BV1tcUuz5Emt/#reply323284060945",
+      "Reveal": "https://www.bilibili.com/video/BV1tcUuz5Emt/?t=39"
+    },
+    "zh": {
+      "input": "只拍白纸上 36 秒的光，放的是哪部电影？",
+      "result": "视频里给出的答案是**《大话西游之月光宝盒》**。输入已静音，片单限定豆瓣 Top 250，允许写代码和联网。"
+    }
+  },
+  {
+    "id": "dice",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "category": "video",
+    "kind": "mixed",
+    "input": "What’s under the dice cup?",
+    "result": "Blue cup, guessed **3**, rolled **3**. TVBS tried again. Astra guessed **5**, the die showed **1**. Both clips had video and sound.",
+    "creator": "@weiyux2021",
+    "source": "https://x.com/weiyux2021/status/2132494564850282712",
+    "more": {
+      "TVBS": "https://news.tvbs.com.tw/life/4065744",
+      "YouTube": "https://www.youtube.com/watch?v=3e472gERkqY",
+      "Reveal": "https://www.bilibili.com/video/BV1WVUFz5Ey7/?t=45",
+      "Another miss": "https://www.bilibili.com/video/BV1eEUAzqEMJ/?t=22"
+    },
+    "zh": {
+      "input": "摇完骰盅，里面是几点？",
+      "result": "蓝杯这次猜 **3**，开出来也是 **3**。TVBS 另拍了一次，Astra 猜 **5**，实际是 **1**。两次都有画面和声音。"
+    }
+  },
+  {
+    "id": "keyboard",
+    "category": "audio",
+    "kind": "mixed",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "creator": "@op7418",
+    "source": "https://x.com/op7418/status/2132000510773432730",
+    "input": "Just a typing recording?",
+    "result": "The author reported a match on Chinese text. **Two friends couldn’t repeat it** on the same audio. A later attempt got fragments. Other clues weren’t ruled out.",
+    "more": {
+      "Correction": "https://x.com/op7418/status/2132026916198871121",
+      "Follow-up": "https://x.com/op7418/status/2132057296339616066",
+      "Checks": "https://x.com/op7418/status/2132044620922278186"
+    },
+    "zh": {
+      "input": "只听键盘声，能猜出输入的中文吗？",
+      "result": "作者说第一次猜中了。**两位朋友用同一段录音都没复现**，后来只猜中部分文字。首次测试没有排除其他线索。"
+    }
+  },
+  {
+    "id": "lecco",
+    "category": "image",
+    "kind": "study",
+    "models": [
+      "Claude 3.7 Sonnet Thinking",
+      "Gemini 2.0 Flash"
+    ],
+    "creator": "ccmdi",
+    "source": "https://ccmdi.com/writing/geobench",
+    "input": "A single street view in Italy",
+    "result": "Claude scored **4,999/5,000** in Lecco. Gemini was also close. Neither could pan or zoom. The author flags familiar landmarks as a possible advantage.",
+    "more": {
+      "Code": "https://github.com/ccmdi/geobench"
+    },
+    "zh": {
+      "input": "只给一张街景，能认出意大利莱科吗？",
+      "result": "Claude 拿到 **4,999/5,000**，Gemini 也接近满分。不能移动或缩放。作者提醒，知名景点可能出现在训练资料里。"
+    }
+  },
+  {
+    "id": "eye",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "category": "video",
+    "kind": "mixed",
+    "input": "Can Astra read a reflection in an eye?",
+    "result": "The author used large letters, with his laptop and face in view. He later reported **0–20% confidence** for whole words in smaller type. That’s confidence, not accuracy.",
+    "creator": "@DoctorYev",
+    "source": "https://x.com/DoctorYev/status/2132540568379220366",
+    "more": {
+      "Smaller text": "https://x.com/DoctorYev/status/2132884162206220649",
+      "Setup": "https://x.com/DoctorYev/status/2132564544778305811",
+      "中文": "https://www.bilibili.com/video/BV1hYUuzHE8C/"
+    },
+    "zh": {
+      "input": "眼睛里的倒影，能读到多小的字？",
+      "result": "原片用了大字，脸和电脑都在镜头里。换成小字后，作者报告整词**置信度为 0–20%**，没有报告正确率。"
+    }
+  },
+  {
+    "id": "arm-race",
+    "category": "robot",
+    "kind": "study",
+    "models": [
+      "Claude Fable 5.2",
+      "GPT-6.2 Astra"
+    ],
+    "creator": "Lucy Cai & Kelly Lu",
+    "source": "https://lucyjcai.github.io/robot-arms-compete/",
+    "input": "Two robot arms. Five blocks. Each needs three.",
+    "result": "In 18 rounds Claude won **13**, Astra won **2** and collisions stopped **3**. The teams changed the rules and memory across four conditions.",
+    "more": {
+      "Video": "https://x.com/lucyjcai/status/2131125814045651171"
+    },
+    "zh": {
+      "input": "两只机械臂抢五块积木，各自都要三块。",
+      "result": "18 局里 Claude 赢 **13** 局，Astra 赢 **2** 局，另 **3** 局碰撞中止。四组实验的规则和记忆条件不同。"
+    }
+  },
+  {
+    "id": "pen",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "category": "video",
+    "kind": "mixed",
+    "input": "A moving pen with the tip out of frame",
+    "result": "One author got “Hello World” down to the capital letters. TVBS wrote “We are TVBS” and got “I LOVE YOU”.",
+    "creator": "@hqmank",
+    "source": "https://x.com/hqmank/status/2131982229488492833",
+    "more": {
+      "TVBS": "https://news.tvbs.com.tw/life/4065744",
+      "中文": "https://x.com/_wangbooth/status/2131750398017012027"
+    },
+    "zh": {
+      "input": "只拍半截笔杆，纸上写了什么？",
+      "result": "一位作者连 Hello World 的大小写都猜对了。TVBS 写下 We are TVBS，模型答 I LOVE YOU。"
+    }
+  },
+  {
+    "id": "poem",
+    "category": "audio",
+    "kind": "mixed",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "creator": "马娟",
+    "source": "https://linux.do/t/topic/3365373",
+    "input": "A poem typed into a keyboard",
+    "result": "The author reports that Astra identified **Quiet Night Thought** from a recording. A reader reports a different poem was misidentified. Both used familiar texts.",
+    "more": {
+      "Another try": "https://linux.do/t/topic/3365373/9",
+      "Video": "https://www.bilibili.com/video/BV1FnC2ztE2V/"
+    },
+    "zh": {
+      "input": "听键声猜古诗，换一首还行吗？",
+      "result": "楼主说录音被认成了正确的**《静夜思》**。一位读者反馈，《定风波》被错认成了《水调歌头》。两次都用了熟悉的诗词。"
     }
   },
   {
@@ -39,23 +203,25 @@
     }
   },
   {
-    "id": "dice",
+    "id": "location",
     "models": [
-      "GPT-6.3 Astra"
+      "Claude Fable 5.2",
+      "Claude Opus 5.5",
+      "Gemini 3.8 Flash"
     ],
-    "category": "video",
-    "kind": "mixed",
-    "input": "A die under a cup",
-    "result": "A viral clip shows a hit. In a separate TVBS test Astra guessed **5**. The die showed **1**. Both used video with sound.",
-    "creator": "@weiyux2021",
-    "source": "https://x.com/weiyux2021/status/2132494564850282712",
+    "category": "image",
+    "kind": "benchmark",
+    "input": "Where were 50 photos taken?",
+    "result": "GeoBench Photos scores distance. The Nov 23 snapshot lists **4,424** for Claude Fable 5.2 and **4,371** for Opus 5.5. Compare the same set of 50 photospheres.",
+    "creator": "GeoBench",
+    "source": "https://geobench.org/",
     "more": {
-      "TVBS": "https://news.tvbs.com.tw/life/4065744",
-      "YouTube": "https://www.youtube.com/watch?v=3e472gERkqY"
+      "Scores": "https://atlas.village.dev/benchmarks/geobench-photos",
+      "More photos": "https://www.geoguessbench.com/"
     },
     "zh": {
-      "input": "摇完骰盅，里面是几点？",
-      "result": "网传片段猜中。TVBS 另拍一次，Astra 猜 **5**，开盅是 **1**。两次给的都是带声音的视频。"
+      "input": "看 50 个实景取景点，能猜得多近？",
+      "result": "GeoBench Photos 按距离计分。11 月 23 日快照中，Claude Fable 5.2 是 **4,424** 分，Opus 5.5 是 **4,371** 分。"
     }
   },
   {
@@ -80,67 +246,6 @@
     }
   },
   {
-    "id": "eye",
-    "models": [
-      "GPT-6.3 Astra"
-    ],
-    "category": "video",
-    "kind": "mixed",
-    "input": "A screen reflected in an eye",
-    "result": "The first clip used large text. With smaller letters the author reported 0–20% confidence in whole words. The clue was the reflection.",
-    "creator": "@DoctorYev",
-    "source": "https://x.com/DoctorYev/status/2132540568379220366",
-    "more": {
-      "Smaller text": "https://x.com/DoctorYev/status/2132884162206220649"
-    },
-    "zh": {
-      "input": "能从眼睛里的反光读出字吗？",
-      "result": "线索来自角膜反光。大字演示引发关注，换小字后，作者给出的整词置信度只有 0–20%。"
-    }
-  },
-  {
-    "id": "location",
-    "models": [
-      "Claude Opus 5.5",
-      "Claude Fable 5.2",
-      "Gemini"
-    ],
-    "category": "image",
-    "kind": "benchmark",
-    "input": "Where was this photo taken?",
-    "result": "GeoBench Photos compares location guesses on 50 real photospheres. Scores reflect distance from the actual location.",
-    "creator": "GeoBench",
-    "source": "https://geobench.org/",
-    "more": {
-      "Scores": "https://atlas.village.dev/benchmarks/geobench-photos",
-      "More photos": "https://www.geoguessbench.com/"
-    },
-    "zh": {
-      "input": "这张照片是在哪儿拍的？",
-      "result": "GeoBench Photos 用 50 个真实全景取景点比较不同模型。猜测位置离实际地点越近，分数越高。"
-    }
-  },
-  {
-    "id": "pen",
-    "models": [
-      "GPT-6.3 Astra"
-    ],
-    "category": "video",
-    "kind": "mixed",
-    "input": "A moving pen with the tip out of frame",
-    "result": "One author got “Hello World” down to the capital letters. TVBS wrote “We are TVBS” and got “I LOVE YOU”.",
-    "creator": "@hqmank",
-    "source": "https://x.com/hqmank/status/2131982229488492833",
-    "more": {
-      "TVBS": "https://news.tvbs.com.tw/life/4065744",
-      "中文": "https://x.com/_wangbooth/status/2131750398017012027"
-    },
-    "zh": {
-      "input": "只拍半截笔杆，纸上写了什么？",
-      "result": "一位作者连 Hello World 的大小写都猜对了。TVBS 写下 We are TVBS，模型答 I LOVE YOU。"
-    }
-  },
-  {
     "id": "soundscape",
     "models": [
       "GPT-6.3 Astra"
@@ -158,6 +263,81 @@
     }
   },
   {
+    "id": "zip-tie",
+    "category": "robot",
+    "kind": "benchmark",
+    "models": [
+      "Gemini 4 Neon",
+      "GPT-6.2 Astra",
+      "Claude Fable 5.2"
+    ],
+    "creator": "Scale Labs",
+    "source": "https://labs.scale.com/blog/agentic-robotics-can-frontier-models-drive-a-real-robot",
+    "input": "Put a cup on a rack. Now thread a zip tie.",
+    "result": "Gemini 4 Neon and GPT-6.2 Astra each put the cup on the rack **10/10** times. Six models combined went **0/60** on the zip tie.",
+    "more": {},
+    "zh": {
+      "input": "放杯子能满分，换成穿扎带呢？",
+      "result": "Gemini 4 Neon 和 GPT-6.2 Astra 把杯子放上架子都拿到 **10/10**。穿扎带时，六款模型合计 **0/60**。"
+    }
+  },
+  {
+    "id": "skydive",
+    "category": "robot",
+    "kind": "demo",
+    "models": [
+      "OpenAI Skydive"
+    ],
+    "creator": "Tutor Intelligence",
+    "source": "https://x.com/joshgruenstein/status/2132690652102037679",
+    "input": "Can a voice command move a real robot?",
+    "result": "Tutor Intelligence reports a **first-try** success through a desktop control panel. One uncut clip, no repeat count or underlying model version.",
+    "more": {
+      "Product": "https://openai.com/index/meet-skydive/"
+    },
+    "zh": {
+      "input": "对电脑说一句话，真机械臂能动手吗？",
+      "result": "Tutor Intelligence 称通过电脑控制界面**第一次就成功**了。公开了一段原速视频，未披露底层模型版本和多次测试结果。"
+    }
+  },
+  {
+    "id": "gift-box",
+    "category": "robot",
+    "kind": "demo",
+    "models": [
+      "OpenAI Skydive"
+    ],
+    "creator": "Nikhil Abraham",
+    "source": "https://x.com/nikhilabm/status/2132725993974743377",
+    "input": "A robot packs a gift box",
+    "result": "Abraham reports that Skydive **noticed and corrected a mistake** while clicking through an unfamiliar robot interface. The post shows one run.",
+    "more": {},
+    "zh": {
+      "input": "用陌生的控制台装礼盒，错了会改吗？",
+      "result": "作者称 Skydive 操作机器人装礼盒，途中**发现错误并纠正**。原帖展示了一次操作，未说明底层模型。"
+    }
+  },
+  {
+    "id": "robotics",
+    "category": "robot",
+    "kind": "benchmark",
+    "models": [
+      "GPT-6.3 Astra",
+      "GPT-6.2 Astra"
+    ],
+    "creator": "Artificial Analysis",
+    "source": "https://x.com/ArtificialAnlys/status/2131542968603668871",
+    "input": "Eight tabletop jobs for a robot arm",
+    "result": "AA-Robotics reports **96 points** for GPT-6.3 Astra at roughly **22 minutes** per job. GPT-6.2 Astra scored 79. The scoring includes partial credit.",
+    "more": {
+      "Method": "https://artificialanalysis.ai/articles/aa-robotics/"
+    },
+    "zh": {
+      "input": "真机做八项桌面任务，96 分要花多久？",
+      "result": "AA-Robotics 报告 GPT-6.3 Astra 得 **96 分**，平均每题约 **22 分钟**。6.2 得 79 分。量表允许部分得分。"
+    }
+  },
+  {
     "id": "go2",
     "models": [
       "Claude Opus 4.6"
@@ -172,6 +352,41 @@
     "zh": {
       "input": "机器狗视角下的办公室",
       "result": "Anthropic 在实体 Go2 上观察到，Claude 会借画面中央的准星判断是否对齐。原文还记录了深度图实验。"
+    }
+  },
+  {
+    "id": "brackets",
+    "category": "robot",
+    "kind": "study",
+    "models": [
+      "Gemini Robotics 2.5"
+    ],
+    "creator": "Google DeepMind",
+    "source": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+    "input": "Pick the right bracket for the next car",
+    "result": "Google reports **96%** success in a factory pilot sorting brackets for assembly. The report gives no trial count for that figure.",
+    "more": {},
+    "zh": {
+      "input": "下一辆车要装哪种支架？",
+      "result": "Google 称，机器人在工厂试点里按装配顺序分拣支架，成功率为 **96%**。原文未给出该数字对应的试次。"
+    }
+  },
+  {
+    "id": "navigation",
+    "category": "image",
+    "kind": "benchmark",
+    "models": [
+      "Claude Opus 4.8",
+      "Gemini 3.1 Pro"
+    ],
+    "creator": "Mao et al.",
+    "source": "https://huanzhimao.com/GeoGuessr-Bench/",
+    "input": "What changes when the model can explore?",
+    "result": "Claude Opus 4.8 averaged **4,352.4** on the competitive localization subset. The benchmark allows up to 40 steps per task, unlike a single photo.",
+    "more": {},
+    "zh": {
+      "input": "允许走动观察，模型能找到哪里？",
+      "result": "Claude Opus 4.8 在竞赛定位子集平均得 **4,352.4** 分。每题最多操作 40 步，和单张静态图的条件不同。"
     }
   }
 ]
